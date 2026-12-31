@@ -2411,368 +2411,370 @@ The result of this first meeting was the decision to institute the free guards g
 #PRESET_OUTLANDS_NAME3,Amperium,
 #PRESET_OUTLANDS_NAME4,Birth,
 #PRESET_OUTLANDS_NAME5,Raakis,
-#UILOADTESTMAP,Continue,
-#UILOADTESTMAP_HINT,Load last saved game,
-#UIGENERATEMAP,Generate New Level,
-#UIGENERATEMAP_HINT,Generate a new world map,
-#UINEWGAME,New Game,
-#UINEWGAME_HINT,Start a new game,
-#UIMULTIPLAYER,Multiplayer,
-#UIMULTIPLAYER_HINT,Play online or hotseat,
-#UIQUICKLOAD,Quick Load,
-#UIQUICKLOAD_HINT,Load last quick save,
-#UILOAD,Load,
-#UILOAD_HINT,Load a saved game,
-#UIOPTIONS,Options,
-#UIOPTIONS_HINT,"Change video, audio, or game options",
-#UICREDITS,Credits,
-#UICREDITS_HINT,View the credits of the game,
-#UIEXIT,Quit,
-#UIEXIT_HINT,Quit to desktop,
-#UIMAINMENUHINT,Warlock - Main Menu,
+#UILOADTESTMAP,Continue,Continuar
+#UILOADTESTMAP_HINT,Load last saved game,Carregar último jogo salvo
+#UIGENERATEMAP,Generate New Level,Gerar Novo Nível
+#UIGENERATEMAP_HINT,Generate a new world map,Gerar um novo mapa do mundo
+#UINEWGAME,New Game,Novo Jogo
+#UINEWGAME_HINT,Start a new game,Iniciar um novo jogo
+#UIMULTIPLAYER,Multiplayer,Multijogador
+#UIMULTIPLAYER_HINT,Play online or hotseat,Jogar online ou no mesmo PC
+#UIQUICKLOAD,Quick Load,Carregar Rápido
+#UIQUICKLOAD_HINT,Load last quick save,Carregar salvamento rápido
+#UILOAD,Load,Carregar
+#UILOAD_HINT,Load a saved game,Carregar um jogo salvo
+#UIOPTIONS,Options,Opções
+#UIOPTIONS_HINT,"Change video, audio, or game options","Mudar vídeo, áudio ou opções do jogo"
+#UICREDITS,Credits,Créditos
+#UICREDITS_HINT,View the credits of the game,Ver os créditos do jogo
+#UIEXIT,Quit,Sair
+#UIEXIT_HINT,Quit to desktop,Sair para a área de trabalho
+#UIMAINMENUHINT,Warlock - Main Menu,Warlock - Menu Principal
 #UICOPYRIGHT,"© Copyright 2012, Paradox Interactive. All rights reserved. 
 Warlock - Master of the Arcane is a trademark of Paradox Interactive. 
-Developed by Ino-Co Plus. All rights reserved.",
-#UIGAMEVERSION,build version - BETA - work in progress,
-#UILOADGAME_HINT,Load Game,
-#UISAVEGAME_HINT,Save Game,
-#UIDELETE_HINT,Delete,
+Developed by Ino-Co Plus. All rights reserved.","© Copyright 2012, Paradox Interactive. Todos os direitos reservados.
+Warlock - Master of the Arcane é uma marca da Paradox Interactive.
+Desenvolvido por Ino-Co Plus. Todos os direitos reservados."
+#UIGAMEVERSION,build version - BETA - work in progress,versão - BETA - em desenvolvimento
+#UILOADGAME_HINT,Load Game,Carregar Jogo
+#UISAVEGAME_HINT,Save Game,Salvar Jogo
+#UIDELETE_HINT,Delete,Excluir
 #UICONTINUE,,
-#UIEXITTOMENU,Exit to Main Menu,
+#UIEXITTOMENU,Exit to Main Menu,Sair para o Menu Principal
 #UIGOTOMAINMENU,,
-#UIGOTOMAINMENU_HINT,End the game and return to the main menu,
-#UITUTORIAL,Tutorial,
-#UITUTORIAL_HINT,Enter the tutorial,
-#UIDONE,Done,
+#UIGOTOMAINMENU_HINT,End the game and return to the main menu,Terminar o jogo e voltar ao menu principal
+#UITUTORIAL,Tutorial,Tutorial
+#UITUTORIAL_HINT,Enter the tutorial,Entrar no tutorial
+#UIDONE,Done,Concluído
 #UIDONE_HINT,,
-#UIINGAMEMENUHINT,Warlock - In-game Menu,
-#UISAVE_HINT,Save,
-#UIPROFILE,Profile,
-#UIPROFILE_HINT,Change or view your profile,
-#UIENDTURNINFO,ENTER ends your turn,
-#UICLICKMEENDTURN,END TURN,
-#UICLICKMECASTING,Spell is ready,
-#UICLICKMERESEARCH,Research a spell,
-#UICLICKMEBUILDING,Construct building,
-#UICLICKMENEWQUEST,New quest,
-#UICLICKMEENEMYNEARBUILDING,Enemy at the gate!,
-#UICLICKMEUNITLEVELUP,Level up unit,
-#UICLICKMEUNITNEEDORDER,Assign unit orders,
-#UICLICKMEQUESTSUCCESS,Quest completed,
-#UICLICKMEQUESTFAIL,Quest failed,
-#UICLICKMEFIRSTMEETING,Rival encountered!,
-#UINEWSCASTING_HINT,The spell is ready. Choose its target!,
-#UINEWSRESEARCH_HINT,Select new research.,
-#UINEWSBUILDING_HINT,Order a new building constructed.,
-#UINEWSNEWQUEST_HINT,You have a new quest.,
-#UINEWSENEMYNEARBUILDING_HINT,An enemy unit has appeared near your city or fort!,
-#UINEWSUNITLEVELUP_HINT,A unit has advanced. You may select a perk.,
-#UINEWSUNITNEEDSORDER_HINT,An idle unit requires orders.,
-#UINEWSDIVINEINTERVENTION_HINT,Divine Intervention,
-#UINEWSENEMYNEAR_HINT,An enemy unit has been detected.,
-#UINEWSGODSALIGNMENT_HINT,Relationship with a God has changed.,
-#UINEWSQUESTSUCCESS_HINT,The quest was successfully completed.,
-#UINEWSQUESTFAIL_HINT,The quest has failed.,
-#UINEWSENEMYGLOBALCAST_HINT,A rival Great Mage has cast a powerful enchantment!,
-#UINEWSCASTINGCOMPLETE_HINT,Spell casting is complete.,
-#UINEWSBUILDINGCOMPLETE_HINT,Construction is complete.,
-#UINEWSRECRUITINGCOMPLETE_HINT,Recruiting is complete.,
-#UINEWSLOOTCAPTURED_HINT,Your troops have found something.,
-#UINEWSFIRSTMEETING_HINT,You have met a rival Great Mage!,
-#UITOWNMANAGEMENT,City management,
-#UICLOSECITY,Close city view,
-#UIWAIT,Please wait…,
-#UITACTICATTACKLABEL,Committed attacks,
-#UIPRODUCTLISTBUILDS,Buildings:,
-#UIPRODUCTLISTUNITS,Units:,
-#UISELECTHEXFORBUILD,Select a hex to begin construction,
-#UIOPENPANELADDACTIONS_HINT,Open / Close the list of actions,
+#UIINGAMEMENUHINT,Warlock - In-game Menu,Warlock - Menu no Jogo
+#UISAVE_HINT,Save,Salvar
+#UIPROFILE,Profile,Perfil
+#UIPROFILE_HINT,Change or view your profile,Alterar ou ver seu perfil
+#UIENDTURNINFO,ENTER ends your turn,ENTER encerra seu turno
+#UICLICKMEENDTURN,END TURN,ENCERRAR TURNO
+#UICLICKMECASTING,Spell is ready,Magia pronta
+#UICLICKMERESEARCH,Research a spell,Pesquisar uma magia
+#UICLICKMEBUILDING,Construct building,Construir edifício
+#UICLICKMENEWQUEST,New quest,Nova missão
+#UICLICKMEENEMYNEARBUILDING,Enemy at the gate!,Inimigo nos portões!
+#UICLICKMEUNITLEVELUP,Level up unit,Unidade subiu de nível
+#UICLICKMEUNITNEEDORDER,Assign unit orders,Dar ordens à unidade
+#UICLICKMEQUESTSUCCESS,Quest completed,Missão concluída
+#UICLICKMEQUESTFAIL,Quest failed,Missão falhou
+#UICLICKMEFIRSTMEETING,Rival encountered!,Rival encontrado!
+#UINEWSCASTING_HINT,The spell is ready. Choose its target!,A magia está pronta. Escolha o alvo!
+#UINEWSRESEARCH_HINT,Select new research.,Selecione uma nova pesquisa.
+#UINEWSBUILDING_HINT,Order a new building constructed.,Ordene a construção de um novo edifício.
+#UINEWSNEWQUEST_HINT,You have a new quest.,Você tem uma nova missão.
+#UINEWSENEMYNEARBUILDING_HINT,An enemy unit has appeared near your city or fort!,Uma unidade inimiga apareceu perto da sua cidade ou forte!
+#UINEWSUNITLEVELUP_HINT,A unit has advanced. You may select a perk.,Uma unidade avançou. Você pode escolher uma vantagem.
+#UINEWSUNITNEEDSORDER_HINT,An idle unit requires orders.,Uma unidade ociosa precisa de ordens.
+#UINEWSDIVINEINTERVENTION_HINT,Divine Intervention,Intervenção Divina
+#UINEWSENEMYNEAR_HINT,An enemy unit has been detected.,Uma unidade inimiga foi detectada.
+#UINEWSGODSALIGNMENT_HINT,Relationship with a God has changed.,A relação com um Deus mudou.
+#UINEWSQUESTSUCCESS_HINT,The quest was successfully completed.,A missão foi concluída com sucesso.
+#UINEWSQUESTFAIL_HINT,The quest has failed.,A missão falhou.
+#UINEWSENEMYGLOBALCAST_HINT,A rival Great Mage has cast a powerful enchantment!,Um Grande Mago rival lançou um encantamento poderoso!
+#UINEWSCASTINGCOMPLETE_HINT,Spell casting is complete.,Lançamento de magia concluído.
+#UINEWSBUILDINGCOMPLETE_HINT,Construction is complete.,Construção concluída.
+#UINEWSRECRUITINGCOMPLETE_HINT,Recruiting is complete.,Recrutamento concluído.
+#UINEWSLOOTCAPTURED_HINT,Your troops have found something.,Suas tropas encontraram algo.
+#UINEWSFIRSTMEETING_HINT,You have met a rival Great Mage!,Você conheceu um Grande Mago rival!
+#UITOWNMANAGEMENT,City management,Administração da cidade
+#UICLOSECITY,Close city view,Fechar vista da cidade
+#UIWAIT,Please wait…,Aguarde…
+#UITACTICATTACKLABEL,Committed attacks,Ataques comprometidos
+#UIPRODUCTLISTBUILDS,Buildings:,Edifícios:
+#UIPRODUCTLISTUNITS,Units:,Unidades:
+#UISELECTHEXFORBUILD,Select a hex to begin construction,Selecione um hexágono para começar a construção
+#UIOPENPANELADDACTIONS_HINT,Open / Close the list of actions,Abrir / fechar a lista de ações
 #UITOWNBUILDLABEL,,
 #UIUNITBUILDLABEL,,
-#UIBUILDINGQUEUELABEL,Building Queue,
-#UICONSTRUCTEDBUILDINGSLABEL,City Buildings:,
-#UIRESOURCELABEL,City Produces:,
-#UIPOPULATIONLABEL,Population:,
-#UITOWNENCHANTSLABEL,City Enchantments:,
-#UIEMPIRERESOURCELABEL,Empire Resource (and Income):,
-#UIAUTOMANAGERSLABEL,Automatic Management:,
-#UILOCALITYBONUSLABEL,Landscape Bonuses:,
-#UISELECTOBJECTLABEL,Selected Objects:,
-#UIUNITSINTOWN,Garrisoned Units:,
-#UIPREVSELECT,< (Prev),
-#UINEXTSELECT,> (Next),
-#UISKIPSELECT,Skip,
-#UITOWN,Town,
-#UITURN,Turn,
-#UINOTAVAILABLE,n/a,
-#UIBUILDINGACCELERATION,Increase construction speed,
+#UIBUILDINGQUEUELABEL,Building Queue,Fila de Construção
+#UICONSTRUCTEDBUILDINGSLABEL,City Buildings:,Edifícios da Cidade:
+#UIRESOURCELABEL,City Produces:,A Cidade Produz:
+#UIPOPULATIONLABEL,Population:,População:
+#UITOWNENCHANTSLABEL,City Enchantments:,Encantamentos da Cidade:
+#UIEMPIRERESOURCELABEL,Empire Resource (and Income):,Recurso do Império (e Renda):
+#UIAUTOMANAGERSLABEL,Automatic Management:,Administração Automática:
+#UILOCALITYBONUSLABEL,Landscape Bonuses:,Bônus de Terreno:
+#UISELECTOBJECTLABEL,Selected Objects:,Objetos Selecionados:
+#UIUNITSINTOWN,Garrisoned Units:,Unidades de Guarnição:
+#UIPREVSELECT,< (Prev),< (Anterior)
+#UINEXTSELECT,> (Next),> (Próximo)
+#UISKIPSELECT,Skip,Pular
+#UITOWN,Town,Cidade
+#UITURN,Turn,Turno
+#UINOTAVAILABLE,n/a,n/d
+#UIBUILDINGACCELERATION,Increase construction speed,Aumentar a velocidade de construção
 #UIGLD,gld,
-#UICURRENTCASTSPELL,Current spell,
-#UIMAGESKILL,Mage skill,
-#UILASTSKILL,Last skill,
-#UISKILLPOOL,Skill pool,
-#UISPELLCOST,Spell cost,
-#UICASTPOOL,Cast pool,
-#UITURNSTOCAST,Turns to cast,
-#UISCIENCEPOOL,Science pool,
-#UIPRESSENTER,[press ENTER to end turn],
-#UIRESEARCHSPELL,Spell to research,
-#UIEND,GAME OVER,
-#UISTATPOPULATION,Total population:,
-#UISTATTOWNS,Number of cities:,
-#UISTATFRACTIONS,Great mages destroyed:,
-#UISTATSPELLS,Spells researched:,
-#UISTATRUINS,Destroyed dens and ruins:,
-#UISTATNODES,Nodes captured:,
-#UISTATGOLD,Gold acquired:,
-#UISTATMANA,Mana gathered:,
-#UISTATSUMMARY,Total:,
-#UISTDYES,Yes,
-#UISTDOK,Ok,
-#UISTDNO,No,
-#UISTDCANCEL,Cancel,
+#UICURRENTCASTSPELL,Current spell,Magia atual
+#UIMAGESKILL,Mage skill,Habilidade do Mago
+#UILASTSKILL,Last skill,Última habilidade
+#UISKILLPOOL,Skill pool,Reserva de habilidade
+#UISPELLCOST,Spell cost,Custo da magia
+#UICASTPOOL,Cast pool,Reserva de conjuração
+#UITURNSTOCAST,Turns to cast,Turnos para conjurar
+#UISCIENCEPOOL,Science pool,Reserva de ciência
+#UIPRESSENTER,[press ENTER to end turn],[pressione ENTER para encerrar o turno]
+#UIRESEARCHSPELL,Spell to research,Magia para pesquisar
+#UIEND,GAME OVER,FIM DE JOGO
+#UISTATPOPULATION,Total population:,População total:
+#UISTATTOWNS,Number of cities:,Número de cidades:
+#UISTATFRACTIONS,Great mages destroyed:,Grandes Magos destruídos:
+#UISTATSPELLS,Spells researched:,Magias pesquisadas:
+#UISTATRUINS,Destroyed dens and ruins:,Covís e ruínas destruídos:
+#UISTATNODES,Nodes captured:,Nós capturados:
+#UISTATGOLD,Gold acquired:,Ouro adquirido:
+#UISTATMANA,Mana gathered:,Mana coletada:
+#UISTATSUMMARY,Total:,Total:
+#UISTDYES,Yes,Sim
+#UISTDOK,Ok,Ok
+#UISTDNO,No,Não
+#UISTDCANCEL,Cancel,Cancelar
 #UINEWGAME_TITLE,,
 #UILOADGAME_TITLE,,
 #UISAVEGAME_TITLE,,
-#UISPELLRESEARCH_TITLE,Select a spell to research,
-#UISPELLCAST_TITLE,Select a spell to cast,
-#UIPANELWORLD_TITLE,Select world,
+#UISPELLRESEARCH_TITLE,Select a spell to research,Selecione uma magia para pesquisar
+#UISPELLCAST_TITLE,Select a spell to cast,Selecione uma magia para conjurar
+#UIPANELWORLD_TITLE,Select world,Selecionar mundo
 #UISAVE,,
-#UISAVELIST,Save List,
+#UISAVELIST,Save List,Lista de Salvamentos
 #UIDELETE,,
-#UICLOSE,Close,
-#UIBUTCLOSE_HINT,Close window,
-#UIDEFAULTSAVENAME,New Save,
-#UISAVEDEFAULT,Saved game,
-#UISAVEQUICKSAVE,Quicksave,
-#UISAVEAUTOSAVE,Autosave 1,
-#UISAVEAUTOSAVE2,Autosave 2,
-#UISAVEAUTOENDTURN,End of Turn Autosave,
-#UISTART,Start,
-#UISPELLLISTEMPTY,Spell list is empty,
-#UISPELLFILTERALL_HINT,Show all spells,
-#UISPELLFILTERARCANE_HINT,Show only arcane spells,
-#UISPELLFILTERGODS_HINT,Show only divine spells,
-#UISPELLFILTERATTACK_HINT,Show only attack / bane spells,
-#UISPELLFILTERBUFF_HINT,Show only heal / blessing spells,
-#UISPELLFILTERSUMMON_HINT,Show only summon spells,
-#UISPELLFILTEROTHER_HINT,Show only other spells,
-#UIQUESTTARGET,Target:,
-#UIQUESTREWARD,Reward:,
-#UIQUESTPENALTY,Penalty:,
-#UIREPUTATION,Reputation:,
+#UICLOSE,Close,Fechar
+#UIBUTCLOSE_HINT,Close window,Fechar janela
+#UIDEFAULTSAVENAME,New Save,Novo Salvamento
+#UISAVEDEFAULT,Saved game,Jogo salvo
+#UISAVEQUICKSAVE,Quicksave,Salvamento rápido
+#UISAVEAUTOSAVE,Autosave 1,Salvamento automático 1
+#UISAVEAUTOSAVE2,Autosave 2,Salvamento automático 2
+#UISAVEAUTOENDTURN,End of Turn Autosave,Salvamento automático de fim de turno
+#UISTART,Start,Iniciar
+#UISPELLLISTEMPTY,Spell list is empty,A lista de magias está vazia
+#UISPELLFILTERALL_HINT,Show all spells,Mostrar todas as magias
+#UISPELLFILTERARCANE_HINT,Show only arcane spells,Mostrar apenas magias arcanas
+#UISPELLFILTERGODS_HINT,Show only divine spells,Mostrar apenas magias divinas
+#UISPELLFILTERATTACK_HINT,Show only attack / bane spells,Mostrar apenas magias de ataque / perdição
+#UISPELLFILTERBUFF_HINT,Show only heal / blessing spells,Mostrar apenas magias de cura / bênção
+#UISPELLFILTERSUMMON_HINT,Show only summon spells,Mostrar apenas magias de invocação
+#UISPELLFILTEROTHER_HINT,Show only other spells,Mostrar apenas outras magias
+#UIQUESTTARGET,Target:,Alvo:
+#UIQUESTREWARD,Reward:,Recompensa:
+#UIQUESTPENALTY,Penalty:,Penalidade:
+#UIREPUTATION,Reputation:,Reputação:
 #UIBUILDCITY,,
-#UIABSENT,none,
-#UISELECTPERK,Select a perk,
-#UISELECTUPGRADE,Select an upgrade,
-#UIPANELCAST_HINT,Open the Spell Book,
-#UIUNITHINT,Game Info:,
-#UIUNITDESC,Strategy:,
-#UIUNITTEXT,Lore Info:,
-#UILOOTFIND,Your troops have captured:,
-#UICONFIRMCANCELCAST,Cancel the spell cast?,
-#UICONFIRMDISBANDUNIT,Disband the unit?,
-#UICONFIRMCANCELBUILDING,Cancel the construction?,
-#UICONFIRMCANCELORDER,Cancel the recruitment?,
-#UIFORWARD,Next,
-#UIBACK,Back,
-#UICUSTOMIZE,Customize,
-#UIPREGENERATED,Pre-generated,
-#UIRACE,Race,
-#UILIFEBOOKS,Life books,
-#UIDEATHBOOKS,Death books,
-#UICHAOSBOOKS,Chaos books,
-#UIORDERBOOKS,Order books,
-#UIPERKS,Perks,
+#UIABSENT,none,nenhum
+#UISELECTPERK,Select a perk,Selecione uma vantagem
+#UISELECTUPGRADE,Select an upgrade,Selecione um aprimoramento
+#UIPANELCAST_HINT,Open the Spell Book,Abrir o Livro de Magias
+#UIUNITHINT,Game Info:,Informações do Jogo:
+#UIUNITDESC,Strategy:,Estratégia:
+#UIUNITTEXT,Lore Info:,História:
+#UILOOTFIND,Your troops have captured:,Suas tropas capturaram:
+#UICONFIRMCANCELCAST,Cancel the spell cast?,Cancelar a conjuração da magia?
+#UICONFIRMDISBANDUNIT,Disband the unit?,Dissolver a unidade?
+#UICONFIRMCANCELBUILDING,Cancel the construction?,Cancelar a construção?
+#UICONFIRMCANCELORDER,Cancel the recruitment?,Cancelar o recrutamento?
+#UIFORWARD,Next,Avançar
+#UIBACK,Back,Voltar
+#UICUSTOMIZE,Customize,Personalizar
+#UIPREGENERATED,Pre-generated,Pré-gerado
+#UIRACE,Race,Raça
+#UILIFEBOOKS,Life books,Livros da Vida
+#UIDEATHBOOKS,Death books,Livros da Morte
+#UICHAOSBOOKS,Chaos books,Livros do Caos
+#UIORDERBOOKS,Order books,Livros da Ordem
+#UIPERKS,Perks,Vantagens
 #UINONE,,
-#UICOMPUTERPLAYERS,Computer players,
-#UICHOOSEFRACTION,Choose faction,
-#UIENDGENERATION,End generation,
-#UIMAGICBOOKS,Choose magic books,
-#UIPERKSLIST,Choose perks,
-#UINEWPLAYER,New player,
-#UIPOINTSLEFT,Points left,
-#UIWININFO,"Victory conditions: Eliminate all other Great Mages. To eliminate a Great Mage, you must capture or destroy his capital.",
-#UIDIFFICULTY_TEXT,Difficulty,
-#UIDIFFVERYEASY,Relaxed,
-#UIDIFFEASY,Casual,
-#UIDIFFNORMAL,Normal,
-#UIDIFFHARD,Challenging,
-#UIDIFFVERYHARD,Impossible,
-#UIDIFFVERYEASY_DESC,What is a strategy game?,
-#UIDIFFEASY_DESC,"Sure, I have heard about strategy games.",
-#UIDIFFNORMAL_DESC,I have played a few strategy games in my time.,
-#UIDIFFHARD_DESC,I cringe not from a challenge!,
-#UIDIFFVERYHARD_DESC,I am strategy genius! Bring on your worst!,
-#UIMAPSIZE_TEXT,World Size,
-#UIMAPTINY,Tiny,
-#UIMAPSMALL,Small,
+#UICOMPUTERPLAYERS,Computer players,Jogadores do computador
+#UICHOOSEFRACTION,Choose faction,Escolher facção
+#UIENDGENERATION,End generation,Fim da geração
+#UIMAGICBOOKS,Choose magic books,Escolher livros de magia
+#UIPERKSLIST,Choose perks,Escolher vantagens
+#UINEWPLAYER,New player,Novo jogador
+#UIPOINTSLEFT,Points left,Pontos restantes
+#UIWININFO,"Victory conditions: Eliminate all other Great Mages. To eliminate a Great Mage, you must capture or destroy his capital.","Condições de vitória: elimine todos os outros Grandes Magos. Para eliminar um Grande Mago, você deve capturar ou destruir sua capital."
+#UIDIFFICULTY_TEXT,Difficulty,Dificuldade
+#UIDIFFVERYEASY,Relaxed,Relaxado
+#UIDIFFEASY,Casual,Casual
+#UIDIFFNORMAL,Normal,Normal
+#UIDIFFHARD,Challenging,Desafiador
+#UIDIFFVERYHARD,Impossible,Impossível
+#UIDIFFVERYEASY_DESC,What is a strategy game?,O que é um jogo de estratégia?
+#UIDIFFEASY_DESC,"Sure, I have heard about strategy games.","Claro, já ouvi falar de jogos de estratégia."
+#UIDIFFNORMAL_DESC,I have played a few strategy games in my time.,Já joguei alguns jogos de estratégia no meu tempo.
+#UIDIFFHARD_DESC,I cringe not from a challenge!,Não recuo diante de um desafio!
+#UIDIFFVERYHARD_DESC,I am strategy genius! Bring on your worst!,Sou um gênio da estratégia! Venha o pior!
+#UIMAPSIZE_TEXT,World Size,Tamanho do Mundo
+#UIMAPTINY,Tiny,Minúsculo
+#UIMAPSMALL,Small,Pequeno
 #UIMAPNORMAL,,
-#UIMAPLARGE,Large,
-#UIMAPHUGE,Huge,
-#UIMAPTYPE_TEXT,Map Type,
-#UIMAPTYPE_PLANAR,Flat world,
-#UIMAPTYPE_CYLINDRICAL,Cylindrical world,
-#UIWATERVALUE_TEXT,World Type,
-#UIWATERLAKES,Great Land,
-#UIWATERSEAS,Supercontinent,
-#UIWATERCONTINENTS,Continents,
-#UIWATERISLANDS,Islands,
-#UIRACESLIST,Choose a race,
+#UIMAPLARGE,Large,Grande
+#UIMAPHUGE,Huge,Enorme
+#UIMAPTYPE_TEXT,Map Type,Tipo de Mapa
+#UIMAPTYPE_PLANAR,Flat world,Mundo plano
+#UIMAPTYPE_CYLINDRICAL,Cylindrical world,Mundo cilíndrico
+#UIWATERVALUE_TEXT,World Type,Tipo de Mundo
+#UIWATERLAKES,Great Land,Grande Terra
+#UIWATERSEAS,Supercontinent,Supercontinente
+#UIWATERCONTINENTS,Continents,Continentes
+#UIWATERISLANDS,Islands,Ilhas
+#UIRACESLIST,Choose a race,Escolha uma raça
 #UIRACEHUMANS,,
 #UIRACEMONSTERS,,
 #UIRACEUNDEAD,,
-#UITURNSFORBUILD,Turns:,
-#UICOST,Cost:,
-#UIPRODUCTION,Production:,
-#UIUPKEEP,Upkeep:,
-#UIRESEARCHPOINTS,Research points:,
-#UIHITPOINTS,Hit Points,
-#UIMOVEMENT,Movement:,
-#UISIGHTRANGE,Sight range:,
-#UIMANAPOINTS,Mana Points,
-#UIDEFENCE,Defense,
-#UIRESISTANCE,Resistance,
-#UIATTACKS,Attack,
-#UIRANGE,Range:,
-#UILEVEL,Level,
-#UIEXPERIENCE,Experience,
-#UINEXTLEVEL,Next Level,
-#UIONSHIP,Unit on a transport ship,
-#UIATTACKER,Attacker,
-#UIDEFENDER,Defender,
-#UINORESPONSEATTACK,No counter-attack,
-#UIIMMUNE,Immune,
-#UIHEXROAD,Road,
-#UIHEXRIVER,River,
-#UIHEXRESOURCE,Resource:,
-#UIARTEFACT,Artifact,
-#UISPELL,Spell,
-#UIUNIT,Unit,
-#UIGODRELATION,God's relation,
+#UITURNSFORBUILD,Turns:,Turnos:
+#UICOST,Cost:,Custo:
+#UIPRODUCTION,Production:,Produção:
+#UIUPKEEP,Upkeep:,Manutenção:
+#UIRESEARCHPOINTS,Research points:,Pontos de pesquisa:
+#UIHITPOINTS,Hit Points,Pontos de Vida
+#UIMOVEMENT,Movement:,Movimento:
+#UISIGHTRANGE,Sight range:,Alcance de visão:
+#UIMANAPOINTS,Mana Points,Pontos de Mana
+#UIDEFENCE,Defense,Defesa
+#UIRESISTANCE,Resistance,Resistência
+#UIATTACKS,Attack,Ataque
+#UIRANGE,Range:,Alcance:
+#UILEVEL,Level,Nível
+#UIEXPERIENCE,Experience,Experiência
+#UINEXTLEVEL,Next Level,Próximo Nível
+#UIONSHIP,Unit on a transport ship,Unidade em navio de transporte
+#UIATTACKER,Attacker,Atacante
+#UIDEFENDER,Defender,Defensor
+#UINORESPONSEATTACK,No counter-attack,Sem contra-ataque
+#UIIMMUNE,Immune,Imune
+#UIHEXROAD,Road,Estrada
+#UIHEXRIVER,River,Rio
+#UIHEXRESOURCE,Resource:,Recurso:
+#UIARTEFACT,Artifact,Artefato
+#UISPELL,Spell,Magia
+#UIUNIT,Unit,Unidade
+#UIGODRELATION,God's relation,Relação com o Deus
 #UIARTIFACT,,
-#UIAMMO,Ammo,
-#UIMANACOST,Mana cost,
-#UIMINMOVEMENT,Movement Points,
-#UINOTRESEARCH,Not Research,
-#UIOWNER,Owner,
-#UIDESTROY,Destroy,
-#UIBONUSREQUIREMENT,Bonus Requirement,
-#UIUNITARMY,Army,
-#UITOWNOTHERFRACTION,Other faction city,
-#UITOWNOPENWINDOWDESC,Open city window,
+#UIAMMO,Ammo,Munição
+#UIMANACOST,Mana cost,Custo de mana
+#UIMINMOVEMENT,Movement Points,Pontos de Movimento
+#UINOTRESEARCH,Not Research,Não pesquisar
+#UIOWNER,Owner,Dono
+#UIDESTROY,Destroy,Destruir
+#UIBONUSREQUIREMENT,Bonus Requirement,Requisito de Bônus
+#UIUNITARMY,Army,Exército
+#UITOWNOTHERFRACTION,Other faction city,Cidade de outra facção
+#UITOWNOPENWINDOWDESC,Open city window,Abrir janela da cidade
 #UILASTTURNS,,
-#UIPERTURN,per turn,
-#UIFOOD,Food,
-#UIGOLD,Gold,
-#UIMANA,Mana,
-#UISCIENCE,Research Points,
-#UIPOPULATION,Population,
-#UIBEING,Being,
-#UIFARMER,Farmers,
-#UIBUILDER,Builders,
-#UITRADER,Traders,
-#UISCIENTIST,Scientists,
-#UIDISCONTENT,Discontented,
-#UIDISCONTENTEDOVERPOPULATION,Overpopulated,
-#UIDISCONTENTEDTAXES,Over-taxed,
-#UIDISCONTENTEDARMY,Garrison,
-#UICHANNELING,Channeling,
-#UIALLUNITSINCOME,income from units,
-#UIALLUNITSUPKEEP,army upkeep,
-#UIENCHANTUPKEEP,enchantments upkeep,
-#UIDIPLOMACYPAY,diplomatic payments,
-#UIALCHEMYTO,converted to,
-#UIALCHEMYFROM,from,
-#UIRESEARCHFORCURRENT,for current research,
+#UIPERTURN,per turn,por turno
+#UIFOOD,Food,Comida
+#UIGOLD,Gold,Ouro
+#UIMANA,Mana,Mana
+#UISCIENCE,Research Points,Pontos de Pesquisa
+#UIPOPULATION,Population,População
+#UIBEING,Being,Ser
+#UIFARMER,Farmers,Agricultores
+#UIBUILDER,Builders,Construtores
+#UITRADER,Traders,Comerciantes
+#UISCIENTIST,Scientists,Cientistas
+#UIDISCONTENT,Discontented,Descontentes
+#UIDISCONTENTEDOVERPOPULATION,Overpopulated,Superpopulação
+#UIDISCONTENTEDTAXES,Over-taxed,Impostos excessivos
+#UIDISCONTENTEDARMY,Garrison,Guarnição
+#UICHANNELING,Channeling,Canalização
+#UIALLUNITSINCOME,income from units,renda das unidades
+#UIALLUNITSUPKEEP,army upkeep,manutenção do exército
+#UIENCHANTUPKEEP,enchantments upkeep,manutenção de encantamentos
+#UIDIPLOMACYPAY,diplomatic payments,pagamentos diplomáticos
+#UIALCHEMYTO,converted to,convertido para
+#UIALCHEMYFROM,from,de
+#UIRESEARCHFORCURRENT,for current research,para a pesquisa atual
 #UIBALANCE,,
-#UIBALANCECITY,from city,
-#UIPOPULATIONUPKEEP,city population,
-#UIPOPULATIONBASEGROWTH,base growth,
-#UIPOPULATIONOVER,overpopulation,
-#UIPOPULATIONNATURALGROWTH,natural growth,
-#UIPOPULATIONSTARVATION,starvation,
-#UIREQUIREDFOR,Required for:,
-#UISTARVATIONCITY,Starvation: city population decreases,
-#UIGIVEPERK,Gives perk:,
-#UIFORCLASSES,for classes:,
-#UIDAMAGE,Damage:,
-#UIDEFENCEFROM,Resistance:,
-#UIMOVEPOINTS,Movement Points:,
-#UIPASSABILITY,Passability:,
-#UIEXPINTURN,Exp in turn:,
-#UITURNSLEFT,Turns remaining:,
-#UITURNSACTS,"Acts, turns:",
-#UIADDACTION,Adds an action:,
-#UIPOISONED,Poisoned:,
-#UIREGENERATION,Regeneration:,
-#UIFLYING,Flying,
+#UIBALANCECITY,from city,da cidade
+#UIPOPULATIONUPKEEP,city population,população da cidade
+#UIPOPULATIONBASEGROWTH,base growth,crescimento base
+#UIPOPULATIONOVER,overpopulation,superpopulação
+#UIPOPULATIONNATURALGROWTH,natural growth,crescimento natural
+#UIPOPULATIONSTARVATION,starvation,fome
+#UIREQUIREDFOR,Required for:,Necessário para:
+#UISTARVATIONCITY,Starvation: city population decreases,Fome: a população da cidade diminui
+#UIGIVEPERK,Gives perk:,Concede a vantagem:
+#UIFORCLASSES,for classes:,para as classes:
+#UIDAMAGE,Damage:,Dano:
+#UIDEFENCEFROM,Resistance:,Resistência:
+#UIMOVEPOINTS,Movement Points:,Pontos de Movimento:
+#UIPASSABILITY,Passability:,Passabilidade:
+#UIEXPINTURN,Exp in turn:,Exp no turno:
+#UITURNSLEFT,Turns remaining:,Turnos restantes:
+#UITURNSACTS,"Acts, turns:","Atos, turnos:"
+#UIADDACTION,Adds an action:,Adiciona uma ação:
+#UIPOISONED,Poisoned:,Envenenado:
+#UIREGENERATION,Regeneration:,Regeneração:
+#UIFLYING,Flying,Voador
 #UIINVISIBLE,,
 #UITRUESIGHT,,
-#UIPARALYZED,Paralyzed,
-#UIDISPELLABLE,Dispellable,
-#UIUNITPOWER,Unit power:,
-#UIHEAL,Heals:,
-#UIBUFF,Blessing:,
-#UIDEBUFF,Bane:,
-#UISUMMON,Summons:,
-#UICOOLDOWN,Cooldown:,
-#UIRESEARCHREPUTATION,Reputation to research:,
-#UICASTINGREPUTATION,Reputation to cast:,
-#UIRESEARCHTIME,Research time:,
-#UICASTINGTIME,Casting time:,
+#UIPARALYZED,Paralyzed,Paralisado
+#UIDISPELLABLE,Dispellable,Dissipável
+#UIUNITPOWER,Unit power:,Poder da unidade:
+#UIHEAL,Heals:,Cura:
+#UIBUFF,Blessing:,Bênção:
+#UIDEBUFF,Bane:,Perdição:
+#UISUMMON,Summons:,Invoca:
+#UICOOLDOWN,Cooldown:,Tempo de recarga:
+#UIRESEARCHREPUTATION,Reputation to research:,Reputação para pesquisar:
+#UICASTINGREPUTATION,Reputation to cast:,Reputação para conjurar:
+#UIRESEARCHTIME,Research time:,Tempo de pesquisa:
+#UICASTINGTIME,Casting time:,Tempo de conjuração:
 #UIFOUNDATE,,
-#UITELEPORT,Teleport,
-#UIDISPEL,Dispel,
-#UIAOE,Area of effect:,
-#UINOAPPLYCOOLDOWNLEFT,"Cooldown, turns:",
-#UINOAPPLYNOMP,Not enough movement points,
-#UINOAPPLYFOUNDATE,A city cannot be founded here - too close to another city or terrain not appropriate,
-#UINOAPPLYWASAPPLIED,Already used this turn,
-#UICLICKTOSELECT,Left-click to select,
-#UICLICKTOCANCEL,Left-click to cancel,
-#UIRIGHTCLICKTOINFO,Right-click to show info,
-#UIRIGHTCLICKTOCANCEL,Right-click to cancel,
-#UIUNKNOWNPERKOWNER,Dark programmer (BAG),
-#UILOSTHP,Lost HP,
+#UITELEPORT,Teleport,Teleporte
+#UIDISPEL,Dispel,Dissipar
+#UIAOE,Area of effect:,Área de efeito:
+#UINOAPPLYCOOLDOWNLEFT,"Cooldown, turns:","Recarga, turnos:"
+#UINOAPPLYNOMP,Not enough movement points,Pontos de movimento insuficientes
+#UINOAPPLYFOUNDATE,A city cannot be founded here - too close to another city or terrain not appropriate,Não é possível fundar uma cidade aqui - muito perto de outra cidade ou terreno inadequado
+#UINOAPPLYWASAPPLIED,Already used this turn,Já usado neste turno
+#UICLICKTOSELECT,Left-click to select,Clique esquerdo para selecionar
+#UICLICKTOCANCEL,Left-click to cancel,Clique esquerdo para cancelar
+#UIRIGHTCLICKTOINFO,Right-click to show info,Clique direito para mostrar informações
+#UIRIGHTCLICKTOCANCEL,Right-click to cancel,Clique direito para cancelar
+#UIUNKNOWNPERKOWNER,Dark programmer (BAG),Programador sombrio (BAG)
+#UILOSTHP,Lost HP,PV perdidos
 #UINOATTACKNOMP,,
-#UINOATTACKMELEEFLYING,Cannot attack a flying unit in melee,
+#UINOATTACKMELEEFLYING,Cannot attack a flying unit in melee,Não pode atacar uma unidade voadora no corpo a corpo
 #UINOMOVENOMP,,
-#UINOMOVEIMPASSIBLE,Impassible terrain,
-#UIGAMESAVED,Game saved,
-#UIGODRELATION_0,Hatred,
-#UIGODRELATION_1,Enmity,
-#UIGODRELATION_2,Indifference,
-#UIGODRELATION_3,Sympathy,
-#UIGODRELATION_4,Love,
-#UIDIPRELATIONSHINT,Relation to you,
-#UIDIPTALKSYOURSIDE,You,
-#UIBUTDIPTALKS,Negotiations,
-#UIBUTDIPTALKS_HINT,Start negotiations,
-#UIBUTDIPRELATALL_HINT,Show / hide other Great Mages on gods circle,
-#UIBUTDIPRELATBUFFS_HINT,Show / hide blessings and banes on Great Mage factions,
-#UIBUTDIPRELATINFO_HINT,Show description / stats of the selected Great Mage,
-#UIFRACTIONDESTROYED,Great Mage is defeated,
-#UIFRACTIONUNKNOWN,Unknown Great Mage,
-#UIWORLDUNKNOWN,Unknown world,
-#UIDIPMSGWAR,War has been declared!,
-#UIDIPMSGCONTRACT,Negotiations are successful!,
-#UIDIPMSGTRADE,Trade completed successfully!,
-#UIDIPMSGDEMANDOK,The demand has been accepted.,
-#UIDIPMSGDEMANDFAIL,"The demand is refused, and war declared!",
-#UIDIPMSGGIFT,Gift accepted.,
-#UIDIPMSGBREAK,The treaty is broken.,
-#UIDIPBTOFFER,Offer,
-#UIDIPBTDEMAND,Demand,
-#UIDIPBTWAR,War!,
-#UIDIPBTBREAK,Break!,
-#UIDIPOFFERGIFT,Offer a gift,
-#UIDIPOFFERNORM,Acceptable proposal,
-#UIDIPOFFERGOOD,Generous offer,
-#UIDIPOFFERBAD,Unacceptable proposal,
-#UIDIPOFFERWAR,Declare war,
+#UINOMOVEIMPASSIBLE,Impassible terrain,Terreno intransponível
+#UIGAMESAVED,Game saved,Jogo salvo
+#UIGODRELATION_0,Hatred,Ódio
+#UIGODRELATION_1,Enmity,Hostilidade
+#UIGODRELATION_2,Indifference,Indiferença
+#UIGODRELATION_3,Sympathy,Simpatia
+#UIGODRELATION_4,Love,Amor
+#UIDIPRELATIONSHINT,Relation to you,Relação com você
+#UIDIPTALKSYOURSIDE,You,Você
+#UIBUTDIPTALKS,Negotiations,Negociações
+#UIBUTDIPTALKS_HINT,Start negotiations,Iniciar negociações
+#UIBUTDIPRELATALL_HINT,Show / hide other Great Mages on gods circle,Mostrar / ocultar outros Grandes Magos no círculo dos deuses
+#UIBUTDIPRELATBUFFS_HINT,Show / hide blessings and banes on Great Mage factions,Mostrar / ocultar bênçãos e perdições nas facções dos Grandes Magos
+#UIBUTDIPRELATINFO_HINT,Show description / stats of the selected Great Mage,Mostrar descrição / estatísticas do Grande Mago selecionado
+#UIFRACTIONDESTROYED,Great Mage is defeated,O Grande Mago foi derrotado
+#UIFRACTIONUNKNOWN,Unknown Great Mage,Grande Mago desconhecido
+#UIWORLDUNKNOWN,Unknown world,Mundo desconhecido
+#UIDIPMSGWAR,War has been declared!,Guerra declarada!
+#UIDIPMSGCONTRACT,Negotiations are successful!,As negociações foram um sucesso!
+#UIDIPMSGTRADE,Trade completed successfully!,Comércio concluído com sucesso!
+#UIDIPMSGDEMANDOK,The demand has been accepted.,A exigência foi aceita.
+#UIDIPMSGDEMANDFAIL,"The demand is refused, and war declared!","A exigência foi recusada, e a guerra foi declarada!"
+#UIDIPMSGGIFT,Gift accepted.,Presente aceito.
+#UIDIPMSGBREAK,The treaty is broken.,O tratado foi rompido.
+#UIDIPBTOFFER,Offer,Ofertar
+#UIDIPBTDEMAND,Demand,Exigir
+#UIDIPBTWAR,War!,Guerra!
+#UIDIPBTBREAK,Break!,Romper!
+#UIDIPOFFERGIFT,Offer a gift,Oferecer um presente
+#UIDIPOFFERNORM,Acceptable proposal,Proposta aceitável
+#UIDIPOFFERGOOD,Generous offer,Oferta generosa
+#UIDIPOFFERBAD,Unacceptable proposal,Proposta inaceitável
+#UIDIPOFFERWAR,Declare war,Declarar guerra
 #UIDIPOFFERDEMAND,,
-#UIDIPOFFERBREAK,Break the treaty,
+#UIDIPOFFERBREAK,Break the treaty,Romper o tratado
 #DLGPLAYER,The player,
 #DLGPLAYEROVER,Defeat!,
 #DLGPLAYERVICTORY,Victory!,
@@ -3849,58 +3851,58 @@ By defeating the avatar of a god, he was rewarded by its domain and gained its p
 #ARCH_E_FOOD_DESC,Acquire 50 food production points per turn.,
 #ARCH_M_FOOD_NAME,Agrarian,
 #ARCH_M_FOOD_DESC,Acquire 100 food production points per turn.,
-#UIDESTROYBUILDING_HINT,Switch to demolish mode,
-#UISHOWALLBUILDING_HINT,Show all buildings,
-#UINOMOVEPARALYZED,Unit is stunned!,
-#UIFRACTIONSELECT_TITLE,Select a rival Great Mage to target,
-#UIFRACTIONSELECTNOTARGET,No available targets for the spell,
-#UICRITICALHIT,Critical hit!,
-#UIFLEETRUN,The fleet-footed unit has escaped!,
-#UITURNOF,Turn:,
-#UIHEALINGPOWER,Healing Power:,
-#UIVAMPIRISM,Vampirism:,
-#UIHATRED,Hates:,
-#UIQUEST,Quest,
-#UIQMTRADEGUILD,Trade Guild,
-#UIQMADVISOR,Advisor,
-#UIREFUSE,Refuse,
-#UIQRVICTORY,Game Victory,
-#UIHEXCANBUILD,Can build,
-#UIWORLDCONFIG,World Config,
-#UIFRACTIONSCOUNT_TEXT,Rival Great mages,
-#UIADDWORLDSCOUNT_TEXT,Additional worlds,
-#UIDIPBTACCEPT,Accept,
-#UIMAGECONFIG,Character,
-#UIFRACTIONCOLORLIST,Color,
-#UIMAGEDESCTITLE,Biography,
-#UIPERKSTITLE,PERKS,
-#UISPELLSTITLE,SPELLS,
+#UIDESTROYBUILDING_HINT,Switch to demolish mode,Alternar para o modo de demolição
+#UISHOWALLBUILDING_HINT,Show all buildings,Mostrar todos os edifícios
+#UINOMOVEPARALYZED,Unit is stunned!,A unidade está atordoada!
+#UIFRACTIONSELECT_TITLE,Select a rival Great Mage to target,Selecione um Grande Mago rival como alvo
+#UIFRACTIONSELECTNOTARGET,No available targets for the spell,Nenhum alvo disponível para a magia
+#UICRITICALHIT,Critical hit!,Golpe crítico!
+#UIFLEETRUN,The fleet-footed unit has escaped!,A unidade rápida escapou!
+#UITURNOF,Turn:,Turno:
+#UIHEALINGPOWER,Healing Power:,Poder de Cura:
+#UIVAMPIRISM,Vampirism:,Vampirismo:
+#UIHATRED,Hates:,Odeia:
+#UIQUEST,Quest,Missão
+#UIQMTRADEGUILD,Trade Guild,Guilda do Comércio
+#UIQMADVISOR,Advisor,Conselheiro
+#UIREFUSE,Refuse,Recusar
+#UIQRVICTORY,Game Victory,Vitória no Jogo
+#UIHEXCANBUILD,Can build,Pode construir
+#UIWORLDCONFIG,World Config,Configuração do Mundo
+#UIFRACTIONSCOUNT_TEXT,Rival Great mages,Grandes Magos rivais
+#UIADDWORLDSCOUNT_TEXT,Additional worlds,Mundos adicionais
+#UIDIPBTACCEPT,Accept,Aceitar
+#UIMAGECONFIG,Character,Personagem
+#UIFRACTIONCOLORLIST,Color,Cor
+#UIMAGEDESCTITLE,Biography,Biografia
+#UIPERKSTITLE,PERKS,VANTAGENS
+#UISPELLSTITLE,SPELLS,MAGIAS
 #UIOPTIONSTITLE,,
-#UIOPTIONSMENUVIDEO,Video,
-#UIOPTIONSMENUSOUND,Sound,
-#UIOPTIONSDICLAMER,"Note that options are applied automatically upon selection. If you set an unsupported resolution, please restart the game in Safe Mode.",
-#UIOPTIONSVIDEORESOLUTION,Resolution,
-#UIOPTIONSVIDEOQUALITY,Video Quality,
-#UIOPTIONSVIDEOSHADOW,Shadows Quality,
-#UIOPTIONSVIDEOCLOUDS,Clouds Quality,
-#UIOPTIONSVIDEOLANDSCAPE,Landscape Quality,
-#UIOPTIONSVIDEOFX,FX Quality,
-#UIOPTIONSVIDEOWATER,Water Quality,
-#UIOPTIONSVIDEOWINDOWED,Windowed mode,
-#UIOPTIONSVIDEOHEXGRID,Show hex grid,
-#UIOPTIONSSOUNDMASTER,Master Volume,
-#UIOPTIONSSOUNDMUSIC,Music Volume,
-#UIOPTIONSSOUNDSFX,SFX Volume,
-#UIOPTIONSSOUNDVOICE,Voice Volume,
-#UIOPTIONSSOUNDAMBIENCE,Ambience Volume,
-#UIOPTIONSQUALOFF,Off,
-#UIOPTIONSQUALMINIMAL,Minimal,
-#UIOPTIONSQUALLOW,Low,
-#UIOPTIONSQUALMEDIUM,Medium,
-#UIOPTIONSQUALHIGH,High,
-#UIOPTIONSQUALHIGEST,Highest,
-#UIOPTIONSQUALBEST,Best,
-#UIOPTIONSQUALCUSTOM,Custom,
+#UIOPTIONSMENUVIDEO,Video,Vídeo
+#UIOPTIONSMENUSOUND,Sound,Som
+#UIOPTIONSDICLAMER,"Note that options are applied automatically upon selection. If you set an unsupported resolution, please restart the game in Safe Mode.","As opções são aplicadas automaticamente ao serem selecionadas. Se você definir uma resolução não suportada, reinicie o jogo no Modo Seguro."
+#UIOPTIONSVIDEORESOLUTION,Resolution,Resolução
+#UIOPTIONSVIDEOQUALITY,Video Quality,Qualidade de Vídeo
+#UIOPTIONSVIDEOSHADOW,Shadows Quality,Qualidade das Sombras
+#UIOPTIONSVIDEOCLOUDS,Clouds Quality,Qualidade das Nuvens
+#UIOPTIONSVIDEOLANDSCAPE,Landscape Quality,Qualidade da Paisagem
+#UIOPTIONSVIDEOFX,FX Quality,Qualidade dos Efeitos
+#UIOPTIONSVIDEOWATER,Water Quality,Qualidade da Água
+#UIOPTIONSVIDEOWINDOWED,Windowed mode,Modo janela
+#UIOPTIONSVIDEOHEXGRID,Show hex grid,Mostrar grade de hexágonos
+#UIOPTIONSSOUNDMASTER,Master Volume,Volume Geral
+#UIOPTIONSSOUNDMUSIC,Music Volume,Volume da Música
+#UIOPTIONSSOUNDSFX,SFX Volume,Volume dos Efeitos
+#UIOPTIONSSOUNDVOICE,Voice Volume,Volume das Vozes
+#UIOPTIONSSOUNDAMBIENCE,Ambience Volume,Volume Ambiente
+#UIOPTIONSQUALOFF,Off,Desligado
+#UIOPTIONSQUALMINIMAL,Minimal,Mínima
+#UIOPTIONSQUALLOW,Low,Baixa
+#UIOPTIONSQUALMEDIUM,Medium,Média
+#UIOPTIONSQUALHIGH,High,Alta
+#UIOPTIONSQUALHIGEST,Highest,Máxima
+#UIOPTIONSQUALBEST,Best,Melhor
+#UIOPTIONSQUALCUSTOM,Custom,Personalizada
 #UIMAPSIZE1,S,
 #UIMAPSIZE2,M,
 #UIMAPSIZE3,L,
@@ -4120,89 +4122,89 @@ By defeating the avatar of a god, he was rewarded by its domain and gained its p
 #Q_KRYPTA_KILL_AGRELA_SUCCESS,You have killed the Avatar of Agrela!,
 #Q_KRYPTA_KILL_AGRELA_FAIL,You failed to kill the Avatar of Agrela!,
 #ADVISER,,
-#UICLICKMEUNITTASKSTOPPED,Unit has no tasks,
-#UINEWSUNITTASKSTOPPED_HINT,A unit has finished all its tasks,
+#UICLICKMEUNITTASKSTOPPED,Unit has no tasks,A unidade não tem tarefas
+#UINEWSUNITTASKSTOPPED_HINT,A unit has finished all its tasks,Uma unidade terminou todas as suas tarefas
 #UINEWSWARDECLARED_HINT,,
-#UINEWSPEACEDECLARED_HINT,Peace has been proclaimed!,
-#UINEWSBREAKALLIANCE_HINT,Alliance has been broken!,
-#UINEWSBREAKPACT_HINT,Non-aggressive pact has been broken!,
-#UISTEALFROMTARGET,Steal from the target:,
-#UIGIVETOCASTER,Give the caster:,
-#UISELFDESTRUCT,"Self-destructs unit, when the perk expires",
-#UIHEALABILITY,Healing this unit:,
-#UIMODIFYCOOLDOWNS,Change the cooldowns of all actions:,
-#UISPECIALIMMUNITYBADENCHANT,Immune to banes,
-#UISPECIALIMMUNITYDISPEL,Cannot dispel any blessing/curse,
-#UIWATERWALK,Unit can walk on water,
-#UIPUTDEBUFF,Applies the curse:,
-#UICONFIRMDESTROYCITY,Destroy this city?,
-#UIOPENPANEL_HINT,Open panel,
-#UICLOSEPANEL_HINT,Close panel,
-#UICITYNEXT_HINT,Next city,
-#UICITYPREV_HINT,Previous city,
-#UICITYRENAME_HINT,Rename the city,
-#UICITYDESTROY_HINT,Destroy the city,
+#UINEWSPEACEDECLARED_HINT,Peace has been proclaimed!,A paz foi proclamada!
+#UINEWSBREAKALLIANCE_HINT,Alliance has been broken!,A aliança foi rompida!
+#UINEWSBREAKPACT_HINT,Non-aggressive pact has been broken!,O pacto de não agressão foi rompido!
+#UISTEALFROMTARGET,Steal from the target:,Roubar do alvo:
+#UIGIVETOCASTER,Give the caster:,Dar ao conjurador:
+#UISELFDESTRUCT,"Self-destructs unit, when the perk expires",A unidade se autodestrói quando a vantagem expira
+#UIHEALABILITY,Healing this unit:,Curando esta unidade:
+#UIMODIFYCOOLDOWNS,Change the cooldowns of all actions:,Muda os tempos de recarga de todas as ações:
+#UISPECIALIMMUNITYBADENCHANT,Immune to banes,Imune a perdições
+#UISPECIALIMMUNITYDISPEL,Cannot dispel any blessing/curse,Não pode dissipar bênção/maldição alguma
+#UIWATERWALK,Unit can walk on water,A unidade pode andar sobre a água
+#UIPUTDEBUFF,Applies the curse:,Aplica a maldição:
+#UICONFIRMDESTROYCITY,Destroy this city?,Destruir esta cidade?
+#UIOPENPANEL_HINT,Open panel,Abrir painel
+#UICLOSEPANEL_HINT,Close panel,Fechar painel
+#UICITYNEXT_HINT,Next city,Próxima cidade
+#UICITYPREV_HINT,Previous city,Cidade anterior
+#UICITYRENAME_HINT,Rename the city,Renomear a cidade
+#UICITYDESTROY_HINT,Destroy the city,Destruir a cidade
 #UMODIFYCASTINGTIME,Casting speed:,
-#UIRESSURECT,Resurrect,
-#UIRESSURECTLIST_TITLE,Choose a unit to resurrect,
-#UIRESSURECTLISTEMPTY,Resurrect list is empty,
-#UIFLEETRUNINFORECAST,Unit will run from battle,
-#UIQUESTTARGET_HINT,Move camera to the quest target,
-#UIREFUSE_HINT,Reject the quest and accept the penalty.,
-#UICHANGEINCOMEDAMAGE,changes to incoming damage,
-#UIIMMUNE_DESC,total protection,
-#UIFORWARD_HINT,To next window,
-#UIBACK_HINT,To previous window,
-#UIDIFFICULTY_HINT,To difficulty selection window,
-#UIWORLDCONFIG_HINT,To world config window,
-#UIMAGECONFIG_HINT,To Great Mage selection,
-#UISTARTGAME_HINT,Start game,
-#UICUSTOMIZE_HINT,Customize your Great Mage,
-#UIPREGENERATED_HINT,Select the pre-generated Great Mage,
-#UINEXTGREATMAGE_HINT,Next Great Mage,
-#UIPREVGREATMAGE_HINT,Previous Great Mage,
-#UINEXTAVATAR_HINT,Next Portrait,
-#UIPREVAVATAR_HINT,Previous Portrait,
-#UIRACESLIST_HINT,Click to choose a starting race,
-#UIFRACTIONCOLORSELECT_HINT,Click to select the faction color,
-#UIGIFTRESOURCE,Give:,
-#UIPOINTSLEFT_HINT,Selecting and deselecting perks adds or removes points from the pool.,
-#UIMAGERENAME_HINT,Rename the Great Mage,
-#UIOPENPANELCAST_HINT,Open / close spell casting panel,
-#UIOPENPANELRESEARCH_HINT,Open / close spell research panel,
-#UIOPENPANELWORLD_HINT,Open / close worlds panel,
-#UIOPENDIPLOMACYRELATIONS_HINT,Open diplomatic relations window,
-#UIOPENINGAMEMENU,Open Menu,
-#UINEXTUNIT_HINT,To next unit,
-#UIPREVUNIT_HINT,To previous unit,
-#UICONTINUE_HINT,Continues the game,
-#UICAPITOLCHANGE,Do you wish to move your capitol to that city?,
-#UIRESOURCEINFO,"Certain special buildings can be constructed on this resource, if it falls inside a city's boundaries.",
-#UIDENINFO,Can be looted by any unit.,
-#UIRESSURECTNOTE,The resurrected unit will appear in your capitol.,
-#UIREQUIREDBUILD,Required:,
-#UINOTPASSWARALLIANCE,Cannot enter the territory of the Great mage -- neither at war nor in alliance.,
-#UINOTALKS,The Great Mage does not wish to speak with you now.,
-#UIDONOTSHOW,Do not show hints.,
-#UIOPTSHOWADVISER,Show hints.,
-#UIBUILDTREE,Building Tree,
-#UIRELATIONSBADMAGES,Your relationship with the Great Mage has worsened!,
-#UIRELATIONSBADGODS,Your relationship with the God has worsened!,
-#UIBATTLEPERFECT,Great victory!,
-#UIBATTLEGOOD,Sound victory!,
+#UIRESSURECT,Resurrect,Ressuscitar
+#UIRESSURECTLIST_TITLE,Choose a unit to resurrect,Escolha uma unidade para ressuscitar
+#UIRESSURECTLISTEMPTY,Resurrect list is empty,A lista de ressurreição está vazia
+#UIFLEETRUNINFORECAST,Unit will run from battle,A unidade fugirá da batalha
+#UIQUESTTARGET_HINT,Move camera to the quest target,Mover a câmera para o alvo da missão
+#UIREFUSE_HINT,Reject the quest and accept the penalty.,Rejeitar a missão e aceitar a penalidade.
+#UICHANGEINCOMEDAMAGE,changes to incoming damage,muda o dano recebido
+#UIIMMUNE_DESC,total protection,proteção total
+#UIFORWARD_HINT,To next window,Para a próxima janela
+#UIBACK_HINT,To previous window,Para a janela anterior
+#UIDIFFICULTY_HINT,To difficulty selection window,Para a janela de seleção de dificuldade
+#UIWORLDCONFIG_HINT,To world config window,Para a janela de configuração do mundo
+#UIMAGECONFIG_HINT,To Great Mage selection,Para a seleção do Grande Mago
+#UISTARTGAME_HINT,Start game,Iniciar jogo
+#UICUSTOMIZE_HINT,Customize your Great Mage,Personalizar seu Grande Mago
+#UIPREGENERATED_HINT,Select the pre-generated Great Mage,Selecionar o Grande Mago pré-gerado
+#UINEXTGREATMAGE_HINT,Next Great Mage,Próximo Grande Mago
+#UIPREVGREATMAGE_HINT,Previous Great Mage,Grande Mago anterior
+#UINEXTAVATAR_HINT,Next Portrait,Próximo Retrato
+#UIPREVAVATAR_HINT,Previous Portrait,Retrato anterior
+#UIRACESLIST_HINT,Click to choose a starting race,Clique para escolher uma raça inicial
+#UIFRACTIONCOLORSELECT_HINT,Click to select the faction color,Clique para selecionar a cor da facção
+#UIGIFTRESOURCE,Give:,Dar:
+#UIPOINTSLEFT_HINT,Selecting and deselecting perks adds or removes points from the pool.,Selecionar e deselecionar vantagens adiciona ou remove pontos da reserva.
+#UIMAGERENAME_HINT,Rename the Great Mage,Renomear o Grande Mago
+#UIOPENPANELCAST_HINT,Open / close spell casting panel,Abrir / fechar o painel de conjuração
+#UIOPENPANELRESEARCH_HINT,Open / close spell research panel,Abrir / fechar o painel de pesquisa de magias
+#UIOPENPANELWORLD_HINT,Open / close worlds panel,Abrir / fechar o painel de mundos
+#UIOPENDIPLOMACYRELATIONS_HINT,Open diplomatic relations window,Abrir a janela de relações diplomáticas
+#UIOPENINGAMEMENU,Open Menu,Abrir Menu
+#UINEXTUNIT_HINT,To next unit,Para a próxima unidade
+#UIPREVUNIT_HINT,To previous unit,Para a unidade anterior
+#UICONTINUE_HINT,Continues the game,Continua o jogo
+#UICAPITOLCHANGE,Do you wish to move your capitol to that city?,Deseja mover sua capital para essa cidade?
+#UIRESOURCEINFO,"Certain special buildings can be constructed on this resource, if it falls inside a city's boundaries.","Certos edifícios especiais podem ser construídos neste recurso, se ele estiver dentro dos limites de uma cidade."
+#UIDENINFO,Can be looted by any unit.,Pode ser saqueado por qualquer unidade.
+#UIRESSURECTNOTE,The resurrected unit will appear in your capitol.,A unidade ressuscitada aparecerá em sua capital.
+#UIREQUIREDBUILD,Required:,Necessário:
+#UINOTPASSWARALLIANCE,Cannot enter the territory of the Great mage -- neither at war nor in alliance.,Não pode entrar no território do Grande Mago — nem em guerra nem em aliança.
+#UINOTALKS,The Great Mage does not wish to speak with you now.,O Grande Mago não quer falar com você agora.
+#UIDONOTSHOW,Do not show hints.,Não mostrar dicas.
+#UIOPTSHOWADVISER,Show hints.,Mostrar dicas.
+#UIBUILDTREE,Building Tree,Árvore de Edifícios
+#UIRELATIONSBADMAGES,Your relationship with the Great Mage has worsened!,Sua relação com o Grande Mago piorou!
+#UIRELATIONSBADGODS,Your relationship with the God has worsened!,Sua relação com o Deus piorou!
+#UIBATTLEPERFECT,Great victory!,Grande vitória!
+#UIBATTLEGOOD,Sound victory!,Vitória sólida!
 #UIBATTLESOSO,,
-#UIBATTLEDRAW,Equal fight.,
-#UIBATTLEBAD,Hard-fought defeat!,
-#UIBATTLEWORST,Terrible defeat!,
-#UIOFFER,Offer:,
-#UIDEMAND,Demand:,
-#UIREWRITESAVE,Do you want to over-write the savegame?,
-#UIDELETESAVE,Do you want to delete the savegame?,
-#UIEXITMENU,Exit to Main Menu?,
-#UIADDLORD,Adds the lord to your army:,
-#UIADDSPELL,Gives the spell:,
-#UIOPTIONSVIDEOTEXTURE,Texture Quality,
-#UIOPTIONSVIDEOMODEL,Model Quality,
+#UIBATTLEDRAW,Equal fight.,Luta igualada.
+#UIBATTLEBAD,Hard-fought defeat!,Derrota difícil!
+#UIBATTLEWORST,Terrible defeat!,Derrota terrível!
+#UIOFFER,Offer:,Oferta:
+#UIDEMAND,Demand:,Exigência:
+#UIREWRITESAVE,Do you want to over-write the savegame?,Deseja sobrescrever o jogo salvo?
+#UIDELETESAVE,Do you want to delete the savegame?,Deseja excluir o jogo salvo?
+#UIEXITMENU,Exit to Main Menu?,Sair para o Menu Principal?
+#UIADDLORD,Adds the lord to your army:,Adiciona o Lorde ao seu exército:
+#UIADDSPELL,Gives the spell:,Concede a magia:
+#UIOPTIONSVIDEOTEXTURE,Texture Quality,Qualidade das Texturas
+#UIOPTIONSVIDEOMODEL,Model Quality,Qualidade dos Modelos
 #BLD_A_LIZARDMAN_SHAMAN_GUILD,House of Secrets,
 #BLD_A_LIZARDMAN_SHAMAN_GUILD_DESC,bld_a_lizardman_shaman_guild_desc,
 #ACT_LIZARD_SUMMON_TOTEM,Summon a Totem,
@@ -4247,14 +4249,14 @@ By defeating the avatar of a god, he was rewarded by its domain and gained its p
 #UNIT_LORD_BLADEMASTER_HINT,,
 #UNIT_LORD_BLADEMASTER_DESC,lord_blademaster,
 #UNIT_LORD_BLADEMASTER_TEXT,"""Schwarz the Terminator became High Blademaster because nobody ever dared to answer his simple question: 'I'll be the boss. Any questions?'"" (From ""The Overall Description of Everything"" by Master Alfus Bumblegate)",
-#UIOPTIONSSHOWTUTORIAL,Show tutorial,
+#UIOPTIONSSHOWTUTORIAL,Show tutorial,Mostrar tutorial
 #STATUS_FEAR,Enemies always retreat after fights,
-#UIONGOINCONSTRUCTION,Construction is already in progress,
-#UINOPOPULATION,There is insufficient population,
-#UINOPLACE,There are no free construction sites for new buildings,
-#UILOWCITYLEVEL,City is not big enough,
-#UIENCHANTMENTS,Enchantments:,
-#UIENTERPORTAL,Do you want to send the unit into the portal?,
+#UIONGOINCONSTRUCTION,Construction is already in progress,A construção já está em andamento
+#UINOPOPULATION,There is insufficient population,População insuficiente
+#UINOPLACE,There are no free construction sites for new buildings,Não há locais livres de construção para novos edifícios
+#UILOWCITYLEVEL,City is not big enough,A cidade não é grande o suficiente
+#UIENCHANTMENTS,Enchantments:,Encantamentos:
+#UIENTERPORTAL,Do you want to send the unit into the portal?,Deseja enviar a unidade para o portal?
 #MAGE_F_LIZARD_QUEEN,Malinalxochi,
 #MAGE_F_LIZARD_QUEEN_DESC,"""The wizard queen of Koatls is highly praised for her cruelty, and her power over her reptile kin. Some even believe her to be a goddess, although this point of view is fiercely debated by the Conclave of High Priests. The most outspoken have even demanded a vote to banish all Koatls from Ardania, but as the Koatls and their queen are still here, the measure can be considered a failure. And the power of Malinalxochi herself was in no small part responsible for this."" (From ""The Overall Description of Everything"" by Master Alfus Bumblegate)",
 #ASKS_F_LIZARD_QUEEN_START,You know that I have come here to rule!,
@@ -4266,35 +4268,35 @@ By defeating the avatar of a god, he was rewarded by its domain and gained its p
 #ASKS_F_LIZARD_QUEEN_FORCED_PEACE,"I bend not before you, but before the wishes of Ehecatl!",
 #ASKS_F_LIZARD_QUEEN_TALKS,I will speak to you!,
 #ASKS_F_LIZARD_QUEEN_TALKS_ASKED,You may speak to me…,
-#UINEWSAVATAR_HINT,enters the realm of Ardania to show the full might of its wrath to,
-#UITOCAPITAL_HINT,View your capital city,
+#UINEWSAVATAR_HINT,enters the realm of Ardania to show the full might of its wrath to,entra no reino de Ardania para mostrar todo o poder de sua fúria a
+#UITOCAPITAL_HINT,View your capital city,Ver sua cidade capital
 #SP_ARC_FR_MAGIC_BOOST,Agile Mind,
 #SP_ARC_FR_MAGIC_BOOST_DESC,Reduces the spell casting time of a Great Mage.,
 #PERK_FR_MAGIC_BOOST,,
 #PERK_FR_MAGIC_BOOST_DESC,perk_fr_magic_boost_desc,
 #NEIGHBOURFRIENDUNIT,Effect is applied to all neighboring friendly units,
 #NEIGHBOURENEMYUNIT,Effect is applied to all neighboring enemy units,
-#UIBALANCEOTHERCITY,Other cities,
-#UIDESTROYTARGETBUILD,Destroy unfortified target building.,
-#UIBUILDONRESOURCE,can be built on,
-#UIBUILDTYPEEXIST,A building of this type already has been built in one of your cities.,
-#UIBUILDTYPENOTEXIST,There are no such buildings in your domain yet.,
-#UICLICKMERECRUIRINGNEW,New unit,
-#UINEWSRECRUITINGNEW_HINT,can be recruited in the city of,
-#UINEWSEVENTSPAWNLOCATION_HINT,!,
-#UISPAWNBEAST,The dens of dangerous beasts are now everywhere! It is necessary to clear the land of this menace!,
-#UISPAWNFLY,The nests of terrible flying creatures have appered everywhere! It is necessary to clear the land from this invasion!,
-#UISPAWNELEMENTAL,Ogres and elementals have spawned all over Ardania! You have to deal with them!,
-#UISPAWNROUGE,"Rogues, bandits and scum of all sorts have come to Ardania. Find their lairs and destroy them all!",
-#UISPAWNDEMON,Demons have entered our plane! You have to find and destroy all of their portals!,
-#UISPAWNNECROS,Wild uncontrolled undeads roam Ardania. To get rid of them you have to destroy their dens!,
-#UISPAWNCHEST,Blessed be the day! Reports of numerous sighting of treasures come from all over Ardania! Be quick to find those gifts!,
-#UINEWSUNITYCASTINGSTART_HINT,has begun casting,
-#UINEWSCASTINGCANCEL_HINT,has disrupted your spell.,
-#UINEWSFINDPORTAL_HINT,You found a mystic portal!,
-#UINEWSTEMPLECOMPLETE_HINT,Temple construction is complete!,
-#UITOCITY,To the city,
-#UIRECRUITINGINFOTEXT,A new unit is available!,
+#UIBALANCEOTHERCITY,Other cities,Outras cidades
+#UIDESTROYTARGETBUILD,Destroy unfortified target building.,Destrói o edifício alvo sem fortificação.
+#UIBUILDONRESOURCE,can be built on,pode ser construído sobre
+#UIBUILDTYPEEXIST,A building of this type already has been built in one of your cities.,Um edifício deste tipo já foi construído em uma de suas cidades.
+#UIBUILDTYPENOTEXIST,There are no such buildings in your domain yet.,Ainda não há edifícios assim no seu domínio.
+#UICLICKMERECRUIRINGNEW,New unit,Nova unidade
+#UINEWSRECRUITINGNEW_HINT,can be recruited in the city of,pode ser recrutada na cidade de
+#UINEWSEVENTSPAWNLOCATION_HINT,!,!
+#UISPAWNBEAST,The dens of dangerous beasts are now everywhere! It is necessary to clear the land of this menace!,As tocas de feras perigosas estão agora por toda parte! É preciso limpar a terra dessa ameaça!
+#UISPAWNFLY,The nests of terrible flying creatures have appered everywhere! It is necessary to clear the land from this invasion!,Os ninhos de criaturas voadoras terríveis apareceram por toda parte! É preciso limpar a terra dessa invasão!
+#UISPAWNELEMENTAL,Ogres and elementals have spawned all over Ardania! You have to deal with them!,Ogros e elementais surgiram por toda Ardania! Você precisa lidar com eles!
+#UISPAWNROUGE,"Rogues, bandits and scum of all sorts have come to Ardania. Find their lairs and destroy them all!","Ladinos, bandidos e escória de todo tipo vieram para Ardania. Encontre seus covis e destrua todos!"
+#UISPAWNDEMON,Demons have entered our plane! You have to find and destroy all of their portals!,Demônios entraram em nosso plano! Você precisa encontrar e destruir todos os seus portais!
+#UISPAWNNECROS,Wild uncontrolled undeads roam Ardania. To get rid of them you have to destroy their dens!,"Mortos-vivos selvagens e descontrolados vagam por Ardania. Para se livrar deles, destrua seus covis!"
+#UISPAWNCHEST,Blessed be the day! Reports of numerous sighting of treasures come from all over Ardania! Be quick to find those gifts!,Abençoado seja o dia! Relatos de numerosos tesouros avistados chegam de toda Ardania! Seja rápido em encontrar esses presentes!
+#UINEWSUNITYCASTINGSTART_HINT,has begun casting,começou a conjurar
+#UINEWSCASTINGCANCEL_HINT,has disrupted your spell.,interrompeu sua magia.
+#UINEWSFINDPORTAL_HINT,You found a mystic portal!,Você encontrou um portal místico!
+#UINEWSTEMPLECOMPLETE_HINT,Temple construction is complete!,A construção do templo foi concluída!
+#UITOCITY,To the city,Para a cidade
+#UIRECRUITINGINFOTEXT,A new unit is available!,Uma nova unidade está disponível!
 #HATRED,,
 #FINISHER,Bonus to attack on weakened units,
 #ASKS_F_AGRELA_PRIESTESS_OFFENSE,Priestess - You must be more careful with area spells.,
@@ -4310,14 +4312,14 @@ By defeating the avatar of a god, he was rewarded by its domain and gained its p
 #ASKS_F_SHAMAN_OFFENSE,Shaman - You must be more careful with area spells.,
 #ASKS_F_DRAGON_OFFENSE,Dragon - You must be more careful with area spells.,
 #ASKS_F_LIZARD_QUEEN_OFFENSE,Lizard Queen - You must be more careful with area spells.,
-#UIMAGEOFFENSE,You should be more careful with area spells!,
-#UICANCELTASKTEXT,Cancel current task - LMB,
-#UISPELLCOMBO,Spell combo!,
-#UICONFIRMREMOVEPERK,Remove the enchantment?,
-#UILINKPARADOX,Forum,
-#UILINKWARLOCK,Game website,
-#UILINKFACEBOOK,Facebook,
-#UILINKTWITTER,Twitter,
+#UIMAGEOFFENSE,You should be more careful with area spells!,Você deveria ter mais cuidado com magias de área!
+#UICANCELTASKTEXT,Cancel current task - LMB,Cancelar tarefa atual - Botão esquerdo
+#UISPELLCOMBO,Spell combo!,Combo de magias!
+#UICONFIRMREMOVEPERK,Remove the enchantment?,Remover o encantamento?
+#UILINKPARADOX,Forum,Fórum
+#UILINKWARLOCK,Game website,Site do jogo
+#UILINKFACEBOOK,Facebook,Facebook
+#UILINKTWITTER,Twitter,Twitter
 #REL_C_BORDERS,Border tensions,
 #REL_C_BORDERSNERVOUSNESS,Military threat,
 #PERK_FAVOUR_AGRELA,The Gift of Life,
@@ -4348,38 +4350,38 @@ By defeating the avatar of a god, he was rewarded by its domain and gained its p
 #ACT_MAGE_FIREBALL_DESC,,
 #PERK_LVL_MAGE_FIREBALL,,
 #PERK_LVL_MAGE_FIREBALL_DESC,perk_lvl_mage_fireball,
-#UIOPTIONSNOINTROS,Do not show intro movies,
-#UIEXPDONTGET,Does not get the experience,
-#UIVICTORYTITLE,Victory type,
-#UIVICTORYKILLALL,Defeat the Great Mages,
+#UIOPTIONSNOINTROS,Do not show intro movies,Não mostrar filmes de introdução
+#UIEXPDONTGET,Does not get the experience,Não recebe a experiência
+#UIVICTORYTITLE,Victory type,Tipo de vitória
+#UIVICTORYKILLALL,Defeat the Great Mages,Derrotar os Grandes Magos
 #UIVICTORYKILLAVATAR,,
-#UIVICTORYCASTUNITY,Cast the Unity spell,
-#UIVICTORYHOLYGROUND,Capture 50% of Holy Grounds,
-#UICLICKMERESEARCHCOMPLETE,Research complete,
-#UINEWSRESEARCHCOMPLETE_HINT,A new spell has been researched!,
+#UIVICTORYCASTUNITY,Cast the Unity spell,Conjurar a magia da Unidade
+#UIVICTORYHOLYGROUND,Capture 50% of Holy Grounds,Capturar 50% das Terras Sagradas
+#UICLICKMERESEARCHCOMPLETE,Research complete,Pesquisa concluída
+#UINEWSRESEARCHCOMPLETE_HINT,A new spell has been researched!,Uma nova magia foi pesquisada!
 #AOE_INV_RING,all hexes around the attacker,
-#UITELEPORTSELF,Self Teleport,
-#UITELEPORTFRIEND,Teleports a friendly unit,
-#UITELEPORTENEMY,Teleports an enemy unit to the caster,
-#UINEWSHOLYPLACES25_HINT,Congratulations! You control more than 25% of the Holy Grounds!,
-#UINEWSHOLYPLACES40_HINT,Perfect! You now control more than 40% of the Holy Grounds!,
-#UINEWSHOLYPLACESENEMY25_HINT,controls more than 25% of the Holy Grounds!,
-#UINEWSHOLYPLACESENEMY40_HINT,controls more than 40% of the Holy Grounds!,
-#UIOPENEXPANDPANEL_HINT,Expanded / Brief panel mode,
-#UIMANARETURNSEFLTERRITORY,Recover mana expended on your own territory,
-#UIRESETPOINTS,Reset,
-#UIRESETPOINTS_HINT,Reset improvements of a Great mage,
-#UICOUNT,Amount,
-#UIEFFECT,Effect,
+#UITELEPORTSELF,Self Teleport,Teleporte de Si Mesmo
+#UITELEPORTFRIEND,Teleports a friendly unit,Teleporta uma unidade aliada
+#UITELEPORTENEMY,Teleports an enemy unit to the caster,Teleporta uma unidade inimiga para o conjurador
+#UINEWSHOLYPLACES25_HINT,Congratulations! You control more than 25% of the Holy Grounds!,Parabéns! Você controla mais de 25% das Terras Sagradas!
+#UINEWSHOLYPLACES40_HINT,Perfect! You now control more than 40% of the Holy Grounds!,Perfeito! Você agora controla mais de 40% das Terras Sagradas!
+#UINEWSHOLYPLACESENEMY25_HINT,controls more than 25% of the Holy Grounds!,controla mais de 25% das Terras Sagradas!
+#UINEWSHOLYPLACESENEMY40_HINT,controls more than 40% of the Holy Grounds!,controla mais de 40% das Terras Sagradas!
+#UIOPENEXPANDPANEL_HINT,Expanded / Brief panel mode,Modo de painel expandido / resumido
+#UIMANARETURNSEFLTERRITORY,Recover mana expended on your own territory,Recuperar mana gasta no seu próprio território
+#UIRESETPOINTS,Reset,Redefinir
+#UIRESETPOINTS_HINT,Reset improvements of a Great mage,Redefinir melhorias de um Grande Mago
+#UICOUNT,Amount,Quantidade
+#UIEFFECT,Effect,Efeito
 #EFFECT_RAISE_DEAD,Resurrects a destroyed unit as a friendly unit,
 #DISPEL_RANDOM_BAD,removes one curse,
 #DISPEL_ALL,removes all enchantments,
 #DISPEL_ALL_BAD,removes all curses,
 #DISPEL_COUNTER,cancels the spell cast,
-#UIDONTREMOVEBUILDPREREQUNIT,The building cannot be demolished -- it is required for a unit being hired,
-#UIDONTREMOVEBUILDPREREQBUILDS,The building cannot be demolished -- it is required for other buildings:,
-#UIRIGHTCLICKTODESTROYBUILD,Right-click on the banner to demolish the building,
-#UICONFIRMDESTROYBUILD,Are you sure you want to demolish the building? The city's population will be reduced by:,
+#UIDONTREMOVEBUILDPREREQUNIT,The building cannot be demolished -- it is required for a unit being hired,O edifício não pode ser demolido -- ele é necessário para uma unidade sendo recrutada
+#UIDONTREMOVEBUILDPREREQBUILDS,The building cannot be demolished -- it is required for other buildings:,O edifício não pode ser demolido -- ele é necessário para outros edifícios:
+#UIRIGHTCLICKTODESTROYBUILD,Right-click on the banner to demolish the building,Clique direito no estandarte para demolir o edifício
+#UICONFIRMDESTROYBUILD,Are you sure you want to demolish the building? The city's population will be reduced by:,Tem certeza de que deseja demolir o edifício? A população da cidade será reduzida em:
 #REL_C_FIRSTIMPRESSION,First impression,
 #REL_C_CONSTANT,Attitude to colleagues,
 #ACT_GOBLIN_BOW_AOE_SHOT,Sniper Shot,
@@ -4529,56 +4531,56 @@ Inflicts Elemental damage and slows all enemy units in the vicinity of the targe
 #ACT_ABR_DAU_BLESS_HIGH_DESC,,
 #ACT_ABR_GRU_BLESS_HIGH,Will of Grum-Gog,
 #ACT_ABR_GRU_BLESS_HIGH_DESC,,
-#UICLICKMEEVENTLORDCOME,A Lord has come!,
-#UICLICKMEEVENTLORDLEAVE,A Lord is leaving!,
-#UICLICKMECRAFTCOMPLETE,Crafting complete!,
-#UICLICKMETRADERCOME,A Trader has come!,
-#UINEWSEVENTLORDCOME_HINT,The lord is offering his services to you,
-#UINEWSEVENTLORDLEAVE_HINT,The lord shall leave your service next turn,
-#UINEWSCRAFTCOMPLETE_HINT,Crafting of the artifact is completed,
-#UINEWSTRADERCOME_HINT,A merchant of rare artifacts has come to your domain,
-#UINEWSARTIFACTTAKE_HINT,Artifact acquired,
-#UINEWSARTIFACTLOST_HINT,Artifact lost,
-#UIOPENLORDSMANAGER_HINT,Open Hall of Lords / Vault of artifacts window,
-#UILORDEMPLOY,Hire,
-#UILORDEMPLOY_HINT,Hire the lord,
-#UILORDCANCEL,Reject,
-#UILORDCANCEL_HINT,Refuse to hire the lord,
-#UICONFIRMCANCELLORD,Are you sure you want to get rid of this Lord?,
-#UILORDQUESTREWARD,"The Lord will serve you, if you complete the quest",
-#UILORDWAIT,The lord is waiting to be hired,
-#UIARTDISENCHANT,Disenchant,
-#UIARTDISENCHANT_HINT,Remove the enchantments from the artifact for mana,
-#UIARTTOINVENTORY,To storage,
-#UIARTTOINVENTORY_HINT,Place the artifact in storage (remove it from the lord),
-#UIARTSLOTTYPE,Type of artifact:,
+#UICLICKMEEVENTLORDCOME,A Lord has come!,Um Lorde chegou!
+#UICLICKMEEVENTLORDLEAVE,A Lord is leaving!,Um Lorde está partindo!
+#UICLICKMECRAFTCOMPLETE,Crafting complete!,Criação concluída!
+#UICLICKMETRADERCOME,A Trader has come!,Um Comerciante chegou!
+#UINEWSEVENTLORDCOME_HINT,The lord is offering his services to you,O lorde está oferecendo seus serviços a você
+#UINEWSEVENTLORDLEAVE_HINT,The lord shall leave your service next turn,O lorde deixará seu serviço no próximo turno
+#UINEWSCRAFTCOMPLETE_HINT,Crafting of the artifact is completed,A criação do artefato foi concluída
+#UINEWSTRADERCOME_HINT,A merchant of rare artifacts has come to your domain,Um mercador de artefatos raros chegou ao seu domínio
+#UINEWSARTIFACTTAKE_HINT,Artifact acquired,Artefato adquirido
+#UINEWSARTIFACTLOST_HINT,Artifact lost,Artefato perdido
+#UIOPENLORDSMANAGER_HINT,Open Hall of Lords / Vault of artifacts window,Abrir a janela Salão dos Lordes / Cofre de artefatos
+#UILORDEMPLOY,Hire,Contratar
+#UILORDEMPLOY_HINT,Hire the lord,Contratar o lorde
+#UILORDCANCEL,Reject,Rejeitar
+#UILORDCANCEL_HINT,Refuse to hire the lord,Recusar contratar o lorde
+#UICONFIRMCANCELLORD,Are you sure you want to get rid of this Lord?,Tem certeza de que deseja se livrar deste Lorde?
+#UILORDQUESTREWARD,"The Lord will serve you, if you complete the quest","O Lorde servirá você, se você completar a missão"
+#UILORDWAIT,The lord is waiting to be hired,O lorde está esperando para ser contratado
+#UIARTDISENCHANT,Disenchant,Desencantar
+#UIARTDISENCHANT_HINT,Remove the enchantments from the artifact for mana,Remover os encantamentos do artefato por mana
+#UIARTTOINVENTORY,To storage,Para o depósito
+#UIARTTOINVENTORY_HINT,Place the artifact in storage (remove it from the lord),Colocar o artefato no depósito (remover do lorde)
+#UIARTSLOTTYPE,Type of artifact:,Tipo de artefato:
 #ARTTYPE_SWORD,Melee weapon,
 #ARTTYPE_BOW,Ranged weapon,
 #ARTTYPE_STAVE,Magic weapon,
 #ARTTYPE_ARMOR,Armor,
 #ARTTYPE_AMULET,Magic Items,
-#UICONFIRMARTIFACTDESTROY,Disenchant the artifact?,
-#UICONFIRMARTIFACTTOLORD,Give the artifact to the Lord?,
-#UINOMANAFORARTTOLORD,No enough mana to move the artifact from storage.,
-#UICLICKFORARTTOLORD,Left-сlick to move the artifact to the Lord,
-#UICLICKFOROPENLORDSMANAGER,Left-click to open Hall of Lords window,
-#UIARTCRAFT,Create,
-#UIARTCRAFT_HINT,Craft an artifact,
-#UIREQUIREDSPELL,Required spell:,
-#UICRAFTPOINTSLEFT_HINT,Points left for crafting the artifact,
+#UICONFIRMARTIFACTDESTROY,Disenchant the artifact?,Desencantar o artefato?
+#UICONFIRMARTIFACTTOLORD,Give the artifact to the Lord?,Dar o artefato ao Lorde?
+#UINOMANAFORARTTOLORD,No enough mana to move the artifact from storage.,Mana insuficiente para mover o artefato do depósito.
+#UICLICKFORARTTOLORD,Left-сlick to move the artifact to the Lord,Clique esquerdo para mover o artefato ao Lorde
+#UICLICKFOROPENLORDSMANAGER,Left-click to open Hall of Lords window,Clique esquerdo para abrir a janela Salão dos Lordes
+#UIARTCRAFT,Create,Criar
+#UIARTCRAFT_HINT,Craft an artifact,Criar um artefato
+#UIREQUIREDSPELL,Required spell:,Magia necessária:
+#UICRAFTPOINTSLEFT_HINT,Points left for crafting the artifact,Pontos restantes para criar o artefato
 #UICRAFTBASIC,,
-#UICRAFTGREAT,Craft a great artifact,
-#UIARTTRADERTITLE,Artifact Merchant,
-#UIARTTRADERTEXT,The merchant offers to purchase a remarkable artifact.,
-#UIBUY,Buy,
-#UIARTTRADERBUY_HINT,Buy the artifact,
-#UIARTTRADERREFUSE_HINT,Refuse to buy,
-#UIARTIFACTTAKETITLE,You have gained an artifact!,
-#UIARTIFACTTAKEPEASANT,"Your subjects have found some artifacts, and brought them to your vault.",
-#UIARTIFACTTAKEBATTLE,Enemy lord is dead! All artifacts he had are now yours by right!,
-#UIARTIFACTLOSTTITLE,Artifact lost!,
-#UIARTIFACTLOSTPEASANT,"Your lord died on enemy land, and all artifacts he had were seized by that Great Mage!",
-#UIARTIFACTLOSTBATTLE,"Your brave Lord died, and his artifacts were seized by the enemy!",
+#UICRAFTGREAT,Craft a great artifact,Criar um artefato grandioso
+#UIARTTRADERTITLE,Artifact Merchant,Mercador de Artefatos
+#UIARTTRADERTEXT,The merchant offers to purchase a remarkable artifact.,O mercador oferece comprar um artefato notável.
+#UIBUY,Buy,Comprar
+#UIARTTRADERBUY_HINT,Buy the artifact,Comprar o artefato
+#UIARTTRADERREFUSE_HINT,Refuse to buy,Recusar comprar
+#UIARTIFACTTAKETITLE,You have gained an artifact!,Você ganhou um artefato!
+#UIARTIFACTTAKEPEASANT,"Your subjects have found some artifacts, and brought them to your vault.",Seus súditos encontraram artefatos e os trouxeram ao seu cofre.
+#UIARTIFACTTAKEBATTLE,Enemy lord is dead! All artifacts he had are now yours by right!,O lorde inimigo está morto! Todos os artefatos dele agora são seus por direito!
+#UIARTIFACTLOSTTITLE,Artifact lost!,Artefato perdido!
+#UIARTIFACTLOSTPEASANT,"Your lord died on enemy land, and all artifacts he had were seized by that Great Mage!","Seu lorde morreu em terra inimiga, e todos os artefatos dele foram tomados por aquele Grande Mago!"
+#UIARTIFACTLOSTBATTLE,"Your brave Lord died, and his artifacts were seized by the enemy!","Seu bravo Lorde morreu, e seus artefatos foram tomados pelo inimigo!"
 #PERK_USUAL_HERO,Usual Hero,
 #PERK_USUAL_HERO_DESC,perk_usual_hero,
 #PERK_KNOWN_HERO,Famous Hero,
@@ -5399,105 +5401,105 @@ Naturally, the Skeleton King was unable to refuse such a generous offer."" (From
 #ART_AMULET_NAME4,Color of Sorcery,
 #BLD_W_CHEST_ART,Lost artifact,
 #BLD_W_SEA_CHEST_ART,,
-#UICHATFOLDERCOMMON,Common,
-#UICHATFOLDERGAME,Game,
-#UIMULTDISCONNECT,Disconnect,
-#UIMULTDISCONNECT_HINT,Click to disconnect from the game,
-#UIMULTREFRESH,Refresh,
-#UIMULTREFRESH_HINT,Click for refresh the list of multiplayer games,
-#UIMULTCONNECT,Connect,
-#UIMULTCONNECT_HINT,Connect to the selected multiplayer game,
+#UICHATFOLDERCOMMON,Common,Comum
+#UICHATFOLDERGAME,Game,Jogo
+#UIMULTDISCONNECT,Disconnect,Desconectar
+#UIMULTDISCONNECT_HINT,Click to disconnect from the game,Clique para desconectar do jogo
+#UIMULTREFRESH,Refresh,Atualizar
+#UIMULTREFRESH_HINT,Click for refresh the list of multiplayer games,Clique para atualizar a lista de jogos multijogador
+#UIMULTCONNECT,Connect,Conectar
+#UIMULTCONNECT_HINT,Connect to the selected multiplayer game,Conectar ao jogo multijogador selecionado
 #UIMULTCREATE,,
-#UIMULTCREATE_HINT,Create new game,
-#UIMULTCONNECTIONTITLE,Connection,
-#UIMULTCONNECTWITHPASS,Password,
+#UIMULTCREATE_HINT,Create new game,Criar novo jogo
+#UIMULTCONNECTIONTITLE,Connection,Conexão
+#UIMULTCONNECTWITHPASS,Password,Senha
 #UIMULTCREATETITLE,,
-#UIMULTGAMENAME,Game name,
-#UIMULTCALL,Call,
-#UIMULTCALL_HINT,Invite your friends (or saved players) to the game,
-#UIMULTREADY,Ready,
-#UIMULTREADY_HINT,You've made you selection and are ready to start the game,
+#UIMULTGAMENAME,Game name,Nome do jogo
+#UIMULTCALL,Call,Convidar
+#UIMULTCALL_HINT,Invite your friends (or saved players) to the game,Convide seus amigos (ou jogadores salvos) para o jogo
+#UIMULTREADY,Ready,Pronto
+#UIMULTREADY_HINT,You've made you selection and are ready to start the game,Você fez sua seleção e está pronto para iniciar o jogo
 #UIMULTSTART,,
 #UIMULTSTART_HINT,,
-#UIMULTKICK,Kick,
-#UIMULTKICK_HINT,Kick this player,
-#UIMULTNOTREADY,Not ready,
-#UIMULTCHECKAI,AI Player,
-#UIMULTAIPLAYER,Computer,
-#UIMULTEMPTY,Empty,
-#UIMULTTURNTIMETITLE,Turn time,
-#UIMULTTURNTIMEMINUTES,min.,
-#UIMULTTURNTIMEUNLIMIT,unlimited,
-#UILOBBY,Lobby,
-#UIWAITCONNECTING,Connecting…,
-#UIWAITCREATINGROOM,Creating…,
-#UIWAITJOININGROOM,Entering…,
-#UIWAITWAITINGFORPLAYERS,Waiting for other players…,
-#UIMULTCANCELCUSTOM_HINT,Cancel custom Great Mage,
-#UIMULTACCEPTCUSTOM_HINT,Accept custom Great Mage,
+#UIMULTKICK,Kick,Expulsar
+#UIMULTKICK_HINT,Kick this player,Expulsar este jogador
+#UIMULTNOTREADY,Not ready,Não pronto
+#UIMULTCHECKAI,AI Player,Jogador IA
+#UIMULTAIPLAYER,Computer,Computador
+#UIMULTEMPTY,Empty,Vazio
+#UIMULTTURNTIMETITLE,Turn time,Tempo do turno
+#UIMULTTURNTIMEMINUTES,min.,min.
+#UIMULTTURNTIMEUNLIMIT,unlimited,ilimitado
+#UILOBBY,Lobby,Sala de Espera
+#UIWAITCONNECTING,Connecting…,Conectando…
+#UIWAITCREATINGROOM,Creating…,Criando…
+#UIWAITJOININGROOM,Entering…,Entrando…
+#UIWAITWAITINGFORPLAYERS,Waiting for other players…,Aguardando outros jogadores…
+#UIMULTCANCELCUSTOM_HINT,Cancel custom Great Mage,Cancelar Grande Mago personalizado
+#UIMULTACCEPTCUSTOM_HINT,Accept custom Great Mage,Aceitar Grande Mago personalizado
 #UIMULTACCEPTCUSTOM,,
-#UIMULTHUMANPLAYERCOUNT_TEXT,Number of Human Players,
-#UIMULTLOSTCONNECTION,Connection to the server has been lost,
-#UIMULTSERVERDISCONNECT,Server has left the game,
-#UIMULTPLAYERDISCONNECT,Connection to a player has been lost. (The faction is placed under AI control.),
-#UIMULTERROR,Connection error,
-#UIMULTERRORTIMEOUT,Possible reason: Other player is not responding,
-#UIMULTERRORDESTINATIONNOTLOGGEDIN,Possible reason: Other player is not connected to Steam,
-#UIMULTERRORNORIGHTSTOAPP,Possible reason: No license for the game,
-#UIMULTERRORNOTRUNNINGAPP,Possible reason: Different game versions,
-#UIMULTERRORUNKNOWN,Unknown reason,
+#UIMULTHUMANPLAYERCOUNT_TEXT,Number of Human Players,Número de Jogadores Humanos
+#UIMULTLOSTCONNECTION,Connection to the server has been lost,A conexão com o servidor foi perdida
+#UIMULTSERVERDISCONNECT,Server has left the game,O servidor saiu do jogo
+#UIMULTPLAYERDISCONNECT,Connection to a player has been lost. (The faction is placed under AI control.),A conexão com um jogador foi perdida. (A facção foi colocada sob controle da IA.)
+#UIMULTERROR,Connection error,Erro de conexão
+#UIMULTERRORTIMEOUT,Possible reason: Other player is not responding,Motivo possível: o outro jogador não está respondendo
+#UIMULTERRORDESTINATIONNOTLOGGEDIN,Possible reason: Other player is not connected to Steam,Motivo possível: o outro jogador não está conectado ao Steam
+#UIMULTERRORNORIGHTSTOAPP,Possible reason: No license for the game,Motivo possível: sem licença do jogo
+#UIMULTERRORNOTRUNNINGAPP,Possible reason: Different game versions,Motivo possível: versões diferentes do jogo
+#UIMULTERRORUNKNOWN,Unknown reason,Motivo desconhecido
 #UIMULTERRORERROR,,
-#UIMULTERRORSERVERFOOTER,You can save the game and try to restart it,
-#UIMULTLOADERROR,Cannot load the saved game,
-#UIBUTSURRENDER_HINT,Surrender and quit the game,
-#UICONFIRMSURRENDER,Are you sure you want to surrender and leave the game? Your empire will become neutral lands.,
-#UIDIPDEMANDNORM,Reasonable Demand,
-#UIDIPDEMANDNORM_DESC,Such a demand might be met…,
-#UIDIPDEMANDGOOD,Simple Request,
-#UIDIPDEMANDGOOD_DESC,No one will refuse such an easy request!,
-#UIDIPDEMANDBAD,Impossible Demand,
-#UIDIPDEMANDBAD_DESC,Such demands would never be accepted!,
-#UIDIPOFFERNORM_DESC,This offer might be accepted...,
-#UIDIPOFFERGOOD_DESC,No one would reject such a generous offer!,
-#UIDIPOFFERBAD_DESC,Such an offer would be treated as an insult!,
-#UIDIPOFFERWAR_DESC,Are you ready to declare war on the Great Mage?,
-#UIDIPOFFERDEMAND_DESC,You are being demanded to provide:,
-#UIDIPOFFERBREAK_DESC,Do you really intend to break all agreements?,
-#UIDIPOFFERGIFT_DESC,Do you wish to present this as a gift?,
+#UIMULTERRORSERVERFOOTER,You can save the game and try to restart it,Você pode salvar o jogo e tentar reiniciá-lo
+#UIMULTLOADERROR,Cannot load the saved game,Não foi possível carregar o jogo salvo
+#UIBUTSURRENDER_HINT,Surrender and quit the game,Render-se e sair do jogo
+#UICONFIRMSURRENDER,Are you sure you want to surrender and leave the game? Your empire will become neutral lands.,Tem certeza de que deseja se render e deixar o jogo? Seu império se tornará terras neutras.
+#UIDIPDEMANDNORM,Reasonable Demand,Exigência Razoável
+#UIDIPDEMANDNORM_DESC,Such a demand might be met…,Uma exigência assim pode ser atendida…
+#UIDIPDEMANDGOOD,Simple Request,Pedido Simples
+#UIDIPDEMANDGOOD_DESC,No one will refuse such an easy request!,Ninguém recusaria um pedido tão fácil!
+#UIDIPDEMANDBAD,Impossible Demand,Exigência Impossível
+#UIDIPDEMANDBAD_DESC,Such demands would never be accepted!,Exigências assim nunca seriam aceitas!
+#UIDIPOFFERNORM_DESC,This offer might be accepted...,Esta oferta pode ser aceita...
+#UIDIPOFFERGOOD_DESC,No one would reject such a generous offer!,Ninguém rejeitaria uma oferta tão generosa!
+#UIDIPOFFERBAD_DESC,Such an offer would be treated as an insult!,Uma oferta assim seria tratada como um insulto!
+#UIDIPOFFERWAR_DESC,Are you ready to declare war on the Great Mage?,Você está pronto para declarar guerra ao Grande Mago?
+#UIDIPOFFERDEMAND_DESC,You are being demanded to provide:,Você está sendo exigido a fornecer:
+#UIDIPOFFERBREAK_DESC,Do you really intend to break all agreements?,Você realmente pretende romper todos os acordos?
+#UIDIPOFFERGIFT_DESC,Do you wish to present this as a gift?,Deseja apresentar isto como um presente?
 #UIDIPDEMANDED,,
 #UIDIPDEMANDED_DESC,,
 #UIDIPDEMANDED_HINT,,
 #UIDIPTALK,,
-#UIDIPTALK_DESC,Make an offer or a demand,
-#UIDIPBTOFFERSEND,Send Offer,
-#UIDIPBTDEMANDSEND,Send Demand,
-#UIDIPBTOFFERSEND_HINT,This will send your offer which will be answered next turn.,
-#UIDIPBTDEMANDSEND_HINT,This will send your demand which will be answered next turn.,
-#UIDIPBTOFFERACCEPT_HINT,Accept the offer from the other Great Mage.,
-#UIDIPBTDEMANDACCEPT_HINT,Agree to the demand of other Great Mage.,
-#UICLICKMEDIPGIFT,Gift,
+#UIDIPTALK_DESC,Make an offer or a demand,Faça uma oferta ou uma exigência
+#UIDIPBTOFFERSEND,Send Offer,Enviar Oferta
+#UIDIPBTDEMANDSEND,Send Demand,Enviar Exigência
+#UIDIPBTOFFERSEND_HINT,This will send your offer which will be answered next turn.,"Isso enviará sua oferta, que será respondida no próximo turno."
+#UIDIPBTDEMANDSEND_HINT,This will send your demand which will be answered next turn.,"Isso enviará sua exigência, que será respondida no próximo turno."
+#UIDIPBTOFFERACCEPT_HINT,Accept the offer from the other Great Mage.,Aceitar a oferta do outro Grande Mago.
+#UIDIPBTDEMANDACCEPT_HINT,Agree to the demand of other Great Mage.,Concordar com a exigência do outro Grande Mago.
+#UICLICKMEDIPGIFT,Gift,Presente
 #UICLICKMEDIPOFFER,,
 #UICLICKMEDIPDEMAND,,
-#UINEWSDIPGIFT_HINT,You have received a gift!,
-#UINEWSDIPOFFER_HINT,You have received an offer!,
-#UINEWSDIPDEMAND_HINT,You have received a demand!,
-#UINEWSDIPOFFERACCEPTHAPPY_HINT,Your offer has been happily accepted!,
-#UINEWSDIPOFFERACCEPTNORM_HINT,Your offer is accepted!,
-#UINEWSDIPOFFERREJECTED_HINT,Your offer was rejected!,
-#UINEWSDIPDEMANDACCEPT_HINT,Your demand was met!,
-#UINEWSDIPDEMANDREJECTED_HINT,Your demand was rejected!,
+#UINEWSDIPGIFT_HINT,You have received a gift!,Você recebeu um presente!
+#UINEWSDIPOFFER_HINT,You have received an offer!,Você recebeu uma oferta!
+#UINEWSDIPDEMAND_HINT,You have received a demand!,Você recebeu uma exigência!
+#UINEWSDIPOFFERACCEPTHAPPY_HINT,Your offer has been happily accepted!,Sua oferta foi aceita com alegria!
+#UINEWSDIPOFFERACCEPTNORM_HINT,Your offer is accepted!,Sua oferta foi aceita!
+#UINEWSDIPOFFERREJECTED_HINT,Your offer was rejected!,Sua oferta foi rejeitada!
+#UINEWSDIPDEMANDACCEPT_HINT,Your demand was met!,Sua exigência foi atendida!
+#UINEWSDIPDEMANDREJECTED_HINT,Your demand was rejected!,Sua exigência foi rejeitada!
 #UIMULTIPLAYERBETA,,
-#UIGAMEINFO,Game info,
-#UIMULTPASSWORDBAD,Incorrect password,
+#UIGAMEINFO,Game info,Informações do jogo
+#UIMULTPASSWORDBAD,Incorrect password,Senha incorreta
 #STARTEDMULTGAMES,Started games,
 #PLAYERSINGAME,Number of players,
-#UIMULTERRORIOFAILURE,IO Failure. Please try again.,
-#UIMULTERRORNOCONNECTION,"Cannot establish the connection to Steam server. Please, wait a bit and try again.",
-#UIMULTERRORACCESSDENIED,Access denied,
+#UIMULTERRORIOFAILURE,IO Failure. Please try again.,Falha de E/S. Tente novamente.
+#UIMULTERRORNOCONNECTION,"Cannot establish the connection to Steam server. Please, wait a bit and try again.",Não foi possível estabelecer conexão com o servidor Steam. Aguarde um pouco e tente novamente.
+#UIMULTERRORACCESSDENIED,Access denied,Acesso negado
 #UIMULTERRORBANNED,,
 #UIMULTNOTALLOWED,,
-#UIMULTERRORACCESSBUSY,Steam server is busy. Please try again later.,
-#UICHATSENDFAIL,Error - The message was not sent,
+#UIMULTERRORACCESSBUSY,Steam server is busy. Please try again later.,O servidor Steam está ocupado. Tente novamente mais tarde.
+#UICHATSENDFAIL,Error - The message was not sent,Erro - A mensagem não foi enviada
 #ACT_PUNCHED_ARROW,Heavy Arrow,
 #ACT_PUNCHED_ARROW_DESC,,
 #ACT_WARLOCK_CURSE,Curse of Angil,
@@ -5623,7 +5625,7 @@ Enemies do not respond to this attack.",
 #E_CITYNAME48,Falagcarn,
 #E_CITYNAME49,Falagtirn,
 #E_CITYNAME50,Tarcarn,
-#UIRACEDARKELVES,Arethi Elves,
+#UIRACEDARKELVES,Arethi Elves,Elfos Arethi
 #MAGE_F_DARK_ELF,Amberon the Dark,
 #MAGE_F_DARK_ELF_DESC,"""The Grand Master of the Order of Areth can be described as a highly intelligent, skillful, cold, ruthless and cunning mage, who has devoted his life to bringing the High Truth to all inhabitants of Ardania.
 Although he has never been officially accepted as a member of the Council of Great Mages, no-one dares to remind Amberon of this fact.""",
@@ -6020,46 +6022,46 @@ It should not come as a surprise that if these madmen gather together and go on 
 #PERK_STUN,Stun,
 #PERK_STUN_DESC,perk_stun_desc,
 #LAND_LIFE_PLAINS_TREES,Forest of Life,
-#UISUPPORTALLIANCETEXT,requests your support in the war against,
-#UISUPPORTALLIANCE,Support,
-#UISUPPORTALLIANCE_HINT,Enter the war on your ally's behalf,
+#UISUPPORTALLIANCETEXT,requests your support in the war against,pede seu apoio na guerra contra
+#UISUPPORTALLIANCE,Support,Apoiar
+#UISUPPORTALLIANCE_HINT,Enter the war on your ally's behalf,Entrar na guerra em nome do seu aliado
 #UIBREAKALLIANCE,,
-#UIBREAKALLIANCE_HINT,"Break the alliance, and suffer a penalty for failing to comply with its terms",
-#UICLICKMESUPPORTALLIANCE,Support your ally,
-#UINEWSSUPPORTALLIANCE_HINT,An ally requests military support,
-#UINEWSDIPSTATEBETWEEN_HINT,Changing of the diplomatic situation among the Great Mages,
-#UINEWSCAPTURECITY_HINT,World news -- captured cities,
-#UINEWSDESTROYCITY_HINT,World news -- destroyed cities,
-#UINEWSPACTDECLARED_HINT,A non-aggression treaty has been proclaimed!,
-#UINEWSALLIANCEDECLARED_HINT,An alliance has been proclaimed!,
-#UISELFRESURRECT,Self-resurrect (for one time),
-#UIMAKEPACT_HINT,A non-aggressive treaty has been proclaimed!,
+#UIBREAKALLIANCE_HINT,"Break the alliance, and suffer a penalty for failing to comply with its terms","Romper a aliança, e sofrer uma penalidade por não cumprir seus termos"
+#UICLICKMESUPPORTALLIANCE,Support your ally,Apoie seu aliado
+#UINEWSSUPPORTALLIANCE_HINT,An ally requests military support,Um aliado pede apoio militar
+#UINEWSDIPSTATEBETWEEN_HINT,Changing of the diplomatic situation among the Great Mages,Mudança na situação diplomática entre os Grandes Magos
+#UINEWSCAPTURECITY_HINT,World news -- captured cities,Notícias do mundo -- cidades capturadas
+#UINEWSDESTROYCITY_HINT,World news -- destroyed cities,Notícias do mundo -- cidades destruídas
+#UINEWSPACTDECLARED_HINT,A non-aggression treaty has been proclaimed!,Um tratado de não agressão foi proclamado!
+#UINEWSALLIANCEDECLARED_HINT,An alliance has been proclaimed!,Uma aliança foi proclamada!
+#UISELFRESURRECT,Self-resurrect (for one time),Auto-ressurreição (uma vez)
+#UIMAKEPACT_HINT,A non-aggressive treaty has been proclaimed!,Um tratado de não agressão foi proclamado!
 #UIMAKEALLIANCE_HINT,,
-#UIYOURTURN,Your turn,
-#UICAPTURETITLE,Captured Cities,
-#UICAPTURECITY,has captured:,
-#UIDESTROYTITLE,Destroyed Cities,
-#UIDESTROYCITY,destroyed,
-#UICITYINFOG,You don’t know the location of the city,
-#UISPELLOFFER_TITLE,Spells to offer,
-#UIBUILDINGCANTACTIVATED,The building can not be activated,
-#UINOREQUIREDBUILDING,Required building:,
-#UIBATGODREPUTATION,Not enough reputation with:,
-#UINOREQUIREDRESOURCE,Required resource:,
-#UINOREQUIREDWATER,Need access to water,
-#UICITYMANAGERTITLE,List of Cities,
-#UIOPENLISTCITIES_HINT,Open the list of cities,
-#UIOPENLISTUNITS_HINT,Open the list of units,
-#UINAME,Name,
-#UIBUFF_DEBUFF,Blessings / Banes,
-#UICITYTELEPORT,Move the capital,
-#UILANDDAMAGE,Damage to units per turn:,
-#UILANDHEAL,Heals units per turn (in HP):,
-#UILANDDAMAGEUNDEAD,Damage to undead units per turn:,
-#UILANDHEALUNDEAD,Heals undead units per turn (in HP):,
-#UILANDDAMAGEALIEN,Damage to Dremer units per turn:,
-#UILANDHEALALIEN,Heals Dremer units per turn (in HP):,
-#UIEXTRAUPKEEP,Extra building upkeep:,
+#UIYOURTURN,Your turn,Seu turno
+#UICAPTURETITLE,Captured Cities,Cidades Capturadas
+#UICAPTURECITY,has captured:,capturou:
+#UIDESTROYTITLE,Destroyed Cities,Cidades Destruídas
+#UIDESTROYCITY,destroyed,destruiu
+#UICITYINFOG,You don’t know the location of the city,Você não conhece a localização da cidade
+#UISPELLOFFER_TITLE,Spells to offer,Magias para ofertar
+#UIBUILDINGCANTACTIVATED,The building can not be activated,O edifício não pode ser ativado
+#UINOREQUIREDBUILDING,Required building:,Edifício necessário:
+#UIBATGODREPUTATION,Not enough reputation with:,Reputação insuficiente com:
+#UINOREQUIREDRESOURCE,Required resource:,Recurso necessário:
+#UINOREQUIREDWATER,Need access to water,Precisa de acesso à água
+#UICITYMANAGERTITLE,List of Cities,Lista de Cidades
+#UIOPENLISTCITIES_HINT,Open the list of cities,Abrir a lista de cidades
+#UIOPENLISTUNITS_HINT,Open the list of units,Abrir a lista de unidades
+#UINAME,Name,Nome
+#UIBUFF_DEBUFF,Blessings / Banes,Bênçãos / Perdições
+#UICITYTELEPORT,Move the capital,Mover a capital
+#UILANDDAMAGE,Damage to units per turn:,Dano a unidades por turno:
+#UILANDHEAL,Heals units per turn (in HP):,Cura unidades por turno (em PV):
+#UILANDDAMAGEUNDEAD,Damage to undead units per turn:,Dano a unidades mortas-vivas por turno:
+#UILANDHEALUNDEAD,Heals undead units per turn (in HP):,Cura unidades mortas-vivas por turno (em PV):
+#UILANDDAMAGEALIEN,Damage to Dremer units per turn:,Dano a unidades Dremer por turno:
+#UILANDHEALALIEN,Heals Dremer units per turn (in HP):,Cura unidades Dremer por turno (em PV):
+#UIEXTRAUPKEEP,Extra building upkeep:,Manutenção extra de edifícios:
 #ACT_SAG_ACCURATE_SHOT,Bodkin Arrow,
 #ACT_SAG_ACCURATE_SHOT_DESC,"Inflicts Ranged damage to one unit, and inflicts Deep Wounds.",
 #ACT_SAG_ONE_SHOT,Head Shot,
@@ -6194,10 +6196,10 @@ At the moment I am looking for volunteer that are ready to test my theory or at 
 #UNIT_WAR_BLD_Z_EVIL_KEY_TOWER_DESC,,
 #BLD_Z_EVIL_KEY_TOWER_TEXT,,
 #UNIT_WAR_BLD_Z_EVIL_KEY_TOWER_TEXT,,
-#UIGAMEMODEARMA,Game mode - Armageddon,
-#UIVICTORYARMA,Defeat the Dremers,
-#UISPAWNEVIL,The evil race of Dremers has entered Ardania!,
-#UINEWSEPICENTEREXPLOSION_HINT,A Dremer gate has exploded!,
+#UIGAMEMODEARMA,Game mode - Armageddon,Modo de jogo - Armageddon
+#UIVICTORYARMA,Defeat the Dremers,Derrotar os Dremers
+#UISPAWNEVIL,The evil race of Dremers has entered Ardania!,A raça maligna dos Dremers entrou em Ardania!
+#UINEWSEPICENTEREXPLOSION_HINT,A Dremer gate has exploded!,Um portão Dremer explodiu!
 #MAGE_DREMER,The Dremers,
 #TERRAFORM_HEIGHT_UP,Raises the landscape,
 #TERRAFORM_HEIGHT_DOWN,Lowers the landscape,
@@ -6220,24 +6222,24 @@ At the moment I am looking for volunteer that are ready to test my theory or at 
 #TERRAFORM_BURN,Burns any landscape,
 #TERRAFORM_EVIL_LANDS,,
 #REL_C_COMMONENEMY,Common enemy -- the Dremers,
-#UIRESOURCEDESTROYED,Resource is destroyed!,
-#UICLICKMENEWQUESTEVILLOCKS,Important quest!,
+#UIRESOURCEDESTROYED,Resource is destroyed!,O recurso foi destruído!
+#UICLICKMENEWQUESTEVILLOCKS,Important quest!,Missão importante!
 #UICLICKMENEWQUESTEVILVILLAIN,,
-#UICLICKMEURGENTNEWS,Urgent news!,
-#UINEWSCITYCAPTUREEVIL_HINT,One of the cities has been destroyed by the Dremers!,
-#UINEWSSPIRITGREATMAGE_HINT,A Great Mage was killed by the Dremers!,
-#UINEWSNEWQUESTEVILLOCKS_HINT,"Your Lordship, you must destroy the Dremer ""anchors""!",
-#UINEWSNEWQUESTEVILVILLAIN_HINT,"My Lord, the greatest threat awaits you!",
-#UINEWSTELEPORTTOALIENWORLD_HINT,You have received the spell that allows you to enter the world of Dremers!,
-#UINEWSTERRAFORMINGEVENT_HINT,Terrible cataclysms have beset Ardania!,
-#UINEWSVOLCANO_HINT,Numerous volcanoes have erupted!,
-#UINEWSMETEOR_HINT,Meteors have fallen from the sky!,
-#UINEWSEARTHQUAKE_HINT,Eathquakes are happening all over Ardania!,
+#UICLICKMEURGENTNEWS,Urgent news!,Notícias urgentes!
+#UINEWSCITYCAPTUREEVIL_HINT,One of the cities has been destroyed by the Dremers!,Uma das cidades foi destruída pelos Dremers!
+#UINEWSSPIRITGREATMAGE_HINT,A Great Mage was killed by the Dremers!,Um Grande Mago foi morto pelos Dremers!
+#UINEWSNEWQUESTEVILLOCKS_HINT,"Your Lordship, you must destroy the Dremer ""anchors""!","Vossa Senhoria, você deve destruir as ""âncoras"" Dremer!"
+#UINEWSNEWQUESTEVILVILLAIN_HINT,"My Lord, the greatest threat awaits you!","Meu Lorde, a maior ameaça o aguarda!"
+#UINEWSTELEPORTTOALIENWORLD_HINT,You have received the spell that allows you to enter the world of Dremers!,Você recebeu a magia que permite entrar no mundo dos Dremers!
+#UINEWSTERRAFORMINGEVENT_HINT,Terrible cataclysms have beset Ardania!,Cataclismos terríveis atingiram Ardania!
+#UINEWSVOLCANO_HINT,Numerous volcanoes have erupted!,Numerosos vulcões entraram em erupção!
+#UINEWSMETEOR_HINT,Meteors have fallen from the sky!,Meteoros caíram do céu!
+#UINEWSEARTHQUAKE_HINT,Eathquakes are happening all over Ardania!,Terremotos estão acontecendo por toda Ardania!
 #STATUS_ALIEN,Dremer,
 #DISPEL_ALL_GOOD,removes all blessings,
-#UITOUNIT_HINT,Center camera on the unit,
-#UICITYNEXTTOBUILD_HINT,Next city to build,
-#UICITYPREVTOBUILD_HINT,Previous city to build,
+#UITOUNIT_HINT,Center camera on the unit,Centralizar a câmera na unidade
+#UICITYNEXTTOBUILD_HINT,Next city to build,Próxima cidade para construir
+#UICITYPREVTOBUILD_HINT,Previous city to build,Cidade anterior para construir
 #LAND_DEAD_HILLS,Hills of Death,
 #LAND_DEAD_PLAINS,Plains of Death,
 #LAND_DEAD_MOUNTS,Mountains of Death,

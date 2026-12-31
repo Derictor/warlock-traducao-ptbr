@@ -49,7 +49,6 @@ def patch_rebuild_pool(dec, replacements_by_key):
             if t == key:
                 assert i + 1 < len(parts)
                 out_parts[i+1] = newval
-                print(f"rebuild {key} -> {newval!r}")
                 found = True
                 break
         assert found, key
@@ -168,6 +167,18 @@ if __name__ == "__main__":
     elif mode == "testC":
         new_dec = patch_rebuild_pool(orig_dec, {"#UIOPTIONS": "Opções do Jogo".encode("utf-8")})
         out = TEMP / "l100_testC.pack"
+        build_pack(new_dec, out); install(out)
+    elif mode == "applycsv":
+        import csv as _csv
+        csv_path = GAME / "Warlock-PTBR" / "traducao.csv"
+        rows = list(_csv.DictReader(open(csv_path, encoding="utf-8")))
+        repl = {}
+        for r in rows:
+            if r["pt"]:
+                repl[r["key"]] = r["pt"].encode("utf-8", "surrogateescape")
+        print(f"applycsv: {len(repl)} strings")
+        new_dec = patch_rebuild_pool(orig_dec, repl)
+        out = TEMP / "l100_ptbr.pack"
         build_pack(new_dec, out); install(out)
     elif mode == "restore":
         shutil.copy2(SRC_PACK, GAME / "l100.pack")
