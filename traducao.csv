@@ -270,52 +270,52 @@ key,en,pt
 #RUIN_TMP_LOCATION_7,Den 7,
 #RUIN_TMP_LOCATION_8,Den 8,
 #RUIN_TMP_LOCATION_9,Den 9,
-#ACT_REST,Rest,
-#ACT_REST_DESC,Rest until the next turn and restore some health.,
-#ACT_FOUNDATE_H,Build a city,
+#ACT_REST,Rest,Descansar
+#ACT_REST_DESC,Rest until the next turn and restore some health.,Descanse até o próximo turno e restaure um pouco de vida.
+#ACT_FOUNDATE_H,Build a city,Construir uma cidade
 #ACT_FOUNDATE_M,,
 #ACT_FOUNDATE_U,,
-#ACT_FOUNDATE_H_DESC,Founds a city on the hex.,
+#ACT_FOUNDATE_H_DESC,Founds a city on the hex.,Funda uma cidade no hexágono.
 #ACT_FOUNDATE_M_DESC,,
 #ACT_FOUNDATE_U_DESC,,
-#ACT_BASIC_HEAL,Basic Healing,
-#ACT_BASIC_HEAL_DESC,Restores some health to a friendly unit.,
-#ACT_ICE_BOLT,Ice Arrow,
-#ACT_ICE_BOLT_DESC,Inflicts Elemental damage and slows the target.,
-#ACT_SHAMAN_HEAL,Ash Adar's Healing,
+#ACT_BASIC_HEAL,Basic Healing,Cura Básica
+#ACT_BASIC_HEAL_DESC,Restores some health to a friendly unit.,Restaura um pouco de vida a uma unidade aliada.
+#ACT_ICE_BOLT,Ice Arrow,Flecha de Gelo
+#ACT_ICE_BOLT_DESC,Inflicts Elemental damage and slows the target.,Causa dano elemental e desacelera o alvo.
+#ACT_SHAMAN_HEAL,Ash Adar's Healing,Cura de Ash Adar
 #ACT_SHAMAN_HEAL_DESC,,
-#ACT_PRIEST_HEAL,Touch of Life,
+#ACT_PRIEST_HEAL,Touch of Life,Toque da Vida
 #ACT_PRIEST_HEAL_DESC,,
-#ACT_HOLY_ATTACK,Life Attack,
-#ACT_HOLY_ATTACK_DESC,Inflicts Life magic damage.,
-#ACT_MASS_HEAL,Mass Heal,
-#ACT_MASS_HEAL_DESC,Restores some health to all friendly units in range (except undead and buildings).,
-#ACT_SUMMON_BEAST,Summon Old Wolves,
-#ACT_SUMMON_BEAST_DESC,Summons a unit of Old Wolves to the selected hex.,
-#ACT_WHIRLWIND_ATTACK,Whirlwind,
-#ACT_WHIRLWIND_ATTACK_DESC,Inflicts Melee damage to all units in range.,
+#ACT_HOLY_ATTACK,Life Attack,Ataque de Vida
+#ACT_HOLY_ATTACK_DESC,Inflicts Life magic damage.,Causa dano de magia da vida.
+#ACT_MASS_HEAL,Mass Heal,Cura em Massa
+#ACT_MASS_HEAL_DESC,Restores some health to all friendly units in range (except undead and buildings).,Restaura um pouco de vida a todas as unidades aliadas no alcance (exceto mortos-vivos e edifícios).
+#ACT_SUMMON_BEAST,Summon Old Wolves,Invocar Lobos Velhos
+#ACT_SUMMON_BEAST_DESC,Summons a unit of Old Wolves to the selected hex.,Invoca uma unidade de Lobos Velhos no hexágono selecionado.
+#ACT_WHIRLWIND_ATTACK,Whirlwind,Redemoinho
+#ACT_WHIRLWIND_ATTACK_DESC,Inflicts Melee damage to all units in range.,Causa dano corpo a corpo a todas as unidades no alcance.
 #ACT_SUMMON_UNDEAD,,
-#ACT_SUMMON_UNDEAD_DESC,Summons a unit of Skeletons to the selected hex.,
-#ACT_DEATH_WEAKNESS,Death Poison,
-#ACT_DEATH_WEAKNESS_DESC,Inflicts Death magic damage and decreases the target's resistance to death magic.,
-#ACT_ALCHEMY_EXPLOSION,Acid Explosion,
-#ACT_ALCHEMY_EXPLOSION_DESC,Inflicts Spirit magic damage to all units in range.,
-#ACT_MASS_ARROWS,Rain of Arrows,
-#ACT_MASS_ARROWS_DESC,Inflicts Ranged damage to all units in range.,
-#ACT_SUMMON_CREATURE,Summon Great Bears,
-#ACT_SUMMON_CREATURE_DESC,Summons a unit of Great Bears to the selected hex.,
-#ACT_CLEAVE_ATTACK,Cleave,
-#ACT_CLEAVE_ATTACK_DESC,Inflicts Elemental and Spirit magic damage to three units in front of the caster.,
-#ACT_SELF_HEAL,Self Heal,
-#ACT_SELF_HEAL_DESC,Restores some health to the caster.,
+#ACT_SUMMON_UNDEAD_DESC,Summons a unit of Skeletons to the selected hex.,Invoca uma unidade de Esqueletos no hexágono selecionado.
+#ACT_DEATH_WEAKNESS,Death Poison,Veneno da Morte
+#ACT_DEATH_WEAKNESS_DESC,Inflicts Death magic damage and decreases the target's resistance to death magic.,Causa dano de magia da morte e diminui a resistência do alvo à magia da morte.
+#ACT_ALCHEMY_EXPLOSION,Acid Explosion,Explosão Ácida
+#ACT_ALCHEMY_EXPLOSION_DESC,Inflicts Spirit magic damage to all units in range.,Causa dano de magia espiritual a todas as unidades no alcance.
+#ACT_MASS_ARROWS,Rain of Arrows,Chuva de Flechas
+#ACT_MASS_ARROWS_DESC,Inflicts Ranged damage to all units in range.,Causa dano à distância a todas as unidades no alcance.
+#ACT_SUMMON_CREATURE,Summon Great Bears,Invocar Grandes Ursos
+#ACT_SUMMON_CREATURE_DESC,Summons a unit of Great Bears to the selected hex.,Invoca uma unidade de Grandes Ursos no hexágono selecionado.
+#ACT_CLEAVE_ATTACK,Cleave,Golpe Cortante
+#ACT_CLEAVE_ATTACK_DESC,Inflicts Elemental and Spirit magic damage to three units in front of the caster.,Causa dano elemental e de magia espiritual a três unidades à frente do conjurador.
+#ACT_SELF_HEAL,Self Heal,Autocura
+#ACT_SELF_HEAL_DESC,Restores some health to the caster.,Restaura um pouco de vida ao conjurador.
 #ACT_PARALYZE,,
-#ACT_PARALYZE_DESC,"Inflicts Death magic damage to one target, and stuns it.",
-#ACT_MASS_ATTACK,Maelstrom of Death,
-#ACT_MASS_ATTACK_DESC,Inflicts Death magic damage to all units in range.,
-#ACT_CURSE_ATTACK,Curse of Death,
-#ACT_CURSE_ATTACK_DESC,Decreases the power of Healing spells of an enemy healer.,
-#ACT_FIRE_ARROW,Sun Arrow,
-#ACT_FIRE_ARROW_DESC,Inflicts Elemental damage to the target.,
+#ACT_PARALYZE_DESC,"Inflicts Death magic damage to one target, and stuns it.","Causa dano de magia da morte a um alvo, e o atordoa."
+#ACT_MASS_ATTACK,Maelstrom of Death,Tormenta da Morte
+#ACT_MASS_ATTACK_DESC,Inflicts Death magic damage to all units in range.,Causa dano de magia da morte a todas as unidades no alcance.
+#ACT_CURSE_ATTACK,Curse of Death,Maldição da Morte
+#ACT_CURSE_ATTACK_DESC,Decreases the power of Healing spells of an enemy healer.,Diminui o poder das magias de Cura de um curador inimigo.
+#ACT_FIRE_ARROW,Sun Arrow,Flecha Solar
+#ACT_FIRE_ARROW_DESC,Inflicts Elemental damage to the target.,Causa dano elemental ao alvo.
 #BLD_C_SMITHY,,
 #BLD_C_SMITHY_DESC,bld_c_smithy,
 #BLD_C_TRAINING_GROUNDS,Training Grounds,Campo de Treinamento
@@ -4081,41 +4081,41 @@ By defeating the avatar of a god, he was rewarded by its domain and gained its p
 #FRACTIONPERK_TIMESTOP,,
 #FRACTIONPERK_TIMESTOP_DESC,fractionPerk_timeStop,
 #ACT_RAT_PLAGUE,,
-#ACT_RAT_PLAGUE_DESC,Inflicts Melee damage and applies Weakness to the target.,
-#ACT_DRAGON_GOLD_FIRE_AOE,Dragon Breath,
+#ACT_RAT_PLAGUE_DESC,Inflicts Melee damage and applies Weakness to the target.,Causa dano corpo a corpo e aplica Fraqueza ao alvo.
+#ACT_DRAGON_GOLD_FIRE_AOE,Dragon Breath,Bafo de Dragão
 #ACT_DRAGON_GOLD_FIRE_AOE_DESC,,
 #ACT_ELF_BOW_SPEED_BUFF,,
 #ACT_ELF_BOW_SPEED_BUFF_DESC,,
-#ACT_ELF_ROOT_ATTACK,Elven Roots,
-#ACT_ELF_ROOT_ATTACK_DESC,Inflicts Ranged damage and slows the target.,
-#ACT_MINOTAUR_CLEAVE_ATTACK,Melee Cleave,
-#ACT_MINOTAUR_CLEAVE_ATTACK_DESC,Inflicts Melee damage to three units in front of the caster.,
-#ACT_BEARMAN_MAGIC_ATTACK,Stone Throw,
+#ACT_ELF_ROOT_ATTACK,Elven Roots,Raízes Élfico
+#ACT_ELF_ROOT_ATTACK_DESC,Inflicts Ranged damage and slows the target.,Causa dano à distância e desacelera o alvo.
+#ACT_MINOTAUR_CLEAVE_ATTACK,Melee Cleave,Golpe Cortante Corpo a Corpo
+#ACT_MINOTAUR_CLEAVE_ATTACK_DESC,Inflicts Melee damage to three units in front of the caster.,Causa dano corpo a corpo a três unidades à frente do conjurador.
+#ACT_BEARMAN_MAGIC_ATTACK,Stone Throw,Arremesso de Pedra
 #ACT_BEARMAN_MAGIC_ATTACK_DESC,,
-#ACT_SPIDERWEB_ATTACK,Web,
-#ACT_SPIDERWEB_ATTACK_DESC,"Inflicts Melee and Death magic damage to one target, and stuns it.",
-#ACT_SUMMON_M_GOBLIN_CHAMPION,Grum-Gog Summon,
-#ACT_SUMMON_M_GOBLIN_CHAMPION_DESC,Summons a unit of Champions of Grum-Gog to the selected hex.,
-#ACT_SELF_TOTAL_IMMUNITY,Dauros Total Immunity,
-#ACT_SELF_TOTAL_IMMUNITY_DESC,Increases the caster's resistance to all types of damage.,
-#ACT_HELIA_SUN_AOE,Sunburst of Helia,
+#ACT_SPIDERWEB_ATTACK,Web,Teia
+#ACT_SPIDERWEB_ATTACK_DESC,"Inflicts Melee and Death magic damage to one target, and stuns it.","Causa dano corpo a corpo e de magia da morte a um alvo, e o atordoa."
+#ACT_SUMMON_M_GOBLIN_CHAMPION,Grum-Gog Summon,Invocação de Grum-Gog
+#ACT_SUMMON_M_GOBLIN_CHAMPION_DESC,Summons a unit of Champions of Grum-Gog to the selected hex.,Invoca uma unidade de Campeões de Grum-Gog no hexágono selecionado.
+#ACT_SELF_TOTAL_IMMUNITY,Dauros Total Immunity,Imunidade Total de Dauros
+#ACT_SELF_TOTAL_IMMUNITY_DESC,Increases the caster's resistance to all types of damage.,Aumenta a resistência do conjurador a todos os tipos de dano.
+#ACT_HELIA_SUN_AOE,Sunburst of Helia,Explosão Solar de Helia
 #ACT_HELIA_SUN_AOE_DESC,,
-#ACT_KROLM_SUMMON_1,Krolm's Call,
-#ACT_KROLM_SUMMON_1_DESC,Summons a unit of Blademasters to the selected hex.,
-#ACT_KROLM_SUMMON_2,Voice of Krolm,
-#ACT_KROLM_SUMMON_2_DESC,Summons a unit of Krolm's Housecarls to the selected hex.,
-#ACT_KRYPTA_SUMMON_1,Krypta's Call,
-#ACT_KRYPTA_SUMMON_1_DESC,Summons a unit of Sisters of Krypta to the selected hex.,
-#ACT_KRYPTA_SUMMON_2,Voice of Krypta,
-#ACT_KRYPTA_SUMMON_2_DESC,Summons a unit of Ancient Liches to the selected hex.,
-#ACT_FERVUS_SUMMON_1,Fervus' Call,
-#ACT_FERVUS_SUMMON_1_DESC,Summons a Bearman to the selected hex.,
-#ACT_FERVUS_SUMMON_2,Voice of Fervus,
-#ACT_FERVUS_SUMMON_2_DESC,Summons a unit of Druids to the selected hex.,
-#ACT_AGRELA_SUMMON_1,Agrela's Call,
+#ACT_KROLM_SUMMON_1,Krolm's Call,Chamado de Krolm
+#ACT_KROLM_SUMMON_1_DESC,Summons a unit of Blademasters to the selected hex.,Invoca uma unidade de Mestres de Espadas no hexágono selecionado.
+#ACT_KROLM_SUMMON_2,Voice of Krolm,Voz de Krolm
+#ACT_KROLM_SUMMON_2_DESC,Summons a unit of Krolm's Housecarls to the selected hex.,Invoca uma unidade de Housecarls de Krolm no hexágono selecionado.
+#ACT_KRYPTA_SUMMON_1,Krypta's Call,Chamado de Krypta
+#ACT_KRYPTA_SUMMON_1_DESC,Summons a unit of Sisters of Krypta to the selected hex.,Invoca uma unidade de Irmãs de Krypta no hexágono selecionado.
+#ACT_KRYPTA_SUMMON_2,Voice of Krypta,Voz de Krypta
+#ACT_KRYPTA_SUMMON_2_DESC,Summons a unit of Ancient Liches to the selected hex.,Invoca uma unidade de Liches Ancestrais no hexágono selecionado.
+#ACT_FERVUS_SUMMON_1,Fervus' Call,Chamado de Fervus
+#ACT_FERVUS_SUMMON_1_DESC,Summons a Bearman to the selected hex.,Invoca um Homem-Urso no hexágono selecionado.
+#ACT_FERVUS_SUMMON_2,Voice of Fervus,Voz de Fervus
+#ACT_FERVUS_SUMMON_2_DESC,Summons a unit of Druids to the selected hex.,Invoca uma unidade de Druidas no hexágono selecionado.
+#ACT_AGRELA_SUMMON_1,Agrela's Call,Chamado de Agrela
 #ACT_AGRELA_SUMMON_1_DESC,,
-#ACT_AGR_MASS_HEALING,Agrela's Divine Touch,
-#ACT_AGR_MASS_HEALING_DESC,Restores health to all friendly units in range (except undead and buildings).,
+#ACT_AGR_MASS_HEALING,Agrela's Divine Touch,Toque Divino de Agrela
+#ACT_AGR_MASS_HEALING_DESC,Restores health to all friendly units in range (except undead and buildings).,Restaura a vida de todas as unidades aliadas no alcance (exceto mortos-vivos e edifícios).
 #Q_LUNORD_KILL_HELIA_INFO,Kill the Avatar of Helia,Mate o Avatar de Helia
 #Q_LUNORD_KILL_HELIA_SUCCESS,You have killed the Avatar of Helia!,Você matou o Avatar de Helia!
 #Q_LUNORD_KILL_HELIA_FAIL,You failed to kill the Avatar of Helia!,Você falhou em matar o Avatar de Helia!
@@ -4226,12 +4226,12 @@ By defeating the avatar of a god, he was rewarded by its domain and gained its p
 #UIOPTIONSVIDEOMODEL,Model Quality,Qualidade dos Modelos
 #BLD_A_LIZARDMAN_SHAMAN_GUILD,House of Secrets,Casa dos Segredos
 #BLD_A_LIZARDMAN_SHAMAN_GUILD_DESC,bld_a_lizardman_shaman_guild_desc,
-#ACT_LIZARD_SUMMON_TOTEM,Summon a Totem,
-#ACT_LIZARD_SUMMON_TOTEM_DESC,Summons a totem of Patecatl to the target hex.,
+#ACT_LIZARD_SUMMON_TOTEM,Summon a Totem,Invocar um Totem
+#ACT_LIZARD_SUMMON_TOTEM_DESC,Summons a totem of Patecatl to the target hex.,Invoca um totem de Patecatl no hexágono alvo.
 #PERK_LIZARD_TOTEM,Cure of Patecatl,Cura de Patecatl
 #PERK_LIZARD_TOTEM_DESC,perk_lizard_totem_desc,
-#ACT_LIZARD_PARALYZE,Kiss of Itzlacoliuhque,
-#ACT_LIZARD_PARALYZE_DESC,Inflicts Death magic damage and stuns the target.,
+#ACT_LIZARD_PARALYZE,Kiss of Itzlacoliuhque,Beijo de Itzlacoliuhque
+#ACT_LIZARD_PARALYZE_DESC,Inflicts Death magic damage and stuns the target.,Causa dano de magia da morte e atordoa o alvo.
 #PERK_LIZARD_PARALYZE,,
 #PERK_LIZARD_PARALYZE_DESC,perk_lizard_paralyze_desc,
 #PERK_LIZARDMAN,Reptile,Réptil
@@ -4260,9 +4260,9 @@ By defeating the avatar of a god, he was rewarded by its domain and gained its p
 #PERK_LORD_BLADEMASTER_DESC,perk_lord_blademaster,
 #PERK_LORD_IMP,Demonic Education,Educação Demoníaca
 #PERK_LORD_IMP_DESC,perk_lord_imp,
-#ACT_LORD_BLADEMASTER_CLEAVE,Master Cleave,
+#ACT_LORD_BLADEMASTER_CLEAVE,Master Cleave,Golpe Cortante Magistral
 #ACT_LORD_BLADEMASTER_CLEAVE_DESC,,
-#ACT_LORD_IMP_AOE,Demon Fire,
+#ACT_LORD_IMP_AOE,Demon Fire,Fogo Demoníaco
 #ACT_LORD_IMP_AOE_DESC,,
 #UNIT_LORD_BLADEMASTER,High Blademaster,
 #UNIT_LORD_BLADEMASTER_HINT,,
@@ -4361,10 +4361,10 @@ By defeating the avatar of a god, he was rewarded by its domain and gained its p
 #PERK_ZONE_OF_CONTROL_DESC,Slows all enemy units in the vicinity.,Desacelera todas as unidades inimigas nas proximidades.
 #PERK_DWARVEN_RESISTANCE,Mountain Blood,Sangue da Montanha
 #PERK_DWARVEN_RESISTANCE_DESC,perk_dwarven_resistance,
-#ACT_BOMBARDMENT,Bombardment,
-#ACT_BOMBARDMENT_DESC,Inflicts Ranged damage to one unit.,
-#ACT_ABORDAGE,Boarding,
-#ACT_ABORDAGE_DESC,Inflicts Melee damage to one unit.,
+#ACT_BOMBARDMENT,Bombardment,Bombardeamento
+#ACT_BOMBARDMENT_DESC,Inflicts Ranged damage to one unit.,Causa dano à distância a uma unidade.
+#ACT_ABORDAGE,Boarding,Abordagem
+#ACT_ABORDAGE_DESC,Inflicts Melee damage to one unit.,Causa dano corpo a corpo a uma unidade.
 #ACT_MAGE_FIREBALL,,
 #ACT_MAGE_FIREBALL_DESC,,
 #PERK_LVL_MAGE_FIREBALL,,
@@ -4403,152 +4403,155 @@ By defeating the avatar of a god, he was rewarded by its domain and gained its p
 #UICONFIRMDESTROYBUILD,Are you sure you want to demolish the building? The city's population will be reduced by:,Tem certeza de que deseja demolir o edifício? A população da cidade será reduzida em:
 #REL_C_FIRSTIMPRESSION,First impression,
 #REL_C_CONSTANT,Attitude to colleagues,
-#ACT_GOBLIN_BOW_AOE_SHOT,Sniper Shot,
-#ACT_GOBLIN_BOW_AOE_SHOT_DESC,Inflicts Ranged damage to all enemy units in range.,
-#ACT_WARRIOR_SHIELD_BASH,Shield Bash,
-#ACT_WARRIOR_SHIELD_BASH_DESC,Inflicts Melee damage and decreases the target's resistance to Melee and Range damage.,
-#ACT_RATMAN_LORD_ATTACK,Prince's Curse,
-#ACT_RATMAN_LORD_ATTACK_DESC,Inflicts Death magic damage and decreases the target's attack power.,
-#ACT_BLACK_MAGE_SUMMON,Summon Zombie,
-#ACT_BLACK_MAGE_SUMMON_DESC,Summons a unit of Zombies to the selected hex.,
-#ACT_MAGE_BLACK_AOE,Black Fire,
-#ACT_MAGE_BLACK_AOE_DESC,Inflicts Elemental magic damage to all enemy units in range.,
+#ACT_GOBLIN_BOW_AOE_SHOT,Sniper Shot,Tiro de Franco-Atirador
+#ACT_GOBLIN_BOW_AOE_SHOT_DESC,Inflicts Ranged damage to all enemy units in range.,Causa dano à distância a todas as unidades inimigas no alcance.
+#ACT_WARRIOR_SHIELD_BASH,Shield Bash,Pancada com Escudo
+#ACT_WARRIOR_SHIELD_BASH_DESC,Inflicts Melee damage and decreases the target's resistance to Melee and Range damage.,Causa dano corpo a corpo e diminui a resistência do alvo a dano corpo a corpo e à distância.
+#ACT_RATMAN_LORD_ATTACK,Prince's Curse,Maldição do Príncipe
+#ACT_RATMAN_LORD_ATTACK_DESC,Inflicts Death magic damage and decreases the target's attack power.,Causa dano de magia da morte e diminui o poder de ataque do alvo.
+#ACT_BLACK_MAGE_SUMMON,Summon Zombie,Invocar Zumbi
+#ACT_BLACK_MAGE_SUMMON_DESC,Summons a unit of Zombies to the selected hex.,Invoca uma unidade de Zumbis no hexágono selecionado.
+#ACT_MAGE_BLACK_AOE,Black Fire,Fogo Negro
+#ACT_MAGE_BLACK_AOE_DESC,Inflicts Elemental magic damage to all enemy units in range.,Causa dano de magia elemental a todas as unidades inimigas no alcance.
 #ACT_LORD_CLERIC_HEAL,,
 #ACT_LORD_CLERIC_HEAL_DESC,,
-#ACT_LORD_CLERIC_SHIELD,Healer's Shield,
-#ACT_LORD_CLERIC_SHIELD_DESC,Increases the Melee and Ranged damage resistance of the target.,
-#ACT_ELF_LORD_MAGIC_ARROW,Elven Arrow,
-#ACT_ELF_LORD_MAGIC_ARROW_DESC,Inflicts Elemental magic damage to one target.,
-#ACT_GHOST_TRANSFORMATION,Incorporeation,
+#ACT_LORD_CLERIC_SHIELD,Healer's Shield,Escudo do Curador
+#ACT_LORD_CLERIC_SHIELD_DESC,Increases the Melee and Ranged damage resistance of the target.,Aumenta a resistência do alvo a dano corpo a corpo e à distância.
+#ACT_ELF_LORD_MAGIC_ARROW,Elven Arrow,Flecha Élfica
+#ACT_ELF_LORD_MAGIC_ARROW_DESC,Inflicts Elemental magic damage to one target.,Causa dano de magia elemental a um alvo.
+#ACT_GHOST_TRANSFORMATION,Incorporeation,Incorporação
 #ACT_GHOST_TRANSFORMATION_DESC,,
-#ACT_SKELETON_LORD_CLEAVE,Cleave of Kings,
+#ACT_SKELETON_LORD_CLEAVE,Cleave of Kings,Golpe dos Reis
 #ACT_SKELETON_LORD_CLEAVE_DESC,,
-#ACT_PALA_SPIRIT_ATTACK,Wrath of Kings,
-#ACT_PALA_SPIRIT_ATTACK_DESC,Inflicts Spirit magic damage to all enemy units in range.,
-#ACT_BARLOG_HEAVY_HIT,Terrifying Hit,
-#ACT_BARLOG_HEAVY_HIT_DESC,Inflicts high Elemental magic damage to one target.,
-#ACT_WIZARD_FIREBALL,Ball of Fire,
-#ACT_WIZARD_FIREBALL_DESC,Inflicts Elemental magic damage to one unit.,
-#ACT_ACID_EXPLOSION,Acid Cloud,
-#ACT_ACID_EXPLOSION_DESC,Inflicts Elemental damage to all enemy units within range and decreases their Melee and Ranged damage resistance.,
-#ACT_DRAGONWOLF_BREATH,Blue Flame,
-#ACT_DRAGONWOLF_BREATH_DESC,Inflicts Elemental damage to all enemy units in range.,
-#ACT_RABBIT_CLEAVE,Terrifying Leap,
+#ACT_PALA_SPIRIT_ATTACK,Wrath of Kings,Ira dos Reis
+#ACT_PALA_SPIRIT_ATTACK_DESC,Inflicts Spirit magic damage to all enemy units in range.,Causa dano de magia espiritual a todas as unidades inimigas no alcance.
+#ACT_BARLOG_HEAVY_HIT,Terrifying Hit,Golpe Aterrorizante
+#ACT_BARLOG_HEAVY_HIT_DESC,Inflicts high Elemental magic damage to one target.,Causa alto dano de magia elemental a um alvo.
+#ACT_WIZARD_FIREBALL,Ball of Fire,Esfera de Fogo
+#ACT_WIZARD_FIREBALL_DESC,Inflicts Elemental magic damage to one unit.,Causa dano de magia elemental a uma unidade.
+#ACT_ACID_EXPLOSION,Acid Cloud,Nuvem Ácida
+#ACT_ACID_EXPLOSION_DESC,Inflicts Elemental damage to all enemy units within range and decreases their Melee and Ranged damage resistance.,Causa dano elemental a todas as unidades inimigas no alcance e diminui sua resistência a dano corpo a corpo e à distância.
+#ACT_DRAGONWOLF_BREATH,Blue Flame,Chama Azul
+#ACT_DRAGONWOLF_BREATH_DESC,Inflicts Elemental damage to all enemy units in range.,Causa dano elemental a todas as unidades inimigas no alcance.
+#ACT_RABBIT_CLEAVE,Terrifying Leap,Salto Aterrorizante
 #ACT_RABBIT_CLEAVE_DESC,,
-#ACT_LORD_GOBLIN_SUPER_SHOT,Super Shot,
+#ACT_LORD_GOBLIN_SUPER_SHOT,Super Shot,Super Tiro
 #ACT_LORD_GOBLIN_SUPER_SHOT_DESC,,
-#ACT_LORD_GOBLIN_ACID_ARROW,Acid Arrow,
-#ACT_LORD_GOBLIN_ACID_ARROW_DESC,Inflicts Death magic damage to one unit and descreases its Melee damage resistance.,
-#ACT_LORD_GOBLIN_PARALYZE,Goblin's Poison,
-#ACT_LORD_GOBLIN_PARALYZE_DESC,Inflicts Range damage to one unit and stuns it.,
-#ACT_LORD_CLERIC_BREATHE,The Breath of Life,
+#ACT_LORD_GOBLIN_ACID_ARROW,Acid Arrow,Flecha Ácida
+#ACT_LORD_GOBLIN_ACID_ARROW_DESC,Inflicts Death magic damage to one unit and descreases its Melee damage resistance.,Causa dano de magia da morte a uma unidade e diminui sua resistência a dano corpo a corpo.
+#ACT_LORD_GOBLIN_PARALYZE,Goblin's Poison,Veneno Goblin
+#ACT_LORD_GOBLIN_PARALYZE_DESC,Inflicts Range damage to one unit and stuns it.,Causa dano à distância a uma unidade e a atordoa.
+#ACT_LORD_CLERIC_BREATHE,The Breath of Life,O Sopro da Vida
 #ACT_LORD_CLERIC_BREATHE_DESC,,
-#ACT_HEALER_SYMPATHY,Healer's Sympathy,
-#ACT_HEALER_SYMPATHY_DESC,Applies to the target a blessing that increases the effect of all incoming healing spells and abilities.,
-#ACT_LORD_CLERIC_NO_CD,Mighty Magic,
-#ACT_LORD_CLERIC_NO_CD_DESC,Reduces a friendly unit's action cooldown time.,
-#ACT_LORD_CLERIC_AOE_HEAL,The Great Revival,
+#ACT_HEALER_SYMPATHY,Healer's Sympathy,Simpatia do Curador
+#ACT_HEALER_SYMPATHY_DESC,Applies to the target a blessing that increases the effect of all incoming healing spells and abilities.,Aplica ao alvo uma bênção que aumenta o efeito de todas as magias e habilidades de cura recebidas.
+#ACT_LORD_CLERIC_NO_CD,Mighty Magic,Magia Poderosa
+#ACT_LORD_CLERIC_NO_CD_DESC,Reduces a friendly unit's action cooldown time.,Reduz o tempo de recarga de ação de uma unidade aliada.
+#ACT_LORD_CLERIC_AOE_HEAL,The Great Revival,O Grande Renascimento
 #ACT_LORD_CLERIC_AOE_HEAL_DESC,,
-#ACT_LORD_WIZARD_FIRE_LAUNCHER,Fire Launcher,
+#ACT_LORD_WIZARD_FIRE_LAUNCHER,Fire Launcher,Lançador de Fogo
 #ACT_LORD_WIZARD_FIRE_LAUNCHER_DESC,,
-#ACT_LORD_WIZARD_FIRE_LASSO,Fire Lasso,
+#ACT_LORD_WIZARD_FIRE_LASSO,Fire Lasso,Laço de Fogo
 #ACT_LORD_WIZARD_FIRE_LASSO_DESC,,
-#ACT_LORD_WIZARD_FIRE_RING,Fire Ring,
+#ACT_LORD_WIZARD_FIRE_RING,Fire Ring,Anel de Fogo
 #ACT_LORD_WIZARD_FIRE_RING_DESC,,
-#ACT_SUMMON_FIRE_ELEM,Summon Fire Elementals,
-#ACT_SUMMON_FIRE_ELEM_DESC,Summons a unit of Fire Elementals to the selected hex.,
-#ACT_LORD_VAMP_MIND_BLAST,Mind Blast,
+#ACT_SUMMON_FIRE_ELEM,Summon Fire Elementals,Invocar Elementais do Fogo
+#ACT_SUMMON_FIRE_ELEM_DESC,Summons a unit of Fire Elementals to the selected hex.,Invoca uma unidade de Elementais do Fogo no hexágono selecionado.
+#ACT_LORD_VAMP_MIND_BLAST,Mind Blast,Explosão Mental
 #ACT_LORD_VAMP_MIND_BLAST_DESC,,
 #ACT_LORD_VAMP_RECONSTRUCTION,,
-#ACT_LORD_VAMP_RECONSTRUCTION_DESC,Restores some health to one friendly undead unit.,
-#ACT_SUMMON_BATS,Summon Bats,
-#ACT_SUMMON_BATS_DESC,Summons a unit of Green Bats to the selected hex.,
-#ACT_SUMMON_VAMPIRE,Summon Vampires,
-#ACT_SUMMON_VAMPIRE_DESC,Summons a unit of Vampires to the selected hex.,
-#ACT_WARRIOR_SHIELD_COVER,Iron Will,
-#ACT_WARRIOR_SHIELD_COVER_DESC,Increases the caster's resistance to Melee and Ranged damage.,
-#ACT_LORD_BARLOG_STONE_HIT,Fateful Strike,
+#ACT_LORD_VAMP_RECONSTRUCTION_DESC,Restores some health to one friendly undead unit.,Restaura um pouco de vida a uma unidade morta-viva aliada.
+#ACT_SUMMON_BATS,Summon Bats,Invocar Morcegos
+#ACT_SUMMON_BATS_DESC,Summons a unit of Green Bats to the selected hex.,Invoca uma unidade de Morcegos Verdes no hexágono selecionado.
+#ACT_SUMMON_VAMPIRE,Summon Vampires,Invocar Vampiros
+#ACT_SUMMON_VAMPIRE_DESC,Summons a unit of Vampires to the selected hex.,Invoca uma unidade de Vampiros no hexágono selecionado.
+#ACT_WARRIOR_SHIELD_COVER,Iron Will,Vontade de Ferro
+#ACT_WARRIOR_SHIELD_COVER_DESC,Increases the caster's resistance to Melee and Ranged damage.,Aumenta a resistência do conjurador a dano corpo a corpo e à distância.
+#ACT_LORD_BARLOG_STONE_HIT,Fateful Strike,Golpe Fatal
 #ACT_LORD_BARLOG_STONE_HIT_DESC,,
-#ACT_LORD_BARLOG_FIRE_WALL,Fire Wall,
+#ACT_LORD_BARLOG_FIRE_WALL,Fire Wall,Parede de Fogo
 #ACT_LORD_BARLOG_FIRE_WALL_DESC,,
-#ACT_SUMMON_OLD_IMP,Summon Demons,
-#ACT_SUMMON_OLD_IMP_DESC,Summons a unit of Demons to the selected hex.,
-#ACT_LORD_BARLOG_TELEPORT,Confusion Shuffle,
-#ACT_LORD_BARLOG_TELEPORT_DESC,Teleport the selected enemy unit to the caster.,
-#ACT_BLACK_MAGE_FIREBALL,Fire Blast,
+#ACT_SUMMON_OLD_IMP,Summon Demons,Invocar Demônios
+#ACT_SUMMON_OLD_IMP_DESC,Summons a unit of Demons to the selected hex.,Invoca uma unidade de Demônios no hexágono selecionado.
+#ACT_LORD_BARLOG_TELEPORT,Confusion Shuffle,Embaralhar Confusa
+#ACT_LORD_BARLOG_TELEPORT_DESC,Teleport the selected enemy unit to the caster.,Teleporta a unidade inimiga selecionada para o conjurador.
+#ACT_BLACK_MAGE_FIREBALL,Fire Blast,Explosão de Fogo
 #ACT_BLACK_MAGE_FIREBALL_DESC,,
-#ACT_BLACK_MAGE_SHADOWBALL,Shadow Blast,
+#ACT_BLACK_MAGE_SHADOWBALL,Shadow Blast,Explosão Sombria
 #ACT_BLACK_MAGE_SHADOWBALL_DESC,,
-#ACT_BLACK_MAGE_DEATH_AOE,Rain of Death,
-#ACT_BLACK_MAGE_DEATH_AOE_DESC,Inflicts Death magic damage to all enemy units in range.,
-#ACT_ELF_ARMOR_PENETRATE,Penetrating Arrow,
+#ACT_BLACK_MAGE_DEATH_AOE,Rain of Death,Chuva da Morte
+#ACT_BLACK_MAGE_DEATH_AOE_DESC,Inflicts Death magic damage to all enemy units in range.,Causa dano de magia da morte a todas as unidades inimigas no alcance.
+#ACT_ELF_ARMOR_PENETRATE,Penetrating Arrow,Flecha Penetrante
 #ACT_ELF_ARMOR_PENETRATE_DESC,,
-#ACT_ELF_LORD_AOE_ROOTS,Nature's Rebellion,
-#ACT_ELF_LORD_AOE_ROOTS_DESC,Inflicts Ranged damage to all enemy units in range and roots them.,
-#ACT_ELF_LORD_AOE_ARROWS,Magical Storm,
+#ACT_ELF_LORD_AOE_ROOTS,Nature's Rebellion,Rebelião da Natureza
+#ACT_ELF_LORD_AOE_ROOTS_DESC,Inflicts Ranged damage to all enemy units in range and roots them.,Causa dano à distância a todas as unidades inimigas no alcance e as enraíza.
+#ACT_ELF_LORD_AOE_ARROWS,Magical Storm,Tempestade Mágica
 #ACT_ELF_LORD_AOE_ARROWS_DESC,,
-#ACT_LORG_OGRE_CURVEBALL,Ragged Ball,
+#ACT_LORG_OGRE_CURVEBALL,Ragged Ball,Bola Irregular
 #ACT_LORG_OGRE_CURVEBALL_DESC,,
-#ACT_LORG_OGRE_SLEEPINESS,Ogre's Sleepiness,
-#ACT_LORG_OGRE_SLEEPINESS_DESC,Inflicts Elemental magic damage to all enemy units in range and decreases Melee and Ranged damage resistances.,
-#ACT_RATMAN_LORD_FROSTBOLT,Snowball,
+#ACT_LORG_OGRE_SLEEPINESS,Ogre's Sleepiness,Sonolência do Ogro
+#ACT_LORG_OGRE_SLEEPINESS_DESC,Inflicts Elemental magic damage to all enemy units in range and decreases Melee and Ranged damage resistances.,Causa dano de magia elemental a todas as unidades inimigas no alcance e diminui resistências a dano corpo a corpo e à distância.
+#ACT_RATMAN_LORD_FROSTBOLT,Snowball,Bola de Neve
 #ACT_RATMAN_LORD_FROSTBOLT_DESC,,
-#ACT_RATMAN_LORD_TELEPORT,Self Teleportation,
-#ACT_RATMAN_LORD_TELEPORT_DESC,Teleports the caster to target hex.,
-#ACT_LORD_PALA_RING_ATTACK,Triumph of Spirit,
+#ACT_RATMAN_LORD_TELEPORT,Self Teleportation,Autoteleporte
+#ACT_RATMAN_LORD_TELEPORT_DESC,Teleports the caster to target hex.,Teleporta o conjurador para o hexágono alvo.
+#ACT_LORD_PALA_RING_ATTACK,Triumph of Spirit,Triunfo do Espírito
 #ACT_LORD_PALA_RING_ATTACK_DESC,,
-#ACT_LORD_PALA_TELEPORT,Shift,
-#ACT_LORD_PALA_TELEPORT_DESC,Teleport selected friendly unit to the target hex.,
-#ACT_LORD_WEREWOLF_ELEM_HIT,Black Powder,
+#ACT_LORD_PALA_TELEPORT,Shift,Deslocamento
+#ACT_LORD_PALA_TELEPORT_DESC,Teleport selected friendly unit to the target hex.,Teleporta a unidade aliada selecionada para o hexágono alvo.
+#ACT_LORD_WEREWOLF_ELEM_HIT,Black Powder,Pólvora Negra
 #ACT_LORD_WEREWOLF_ELEM_HIT_DESC,,
-#ACT_LORD_WEREWOLF_ALCHEMY,Mercury Blast,
+#ACT_LORD_WEREWOLF_ALCHEMY,Mercury Blast,Explosão de Mercúrio
 #ACT_LORD_WEREWOLF_ALCHEMY_DESC,,
-#ACT_SKELETON_LORD_SOUND_BLAST,Sound Blast,
-#ACT_SKELETON_LORD_SOUND_BLAST_DESC,Inflicts Melee damage and decreases the target's resistance to Melee and Ranged damage.,
-#ACT_SKELETON_LORD_BERSERK,Music of Madness,
+#ACT_SKELETON_LORD_SOUND_BLAST,Sound Blast,Explosão Sonora
+#ACT_SKELETON_LORD_SOUND_BLAST_DESC,Inflicts Melee damage and decreases the target's resistance to Melee and Ranged damage.,Causa dano corpo a corpo e diminui a resistência do alvo a dano corpo a corpo e à distância.
+#ACT_SKELETON_LORD_BERSERK,Music of Madness,Música da Loucura
 #ACT_SKELETON_LORD_BERSERK_DESC,"Applies to a friendly target.
-Increases Attack power of all friendly undead units in the vicinity of the target.",
-#ACT_SKELETON_LORD_MARCH,Battle March,
+Increases Attack power of all friendly undead units in the vicinity of the target.","Aplica-se a um alvo aliado.
+Aumenta o poder de ataque de todas as unidades mortas-vivas aliadas nas proximidades do alvo."
+#ACT_SKELETON_LORD_MARCH,Battle March,Marcha de Batalha
 #ACT_SKELETON_LORD_MARCH_DESC,"Applies to a friendly target.
-Increases Movement points of all friendly undead units in the vicinity of the target.",
-#ACT_SKELETON_LORD_RING_HIT,Terrifying Sound,
-#ACT_SKELETON_LORD_RING_HIT_DESC,Inflicts Melee damage to one unit and stuns it.,
-#ACT_RABBIT_SUPER_HIT,Horrific Attack,
-#ACT_RABBIT_SUPER_HIT_DESC,Inflicts high Melee damage to one unit.,
-#ACT_LORD_IMP_FIREBALL,Demonic Fireball,
+Increases Movement points of all friendly undead units in the vicinity of the target.","Aplica-se a um alvo aliado.
+Aumenta os pontos de movimento de todas as unidades mortas-vivas aliadas nas proximidades do alvo."
+#ACT_SKELETON_LORD_RING_HIT,Terrifying Sound,Som Aterrorizante
+#ACT_SKELETON_LORD_RING_HIT_DESC,Inflicts Melee damage to one unit and stuns it.,Causa dano corpo a corpo a uma unidade e a atordoa.
+#ACT_RABBIT_SUPER_HIT,Horrific Attack,Ataque Horrível
+#ACT_RABBIT_SUPER_HIT_DESC,Inflicts high Melee damage to one unit.,Causa alto dano corpo a corpo a uma unidade.
+#ACT_LORD_IMP_FIREBALL,Demonic Fireball,Bola de Fogo Demoníaca
 #ACT_LORD_IMP_FIREBALL_DESC,,
 #ACT_LORD_IMP_SUMMON,,
 #ACT_LORD_IMP_SUMMON_DESC,,
-#ACT_LORD_IMP_WEAK_HEALER,Oppression,
-#ACT_LORD_IMP_WEAK_HEALER_DESC,Reduces the Healing power of the target.,
-#ACT_LORD_IMP_FIRE_RING,Ring of Fire,
+#ACT_LORD_IMP_WEAK_HEALER,Oppression,Opressão
+#ACT_LORD_IMP_WEAK_HEALER_DESC,Reduces the Healing power of the target.,Reduz o poder de Cura do alvo.
+#ACT_LORD_IMP_FIRE_RING,Ring of Fire,Anel de Fogo
 #ACT_LORD_IMP_FIRE_RING_DESC,"Applies to a friendly target.
-Inflicts Elemental damage and slows all enemy units in the vicinity of the target.",
-#ACT_LORD_BLADEMASTER_BONESETTER,Bonecleaver,
+Inflicts Elemental damage and slows all enemy units in the vicinity of the target.","Aplica-se a um alvo aliado.
+Causa dano elemental e desacelera todas as unidades inimigas nas proximidades do alvo."
+#ACT_LORD_BLADEMASTER_BONESETTER,Bonecleaver,Corta-Ossos
 #ACT_LORD_BLADEMASTER_BONESETTER_DESC,,
-#ACT_LORD_BLADEMASTER_HEAVY_HIT,Heavy Hit,
+#ACT_LORD_BLADEMASTER_HEAVY_HIT,Heavy Hit,Golpe Pesado
 #ACT_LORD_BLADEMASTER_HEAVY_HIT_DESC,,
-#ACT_LORD_BLADEMASTER_INVINCIBLE,Invincible,
-#ACT_LORD_BLADEMASTER_INVINCIBLE_DESC,Applies Invincibility to the caster.,
-#ACT_LORD_GOBLIN_DARK_ARROW,Dark Arrow,
+#ACT_LORD_BLADEMASTER_INVINCIBLE,Invincible,Invencível
+#ACT_LORD_BLADEMASTER_INVINCIBLE_DESC,Applies Invincibility to the caster.,Aplica Invencibilidade ao conjurador.
+#ACT_LORD_GOBLIN_DARK_ARROW,Dark Arrow,Flecha Sombria
 #ACT_LORD_GOBLIN_DARK_ARROW_DESC,,
-#ACT_GHOST_GIFT_OF_DARKNESS,Gift of Darkness,
+#ACT_GHOST_GIFT_OF_DARKNESS,Gift of Darkness,Dom das Trevas
 #ACT_GHOST_GIFT_OF_DARKNESS_DESC,,
-#ACT_ABR_FAR_SHOT,Far Shot,
+#ACT_ABR_FAR_SHOT,Far Shot,Tiro Longo
 #ACT_ABR_FAR_SHOT_DESC,,
 #ACT_ABR_FIREBALL,,
 #ACT_ABR_FIREBALL_DESC,,
-#ACT_ABR_HEAL,Heal,
+#ACT_ABR_HEAL,Heal,Curar
 #ACT_ABR_HEAL_DESC,,
-#ACT_ABR_SUNBLAST,Sunblast,
+#ACT_ABR_SUNBLAST,Sunblast,Explosão Solar
 #ACT_ABR_SUNBLAST_DESC,,
 #ACT_ABR_FIRESTORM,,
 #ACT_ABR_FIRESTORM_DESC,,
-#ACT_ABR_AGRELAS_BLESS_HIGH,Will of Agrela,
+#ACT_ABR_AGRELAS_BLESS_HIGH,Will of Agrela,Vontade de Agrela
 #ACT_ABR_AGRELAS_BLESS_HIGH_DESC,,
-#ACT_ABR_DAU_BLESS_HIGH,Will of Dauros,
+#ACT_ABR_DAU_BLESS_HIGH,Will of Dauros,Vontade de Dauros
 #ACT_ABR_DAU_BLESS_HIGH_DESC,,
-#ACT_ABR_GRU_BLESS_HIGH,Will of Grum-Gog,
+#ACT_ABR_GRU_BLESS_HIGH,Will of Grum-Gog,Vontade de Grum-Gog
 #ACT_ABR_GRU_BLESS_HIGH_DESC,,
 #UICLICKMEEVENTLORDCOME,A Lord has come!,Um Lorde chegou!
 #UICLICKMEEVENTLORDLEAVE,A Lord is leaving!,Um Lorde está partindo!
@@ -5519,46 +5522,47 @@ Naturally, the Skeleton King was unable to refuse such a generous offer."" (From
 #UIMULTNOTALLOWED,,
 #UIMULTERRORACCESSBUSY,Steam server is busy. Please try again later.,O servidor Steam está ocupado. Tente novamente mais tarde.
 #UICHATSENDFAIL,Error - The message was not sent,Erro - A mensagem não foi enviada
-#ACT_PUNCHED_ARROW,Heavy Arrow,
+#ACT_PUNCHED_ARROW,Heavy Arrow,Flecha Pesada
 #ACT_PUNCHED_ARROW_DESC,,
-#ACT_WARLOCK_CURSE,Curse of Angil,
-#ACT_WARLOCK_CURSE_DESC,Inflicts Death magic damage to one unit and descreases its attack power.,
-#ACT_TELEPORT,Teleport Self,
-#ACT_TELEPORT_DESC,Unit teleports itself to the target hex.,
-#ACT_SPIRIT_AOE_HEAL,Flow of Life,
+#ACT_WARLOCK_CURSE,Curse of Angil,Maldição de Angil
+#ACT_WARLOCK_CURSE_DESC,Inflicts Death magic damage to one unit and descreases its attack power.,Causa dano de magia da morte a uma unidade e diminui seu poder de ataque.
+#ACT_TELEPORT,Teleport Self,Teleporte de Si
+#ACT_TELEPORT_DESC,Unit teleports itself to the target hex.,A unidade se teleporta para o hexágono alvo.
+#ACT_SPIRIT_AOE_HEAL,Flow of Life,Fluxo da Vida
 #ACT_SPIRIT_AOE_HEAL_DESC,,
-#ACT_METEOR,Meteor,
+#ACT_METEOR,Meteor,Meteoro
 #ACT_METEOR_DESC,,
-#ACT_PARALIZE_MIND,Mind Lash,
-#ACT_PARALIZE_MIND_DESC,Inflicts Ranged damage and stuns one enemy unit.,
-#ACT_CHAOS_MYSTERY,Сhaos Mystery,
-#ACT_CHAOS_MYSTERY_DESC,Inflicts Elemental magic damage to all enemy units in range and decreases their resistance to Elemetal and Death magic.,
-#ACT_HEALTH_REJUVINATION,Rejuvenation,
+#ACT_PARALIZE_MIND,Mind Lash,Chicote Mental
+#ACT_PARALIZE_MIND_DESC,Inflicts Ranged damage and stuns one enemy unit.,Causa dano à distância e atordoa uma unidade inimiga.
+#ACT_CHAOS_MYSTERY,Сhaos Mystery,Mistério do Caos
+#ACT_CHAOS_MYSTERY_DESC,Inflicts Elemental magic damage to all enemy units in range and decreases their resistance to Elemetal and Death magic.,Causa dano de magia elemental a todas as unidades inimigas no alcance e diminui sua resistência à magia elemental e da morte.
+#ACT_HEALTH_REJUVINATION,Rejuvenation,Rejuvenescimento
 #ACT_HEALTH_REJUVINATION_DESC,,
-#ACT_ELEMENTAL_FORCE,Force of the Elements,
+#ACT_ELEMENTAL_FORCE,Force of the Elements,Força dos Elementos
 #ACT_ELEMENTAL_FORCE_DESC,,
-#ACT_CRASHING_BLOW,Blow of Taishar,
+#ACT_CRASHING_BLOW,Blow of Taishar,Golpe de Taishar
 #ACT_CRASHING_BLOW_DESC,"Inflicts Melee damage to all units in range.
-Enemies do not respond to this attack.",
-#ACT_MIND_STRENGTH,Strength of Mind,
+Enemies do not respond to this attack.","Causa dano corpo a corpo a todas as unidades no alcance.
+Inimigos não respondem a este ataque."
+#ACT_MIND_STRENGTH,Strength of Mind,Força da Mente
 #ACT_MIND_STRENGTH_DESC,,
-#ACT_MAGIC_CATAPULT,Magic Pulse,
+#ACT_MAGIC_CATAPULT,Magic Pulse,Pulso Mágico
 #ACT_MAGIC_CATAPULT_DESC,,
-#ACT_SPIRIT_HEALING,Spirit Balm,
-#ACT_SPIRIT_HEALING_DESC,Restores health to any friendly unit.,
+#ACT_SPIRIT_HEALING,Spirit Balm,Bálsamo Espiritual
+#ACT_SPIRIT_HEALING_DESC,Restores health to any friendly unit.,Restaura a vida de qualquer unidade aliada.
 #ACT_DISPELL,,
 #ACT_DISPELL_DESC,,
-#ACT_FIREBREATH,Phoenix Screech,
+#ACT_FIREBREATH,Phoenix Screech,Grito da Fênix
 #ACT_FIREBREATH_DESC,,
-#ACT_VIOLENT_ATTACK,Violent Attack,
+#ACT_VIOLENT_ATTACK,Violent Attack,Ataque Violento
 #ACT_VIOLENT_ATTACK_DESC,,
-#ACT_HEAD_SHOT,Headshot,
-#ACT_HEAD_SHOT_DESC,Inflicts severe Ranged damage to one enemy unit.,
-#ACT_DEATH_KICK,Death Blow,
-#ACT_DEATH_KICK_DESC,"Inflicts Death magic damage to one unit, and descreases the unit's resistance to Death magic and lowers their Attack power.",
-#ACT_DEATHSPIRIT_CURSE,Splinter of Death,
-#ACT_DEATHSPIRIT_CURSE_DESC,"If Spirit of Death kills the target, it rises this unit from the dead to fight on Spirit's side.",
-#ACT_WATER_BOLT,Waterbolt,
+#ACT_HEAD_SHOT,Headshot,Tiro na Cabeça
+#ACT_HEAD_SHOT_DESC,Inflicts severe Ranged damage to one enemy unit.,Causa dano grave à distância a uma unidade inimiga.
+#ACT_DEATH_KICK,Death Blow,Golpe da Morte
+#ACT_DEATH_KICK_DESC,"Inflicts Death magic damage to one unit, and descreases the unit's resistance to Death magic and lowers their Attack power.","Causa dano de magia da morte a uma unidade, diminui sua resistência à magia da morte e reduz seu poder de ataque."
+#ACT_DEATHSPIRIT_CURSE,Splinter of Death,Estilhaço da Morte
+#ACT_DEATHSPIRIT_CURSE_DESC,"If Spirit of Death kills the target, it rises this unit from the dead to fight on Spirit's side.","Se o Espírito da Morte matar o alvo, ele ressuscita esta unidade dos mortos para lutar ao lado do Espírito."
+#ACT_WATER_BOLT,Waterbolt,Dardo de Água
 #ACT_WATER_BOLT_DESC,,
 #ACT_FOUNDATE_E,,
 #ACT_FOUNDATE_E_DESC,,
@@ -6013,29 +6017,29 @@ It should not come as a surprise that if these madmen gather together and go on 
 #PERK_FROZEN_WATER_DESC,perk_frozen_water,
 #PERK_BLACK_SOUL,Black Soul,Alma Negra
 #PERK_BLACK_SOUL_DESC,perk_black_soul,
-#ACT_SPIDER_RED_ATTACK,Spider Rage,
-#ACT_SPIDER_RED_ATTACK_DESC,"Inflicts Death magic damage to all units in the range of action, and applies Spiderweb to them.",
-#ACT_TREANT_DRY_CLEAVE,Wood Attack,
+#ACT_SPIDER_RED_ATTACK,Spider Rage,Fúria da Aranha
+#ACT_SPIDER_RED_ATTACK_DESC,"Inflicts Death magic damage to all units in the range of action, and applies Spiderweb to them.","Causa dano de magia da morte a todas as unidades no alcance de ação, e aplica Teia de Aranha a elas."
+#ACT_TREANT_DRY_CLEAVE,Wood Attack,Ataque de Madeira
 #ACT_TREANT_DRY_CLEAVE_DESC,,
-#ACT_TREANT_DRY_SUMMON,Summon Demonwood,
-#ACT_TREANT_DRY_SUMMON_DESC,Summons a Demonwood to the selected hex.,
+#ACT_TREANT_DRY_SUMMON,Summon Demonwood,Invocar Madeira Demoníaca
+#ACT_TREANT_DRY_SUMMON_DESC,Summons a Demonwood to the selected hex.,Invoca uma Madeira Demoníaca no hexágono selecionado.
 #ACT_BEAR_ROAR,,
-#ACT_BEAR_ROAR_DESC,Inflicts Melee damage and weakens all enemy units in the range of action.,
+#ACT_BEAR_ROAR_DESC,Inflicts Melee damage and weakens all enemy units in the range of action.,Causa dano corpo a corpo e enfraquece todas as unidades inimigas no alcance de ação.
 #ACT_FROZEN_WATER,,
-#ACT_FROZEN_WATER_DESC,Inflicts Elemental magic damage to one unit and stuns it.,
-#ACT_DIAMOND_AOE_ATTACK,Collapse,
+#ACT_FROZEN_WATER_DESC,Inflicts Elemental magic damage to one unit and stuns it.,Causa dano de magia elemental a uma unidade e a atordoa.
+#ACT_DIAMOND_AOE_ATTACK,Collapse,Colapso
 #ACT_DIAMOND_AOE_ATTACK_DESC,,
-#ACT_SUMMON_ELEMENTAL,Summon Elementals,
-#ACT_SUMMON_ELEMENTAL_DESC,Summons a unit of Earth Elementals to the selected hex.,
-#ACT_TRAMP_ATTACK,Tramp,
+#ACT_SUMMON_ELEMENTAL,Summon Elementals,Invocar Elementais
+#ACT_SUMMON_ELEMENTAL_DESC,Summons a unit of Earth Elementals to the selected hex.,Invoca uma unidade de Elementais da Terra no hexágono selecionado.
+#ACT_TRAMP_ATTACK,Tramp,Pisotear
 #ACT_TRAMP_ATTACK_DESC,,
-#ACT_POISONED_BREATH,Poisoned Breath,
+#ACT_POISONED_BREATH,Poisoned Breath,Sopro Envenenado
 #ACT_POISONED_BREATH_DESC,,
-#ACT_MAGE_EVIL_BUFF,Protection of Evil,
-#ACT_MAGE_EVIL_BUFF_DESC,Applies to the friendly target a blessing that greatly increases resistances to all types of attack.,
-#ACT_SHADOW_STORM,Shadow Storm,
+#ACT_MAGE_EVIL_BUFF,Protection of Evil,Proteção do Mal
+#ACT_MAGE_EVIL_BUFF_DESC,Applies to the friendly target a blessing that greatly increases resistances to all types of attack.,Aplica ao alvo aliado uma bênção que aumenta muito as resistências a todos os tipos de ataque.
+#ACT_SHADOW_STORM,Shadow Storm,Tempestade Sombria
 #ACT_SHADOW_STORM_DESC,,
-#ACT_GHOST_BAD_AOE,Terror of Death,
+#ACT_GHOST_BAD_AOE,Terror of Death,Terror da Morte
 #ACT_GHOST_BAD_AOE_DESC,,
 #PERK_RESISTANCE,True Fortitude,Fortidão Verdadeira
 #PERK_RESISTANCE_DESC,perk_resistance,
@@ -6082,33 +6086,33 @@ It should not come as a surprise that if these madmen gather together and go on 
 #UILANDDAMAGEALIEN,Damage to Dremer units per turn:,Dano a unidades Dremer por turno:
 #UILANDHEALALIEN,Heals Dremer units per turn (in HP):,Cura unidades Dremer por turno (em PV):
 #UIEXTRAUPKEEP,Extra building upkeep:,Manutenção extra de edifícios:
-#ACT_SAG_ACCURATE_SHOT,Bodkin Arrow,
-#ACT_SAG_ACCURATE_SHOT_DESC,"Inflicts Ranged damage to one unit, and inflicts Deep Wounds.",
-#ACT_SAG_ONE_SHOT,Head Shot,
-#ACT_SAG_ONE_SHOT_DESC,Inflicts high Ranged damage to the target.,
-#ACT_SAG_MAGIC_ARROW,Arrow of Hatred,
+#ACT_SAG_ACCURATE_SHOT,Bodkin Arrow,Flecha Bodkin
+#ACT_SAG_ACCURATE_SHOT_DESC,"Inflicts Ranged damage to one unit, and inflicts Deep Wounds.","Causa dano à distância a uma unidade, e causa Feridas Profundas."
+#ACT_SAG_ONE_SHOT,Head Shot,Tiro Certeiro
+#ACT_SAG_ONE_SHOT_DESC,Inflicts high Ranged damage to the target.,Causa alto dano à distância ao alvo.
+#ACT_SAG_MAGIC_ARROW,Arrow of Hatred,Flecha do Ódio
 #ACT_SAG_MAGIC_ARROW_DESC,,
-#ACT_SAG_EXPLOSIVE_ARROW,Arrow of the True Flame,
+#ACT_SAG_EXPLOSIVE_ARROW,Arrow of the True Flame,Flecha da Chama Verdadeira
 #ACT_SAG_EXPLOSIVE_ARROW_DESC,,
-#ACT_SHAMAN_DISPELL,Mara Dispell,
+#ACT_SHAMAN_DISPELL,Mara Dispell,Dissipar Mara
 #ACT_SHAMAN_DISPELL_DESC,,
-#ACT_SHAMAN_MONSTROUS,Gift of Enlightenment,
-#ACT_SHAMAN_MONSTROUS_DESC,"Increases the power and the number of movement points of the target, and applies Regeneration.",
-#ACT_SHAMAN_AOE_HEAL,Nature's Grace,
-#ACT_SHAMAN_AOE_HEAL_DESC,Restores some health to all friendly units in range (except undead and constructs).,
-#ACT_TURTLE_SUMMON,Summon Giant Turtle,
-#ACT_TURTLE_SUMMON_DESC,Summons a Giant Turtle to the selected hex.,
-#ACT_SLOW_DOT,Lingering Death,
-#ACT_SLOW_DOT_DESC,Inflicts modest Death magic damage each turn to one unit.,
-#ACT_FAST_DOT,Quick Death,
-#ACT_FAST_DOT_DESC,Inflicts high Death magic damage each turn to one unit.,
-#ACT_AOE_DEATH,Denial of Life,
+#ACT_SHAMAN_MONSTROUS,Gift of Enlightenment,Dom do Iluminismo
+#ACT_SHAMAN_MONSTROUS_DESC,"Increases the power and the number of movement points of the target, and applies Regeneration.","Aumenta o poder e os pontos de movimento do alvo, e aplica Regeneração."
+#ACT_SHAMAN_AOE_HEAL,Nature's Grace,Graça da Natureza
+#ACT_SHAMAN_AOE_HEAL_DESC,Restores some health to all friendly units in range (except undead and constructs).,Restaura um pouco de vida a todas as unidades aliadas no alcance (exceto mortos-vivos e construções).
+#ACT_TURTLE_SUMMON,Summon Giant Turtle,Invocar Tartaruga Gigante
+#ACT_TURTLE_SUMMON_DESC,Summons a Giant Turtle to the selected hex.,Invoca uma Tartaruga Gigante no hexágono selecionado.
+#ACT_SLOW_DOT,Lingering Death,Morte Lenta
+#ACT_SLOW_DOT_DESC,Inflicts modest Death magic damage each turn to one unit.,Causa dano modesto de magia da morte por turno a uma unidade.
+#ACT_FAST_DOT,Quick Death,Morte Rápida
+#ACT_FAST_DOT_DESC,Inflicts high Death magic damage each turn to one unit.,Causa alto dano de magia da morte por turno a uma unidade.
+#ACT_AOE_DEATH,Denial of Life,Negação da Vida
 #ACT_AOE_DEATH_DESC,,
-#ACT_KNIGHT_CLEAVE,Skilled Cleave,
+#ACT_KNIGHT_CLEAVE,Skilled Cleave,Golpe Cortante Habilidoso
 #ACT_KNIGHT_CLEAVE_DESC,,
-#ACT_ARMOR_HARTRED,Butt Hit,
+#ACT_ARMOR_HARTRED,Butt Hit,Golpe de Traseiro
 #ACT_ARMOR_HARTRED_DESC,,
-#ACT_HIT_WITH_SWOOP,Heavy Kick,
+#ACT_HIT_WITH_SWOOP,Heavy Kick,Chute Pesado
 #ACT_HIT_WITH_SWOOP_DESC,,
 #PERK_KNIGHT_ARMOR,Knight's Armor,Armadura do Cavaleiro
 #PERK_KNIGHT_ARMOR_DESC,perk_knight_armor_desc,
@@ -6150,29 +6154,29 @@ It should not come as a surprise that if these madmen gather together and go on 
 #PERK_LVL_SAG_MAGIC_ARROW_DESC,perk_lvl_sag_magic_arrow_desc,
 #PERK_LVL_SAG_EXPLOSIVE_ARROW,,
 #PERK_LVL_SAG_EXPLOSIVE_ARROW_DESC,perk_lvl_sag_explosive_arrow_desc,
-#ACT_TR_FIRE_TORNADO,Fire Tornado,
+#ACT_TR_FIRE_TORNADO,Fire Tornado,Tornado de Fogo
 #ACT_TR_FIRE_TORNADO_DESC,,
-#ACT_TR_DEATH_TORNADO,Death Tornado,
+#ACT_TR_DEATH_TORNADO,Death Tornado,Tornado da Morte
 #ACT_TR_DEATH_TORNADO_DESC,,
-#ACT_SPIRIT_TORNADO,Spirit Tornado,
+#ACT_SPIRIT_TORNADO,Spirit Tornado,Tornado Espiritual
 #ACT_SPIRIT_TORNADO_DESC,,
-#ACT_BRUTE_DOT,Claw Bite,
-#ACT_BRUTE_DOT_DESC,"Inflicts Melee damage to all units in range, and Lacerates the targets.",
-#ACT_THROWER_DOT,Chitin Knives,
-#ACT_THROWER_DOT_DESC,"Inflicts Ranged damage to one unit, and gives the target Deep Wounds.",
-#ACT_SLOW_MOVEMENT,Crippling Throw,
-#ACT_SLOW_MOVEMENT_DESC,Inflicts Ranged damage to one unit and slows it.,
-#ACT_NULIFY,Dremer Nullify,
-#ACT_NULIFY_DESC,Dispels all beneficial enchantments from one unit.,
-#ACT_EVIL_BREATHE,Monster Breath,
+#ACT_BRUTE_DOT,Claw Bite,Mordida com Garras
+#ACT_BRUTE_DOT_DESC,"Inflicts Melee damage to all units in range, and Lacerates the targets.","Causa dano corpo a corpo a todas as unidades no alcance, e Lacera os alvos."
+#ACT_THROWER_DOT,Chitin Knives,Facas de Quitina
+#ACT_THROWER_DOT_DESC,"Inflicts Ranged damage to one unit, and gives the target Deep Wounds.","Causa dano à distância a uma unidade, e dá ao alvo Feridas Profundas."
+#ACT_SLOW_MOVEMENT,Crippling Throw,Arremesso Aleijador
+#ACT_SLOW_MOVEMENT_DESC,Inflicts Ranged damage to one unit and slows it.,Causa dano à distância a uma unidade e a desacelera.
+#ACT_NULIFY,Dremer Nullify,Anulação Dremer
+#ACT_NULIFY_DESC,Dispels all beneficial enchantments from one unit.,Dispela todos os encantamentos benéficos de uma unidade.
+#ACT_EVIL_BREATHE,Monster Breath,Sopro Monstruoso
 #ACT_EVIL_BREATHE_DESC,,
-#ACT_STURDY_AOE_ATTACK,Sturdy Death Ring,
-#ACT_STURDY_AOE_ATTACK_DESC,Inflicts Death magic damage to all enemy units in the vicinity of the target.,
-#ACT_BRUTE_ADV_DOT,Brute Claw Bite,
-#ACT_BRUTE_ADV_DOT_DESC,"Inflicts Melee damage to all enemy units in range, and Lacerates the targets.",
-#ACT_BEHEMOTH_ATTACK,Attack of the Behemoth,
-#ACT_BEHEMOTH_ATTACK_DESC,"Inflicts Elemental magic damage to a single unit, and stuns it.",
-#ACT_VILLAIN_ATTACK,Hit of the Primal,
+#ACT_STURDY_AOE_ATTACK,Sturdy Death Ring,Anel Resistente da Morte
+#ACT_STURDY_AOE_ATTACK_DESC,Inflicts Death magic damage to all enemy units in the vicinity of the target.,Causa dano de magia da morte a todas as unidades inimigas nas proximidades do alvo.
+#ACT_BRUTE_ADV_DOT,Brute Claw Bite,Mordida Brutal com Garras
+#ACT_BRUTE_ADV_DOT_DESC,"Inflicts Melee damage to all enemy units in range, and Lacerates the targets.","Causa dano corpo a corpo a todas as unidades inimigas no alcance, e Lacera os alvos."
+#ACT_BEHEMOTH_ATTACK,Attack of the Behemoth,Ataque do Beemote
+#ACT_BEHEMOTH_ATTACK_DESC,"Inflicts Elemental magic damage to a single unit, and stuns it.","Causa dano de magia elemental a uma única unidade, e a atordoa."
+#ACT_VILLAIN_ATTACK,Hit of the Primal,Golpe do Primordial
 #ACT_VILLAIN_ATTACK_DESC,,
 #BLD_Z_EVIL_TOWER,Dremers' Gate,Portão dos Dremers
 #UNIT_WAR_BLD_Z_EVIL_TOWER,,
