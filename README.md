@@ -48,6 +48,14 @@ por isso o ícone sumia no Windows 11. Corrigido via `UpdateResource`
   o modo de tradução final usa troca no lugar a partir do CSV)
 - `scripts/fix_icon.py` — embute `Warlock.ico` no `Game.exe`
 
+## Status
+
+Tradução concluída em 2026-12-31: **3743 strings** traduzidas em
+`traducao.csv` e aplicadas no `l100.pack` instalado (menu verificado no jogo).
+Mantidos como no original, de propósito: chaves `#...`, 771 valores-
+identificador, 1487 valores vazios, nomes próprios (cidades, mundos, deuses,
+lordes) e interjeições em línguas inventadas (latim/arethi/demoníaco).
+
 ## Backup / restauração
 
 Originais em `backups/` (fora do git): `l100.pack.orig.bak`, `Game.exe.orig.bak`.
