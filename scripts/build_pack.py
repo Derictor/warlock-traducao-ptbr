@@ -7,6 +7,11 @@ Uso:
 import pathlib, re, shutil, struct, sys, zlib
 
 REPO = pathlib.Path(__file__).resolve().parent.parent
+# Quando empacotado como .exe (PyInstaller): dados em _MEIPASS, backups/pasta gravável ao lado do exe
+FROZEN = getattr(sys, "frozen", False)
+DATA_DIR = pathlib.Path(getattr(sys, "_MEIPASS", REPO)) if FROZEN else REPO
+if FROZEN:
+    REPO = pathlib.Path(sys.executable).resolve().parent
 POOL_START = 1145717
 POOL_SIZE_FIELD = 1145708
 INDEX_BASE = 213028
@@ -148,7 +153,7 @@ def apply_translation(game_dir):
     backup = ensure_backup_pack(game_dir)
     src_pack = backup.read_bytes()
     orig_dec = read_locdata(src_pack)
-    rows = list(_csv.DictReader(open(REPO / "traducao.csv", encoding="utf-8")))
+    rows = list(_csv.DictReader(open(DATA_DIR / "traducao.csv", encoding="utf-8")))
     repl = {r["key"]: r["pt"].encode("utf-8", "surrogateescape") for r in rows if r["pt"]}
     print(f"aplicando {len(repl)} strings traduzidas...")
     new_dec = patch_rebuild_pool(orig_dec, repl)

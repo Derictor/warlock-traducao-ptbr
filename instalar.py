@@ -13,8 +13,8 @@ import pathlib, shutil, subprocess, sys
 
 REPO = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(REPO / "scripts"))
-from build_pack import find_game_dir, apply_translation          # noqa: E402
-from fix_icon import apply_icon                                   # noqa: E402
+from build_pack import find_game_dir, apply_translation, restore_pack, DATA_DIR  # noqa: E402
+from fix_icon import apply_icon, restore_icon                     # noqa: E402
 
 
 def main():
@@ -23,6 +23,14 @@ def main():
         game_arg = sys.argv[sys.argv.index("--game-dir") + 1]
     game = find_game_dir(game_arg)
     print(f"==> Jogo encontrado: {game}\n")
+    if "--desinstalar" in sys.argv:
+        print("==> Restaurando arquivos originais...")
+        restore_pack(game)
+        restore_icon(game)
+        print("Pronto! Tradução removida, jogo voltou ao original.")
+        if getattr(sys, "frozen", False):
+            input("Pressione Enter para fechar...")
+        return
 
     print("==> [1/3] Aplicando tradução...")
     apply_translation(game)
@@ -31,7 +39,7 @@ def main():
     apply_icon(game)
 
     print("\n==> [3/3] Atalho na Área de Trabalho...")
-    shutil.copy2(REPO / "Warlock.ico", game / "Warlock.ico")
+    shutil.copy2(DATA_DIR / "Warlock.ico", game / "Warlock.ico")
     try:
         import os
         home = pathlib.Path.home()
@@ -52,7 +60,10 @@ def main():
         print(f"(aviso) não foi possível criar o atalho: {e}")
 
     print("\nPronto! Abra o jogo pelo Steam ou pelo atalho. Bom jogo!\n"
-          "Para desfazer: python scripts/build_pack.py restore && python scripts/fix_icon.py restore")
+          "Para desfazer: rode este instalador com --desinstalar "
+          "(ou: python scripts/build_pack.py restore && python scripts/fix_icon.py restore)")
+    if getattr(sys, "frozen", False):
+        input("Pressione Enter para fechar...")
 
 
 if __name__ == "__main__":

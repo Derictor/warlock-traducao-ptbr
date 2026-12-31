@@ -5,6 +5,9 @@
 *.bmp
 backups/
 # Temporários
+dist/
+build/
+*.spec
 __pycache__/
 *.pyc
 *.bak

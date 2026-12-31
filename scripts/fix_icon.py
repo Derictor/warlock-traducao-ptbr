@@ -7,9 +7,9 @@ Uso:
 import ctypes, pathlib, shutil, struct, sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from build_pack import find_game_dir, REPO
+from build_pack import find_game_dir, REPO, DATA_DIR
 
-ICO = REPO / "Warlock.ico"
+ICO = DATA_DIR / "Warlock.ico"
 BACKUP_DIR = REPO / "backups"
 
 
