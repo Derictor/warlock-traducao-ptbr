@@ -1,0 +1,10 @@
+# Arquivos do jogo (binários grandes / protegidos) — nunca versionar
+*.pack
+*.exe
+*.dll
+*.bmp
+backups/
+# Temporários
+__pycache__/
+*.pyc
+*.bak
