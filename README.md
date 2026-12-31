@@ -1,25 +1,21 @@
-# Warlock: Master of the Arcane — Tradução PT-BR
+# Warlock: Master of the Arcane. Tradução PT-BR
 
-Tradução para português (PT-BR) do jogo Steam 203630: **3.743 strings**
-(menus, edifícios, magias, unidades, diálogos, missões e créditos) + ícone
-corrigido para a barra de tarefas do Windows 11.
+Tradução para português do jogo Warlock Master of the Arcane da Steam (app 203630). São 3.743 strings traduzidas: menus, edifícios, magias, unidades, diálogos, missões e créditos. O instalador também corrige o ícone do jogo na barra de tarefas do Windows 11.
 
-## Como instalar (não precisa de Python)
+## Como instalar
 
-Pré-requisito: ter o jogo **Warlock - Master of the Arcane** instalado pelo Steam.
+Não precisa instalar Python nem mais nada. Só precisa ter o jogo no Steam.
 
-1. Baixe o **`WarlockPTBR-Instalador.exe`** na página **Releases** deste repo.
-2. Dê **dois cliques** nele.
-   - Se o Windows mostrar uma tela azul “O Windows protegeu seu computador”:
-     clique em **Mais informações → Executar assim mesmo**.
-3. Pronto! Abra o jogo pelo Steam (ou pelo atalho criado na Área de Trabalho).
+1. Baixe o WarlockPTBR-Instalador.exe na página Releases deste repositório.
+2. Dê dois cliques nele.
+3. Se o Windows mostrar uma tela azul dizendo que protegeu seu computador, clique em Mais informações e depois em Executar assim mesmo.
+4. Pronto. Abra o jogo pelo Steam ou pelo atalho criado na Área de Trabalho.
 
-O instalador guarda backup dos arquivos originais na pasta `backups/` (ao lado
-do `.exe`) e pode ser rodado de novo sem problema.
+O instalador guarda um backup dos arquivos originais na pasta backups, ao lado do exe. Ele pode ser rodado de novo sem problema.
 
 ## Para desinstalar
 
-Rode no terminal (PowerShell/CMD, na pasta onde está o instalador):
+Rode WarlockPTBR-Instalador.exe com o argumento desinstalar, assim:
 
 ```
 WarlockPTBR-Instalador.exe --desinstalar
@@ -27,11 +23,10 @@ WarlockPTBR-Instalador.exe --desinstalar
 
 Isso restaura os arquivos originais do jogo a partir do backup.
 
-> Atenção: “Verificar integridade dos arquivos” no Steam também restaura os
-> originais — basta rodar o instalador de novo depois, se quiser a tradução.
+Atenção: a opção Verificar integridade dos arquivos no Steam também restaura os originais. Se isso acontecer, rode o instalador de novo para voltar a tradução.
 
 ## Observações
 
-- Nomes próprios (cidades, mundos, deuses, lordes) e interjeições em línguas
-  inventadas foram mantidos como no original, de propósito.
-- Tradução feita por fãs, sem afiliação com a Paradox Interactive.
+Nomes próprios como cidades, mundos, deuses e lordes foram mantidos como no original. As interjeições em línguas inventadas também foram mantidas.
+
+Tradução feita por fãs, sem afiliação com a Paradox Interactive.
