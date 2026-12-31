@@ -1,126 +1,126 @@
 key,en,pt
-#SWORD_KNIGHT,Knight Sword,
-#SWORD_POISON,Poisoned sword,
-#BLACKSMITH,Blacksmith,
-#BLACKSMITH_DESC,Description Blacksmith,
-#WARHOUSE,Warhouse,
-#WARHOUSE_DESC,Description Warhouse,
-#SUPERBLACKSMITH,Super Blacksmith,
-#SUPERBLACKSMITH_DESC,Description Super Blacksmith,
+#SWORD_KNIGHT,Knight Sword,Espada de Cavaleiro
+#SWORD_POISON,Poisoned sword,Espada envenenada
+#BLACKSMITH,Blacksmith,Ferreiro
+#BLACKSMITH_DESC,Description Blacksmith,Descrição Ferreiro
+#WARHOUSE,Warhouse,Casa de Guerra
+#WARHOUSE_DESC,Description Warhouse,Descrição Casa de Guerra
+#SUPERBLACKSMITH,Super Blacksmith,Super Ferreiro
+#SUPERBLACKSMITH_DESC,Description Super Blacksmith,Descrição Super Ferreiro
 #ARCHERY,Archery,Arquearia
 #ARCHERY_DESC,Description Archery,Descrição de Arquearia
-#AUTOPORT,Auto port,
-#AUTOPORT_DESC,Description Auto port,
-#DRAKKARSTATION,Drakkar station,
-#DRAKKARSTATION_DESC,Description Drakkar station,
-#DEVASTATORSHIPYARD,Devastator shipyard,
-#DEVASTATORSHIPYARD_DESC,Description Devastator shipyard,
-#SHIPFACTORY,Ship factory,
-#SHIPFACTORY_DESC,Description Ship factory,
-#FIRESHIPYARD,Fireshipyard,
-#FIRESHIPYARD_DESC,Description Fireshipyard,
-#TOWNHALL,Town hall,
-#TOWNHALL_DESC,Description Town hall,
-#SMITHY,Smithy,
-#SMITHY_DESC,Description Smithy,
-#FIGHTERSGUILD,FightersGuild,
-#FIGHTERSGUILD_DESC,Description FightersGuild,
-#KNIGHTSHALL,KnightsHall,
-#KNIGHTSHALL_DESC,Description KnightsHall,
-#ARMORERSGUILD,ArmorersGuild,
-#ARMORERSGUILD_DESC,Description ArmorersGuild,
-#ORDERQUARTERS,OrderQuarters,
-#ORDERQUARTERS_DESC,Description OrderQuarters,
-#SHRINE,Shrine,
-#SHRINE_DESC,Description Shrine,
-#TEMPLE,Temple,
-#TEMPLE_DESC,Description Temple,
-#THEOLOGIANSGUILD,TheologiansGuild,
-#THEOLOGIANSGUILD_DESC,Description TheologiansGuild,
-#CATHEDRAL,Cathedral,
-#CATHEDRAL_DESC,Description Cathedral,
-#SAWMILL,Sawmill,
-#SAWMILL_DESC,Description Sawmill,
-#MINERSGUILD,MinersGuild,
-#MINERSGUILD_DESC,Description MinersGuild,
-#WORKSHOP,Workshop,
-#WORKSHOP_DESC,Description Workshop,
-#MECHANICIANSGUILD,MechaniciansGuild,
-#MECHANICIANSGUILD_DESC,Description MechaniciansGuild,
-#GRANARY,Granary,
-#GRANARY_DESC,Description Granary,
-#FARMERSGUILD,FarmersGuild,
-#FARMERSGUILD_DESC,Description FarmersGuild,
-#FARMERSMARKET,FarmersMarket,
-#FARMERSMARKET_DESC,Description FarmersMarket,
-#LIBRARY,Library,
-#LIBRARY_DESC,Description Library,
-#SAGESGUILD,SagesGuild,
-#SAGESGUILD_DESC,Description SagesGuild,
-#UNIVERSITY,University,
-#UNIVERSITY_DESC,Description University,
-#WIZARDSGUILD,WizardsGuild,
-#WIZARDSGUILD_DESC,Description WizardsGuild,
-#WARLOCKSGUILD,WarlocksGuild,
-#WARLOCKSGUILD_DESC,Description WarlocksGuild,
-#ALCHEMISTSGUILD,AlchemistsGuild,
-#ALCHEMISTSGUILD_DESC,Description AlchemistsGuild,
-#MARKETPLACE,Marketplace,
-#MARKETPLACE_DESC,Description Marketplace,
-#MERCHANTSGUILD,MerchantsGuild,
-#MERCHANTSGUILD_DESC,Description MerchantsGuild,
-#ECONOMISTSGUILD,EconomistsGuild,
-#ECONOMISTSGUILD_DESC,Description EconomistsGuild,
-#BANK,Bank,
-#BANK_DESC,Description Bank,
-#SHIPYARD,Shipyard,
-#SHIPYARD_DESC,Description Shipyard,
-#LEGENDARYSMITHY,LegendarySmithy,
-#LEGENDARYSMITHY_DESC,Description LegendarySmithy,
-#LEGENDARYMARKET,LegendaryMarket,
-#LEGENDARYMARKET_DESC,Description LegendaryMarket,
-#LEGENDARYLIBRARY,LegendaryLibrary,
-#LEGENDARYLIBRARY_DESC,Description LegendaryLibrary,
-#LEGENDARYSHRINE,LegendaryShrine,
-#LEGENDARYSHRINE_DESC,Description LegendaryShrine,
+#AUTOPORT,Auto port,Porto Automático
+#AUTOPORT_DESC,Description Auto port,Descrição Porto Automático
+#DRAKKARSTATION,Drakkar station,Estação Drakkar
+#DRAKKARSTATION_DESC,Description Drakkar station,Descrição Estação Drakkar
+#DEVASTATORSHIPYARD,Devastator shipyard,Estaleiro Devastador
+#DEVASTATORSHIPYARD_DESC,Description Devastator shipyard,Descrição Estaleiro Devastador
+#SHIPFACTORY,Ship factory,Fábrica de Navios
+#SHIPFACTORY_DESC,Description Ship factory,Descrição Fábrica de Navios
+#FIRESHIPYARD,Fireshipyard,Estaleiro de Navios de Fogo
+#FIRESHIPYARD_DESC,Description Fireshipyard,Descrição Estaleiro de Navios de Fogo
+#TOWNHALL,Town hall,Prefeitura
+#TOWNHALL_DESC,Description Town hall,Descrição Prefeitura
+#SMITHY,Smithy,Ferraria
+#SMITHY_DESC,Description Smithy,Descrição Ferraria
+#FIGHTERSGUILD,FightersGuild,Guilda dos Lutadores
+#FIGHTERSGUILD_DESC,Description FightersGuild,Descrição Guilda dos Lutadores
+#KNIGHTSHALL,KnightsHall,Salão dos Cavaleiros
+#KNIGHTSHALL_DESC,Description KnightsHall,Descrição Salão dos Cavaleiros
+#ARMORERSGUILD,ArmorersGuild,Guilda dos Armadores
+#ARMORERSGUILD_DESC,Description ArmorersGuild,Descrição Guilda dos Armadores
+#ORDERQUARTERS,OrderQuarters,Quartéis da Ordem
+#ORDERQUARTERS_DESC,Description OrderQuarters,Descrição Quartéis da Ordem
+#SHRINE,Shrine,Santuário
+#SHRINE_DESC,Description Shrine,Descrição Santuário
+#TEMPLE,Temple,Templo
+#TEMPLE_DESC,Description Temple,Descrição Templo
+#THEOLOGIANSGUILD,TheologiansGuild,Guilda dos Teólogos
+#THEOLOGIANSGUILD_DESC,Description TheologiansGuild,Descrição Guilda dos Teólogos
+#CATHEDRAL,Cathedral,Catedral
+#CATHEDRAL_DESC,Description Cathedral,Descrição Catedral
+#SAWMILL,Sawmill,Serraria
+#SAWMILL_DESC,Description Sawmill,Descrição Serraria
+#MINERSGUILD,MinersGuild,Guilda dos Mineiros
+#MINERSGUILD_DESC,Description MinersGuild,Descrição Guilda dos Mineiros
+#WORKSHOP,Workshop,Oficina
+#WORKSHOP_DESC,Description Workshop,Descrição Oficina
+#MECHANICIANSGUILD,MechaniciansGuild,Guilda dos Mecânicos
+#MECHANICIANSGUILD_DESC,Description MechaniciansGuild,Descrição Guilda dos Mecânicos
+#GRANARY,Granary,Celeiro
+#GRANARY_DESC,Description Granary,Descrição Celeiro
+#FARMERSGUILD,FarmersGuild,Guilda dos Agricultores
+#FARMERSGUILD_DESC,Description FarmersGuild,Descrição Guilda dos Agricultores
+#FARMERSMARKET,FarmersMarket,Mercado dos Agricultores
+#FARMERSMARKET_DESC,Description FarmersMarket,Descrição Mercado dos Agricultores
+#LIBRARY,Library,Biblioteca
+#LIBRARY_DESC,Description Library,Descrição Biblioteca
+#SAGESGUILD,SagesGuild,Guilda dos Sábios
+#SAGESGUILD_DESC,Description SagesGuild,Descrição Guilda dos Sábios
+#UNIVERSITY,University,Universidade
+#UNIVERSITY_DESC,Description University,Descrição Universidade
+#WIZARDSGUILD,WizardsGuild,Guilda dos Magos
+#WIZARDSGUILD_DESC,Description WizardsGuild,Descrição Guilda dos Magos
+#WARLOCKSGUILD,WarlocksGuild,Guilda dos Warlocks
+#WARLOCKSGUILD_DESC,Description WarlocksGuild,Descrição Guilda dos Warlocks
+#ALCHEMISTSGUILD,AlchemistsGuild,Guilda dos Alquimistas
+#ALCHEMISTSGUILD_DESC,Description AlchemistsGuild,Descrição Guilda dos Alquimistas
+#MARKETPLACE,Marketplace,Praça do Mercado
+#MARKETPLACE_DESC,Description Marketplace,Descrição Praça do Mercado
+#MERCHANTSGUILD,MerchantsGuild,Guilda dos Mercadores
+#MERCHANTSGUILD_DESC,Description MerchantsGuild,Descrição Guilda dos Mercadores
+#ECONOMISTSGUILD,EconomistsGuild,Guilda dos Economistas
+#ECONOMISTSGUILD_DESC,Description EconomistsGuild,Descrição Guilda dos Economistas
+#BANK,Bank,Banco
+#BANK_DESC,Description Bank,Descrição Banco
+#SHIPYARD,Shipyard,Estaleiro
+#SHIPYARD_DESC,Description Shipyard,Descrição Estaleiro
+#LEGENDARYSMITHY,LegendarySmithy,Ferraria Lendária
+#LEGENDARYSMITHY_DESC,Description LegendarySmithy,Descrição Ferraria Lendária
+#LEGENDARYMARKET,LegendaryMarket,Mercado Lendário
+#LEGENDARYMARKET_DESC,Description LegendaryMarket,Descrição Mercado Lendário
+#LEGENDARYLIBRARY,LegendaryLibrary,Biblioteca Lendária
+#LEGENDARYLIBRARY_DESC,Description LegendaryLibrary,Descrição Biblioteca Lendária
+#LEGENDARYSHRINE,LegendaryShrine,Santuário Lendário
+#LEGENDARYSHRINE_DESC,Description LegendaryShrine,Descrição Santuário Lendário
 #MAGETOWER,MageTower,Torre do Mago
 #MAGETOWER_DESC,Description MageTower,Descrição da Torre do Mago
-#TEMPLATE1,Dark-Blue Elves,
-#TEMPLATE2,Red Lizards,
-#TEMPLATE3,Green elves,
-#TEMPLATE4,Orange tiggerz,
-#TEMPLATE5,Swamp orcs,
-#TEMPLATE6,Humans,
+#TEMPLATE1,Dark-Blue Elves,Elfos Azul-Escuros
+#TEMPLATE2,Red Lizards,Lagartos Vermelhos
+#TEMPLATE3,Green elves,Elfos Verdes
+#TEMPLATE4,Orange tiggerz,Tigres Laranjas
+#TEMPLATE5,Swamp orcs,Orcs do Pântano
+#TEMPLATE6,Humans,Humanos
 #HUMANS,,
-#MONSTERS,Monsters,
-#UNDEAD,Undead,
-#HIGHMEN,HighMen,
-#LIZARDMEN,Lizardmen,
-#DARKELVES,DarkElves,
-#PLAINS,Plains,
-#DESERT,Desert,
-#TUNDRA,Tundra,
-#SWAMP,Swamp,
-#HILLS,Hills,
-#FOREST,Forest,
-#FORESTHILLS,ForestHills,
-#MOUNTAINS,Mountains,
-#SEA,Sea,
-#CHASM,Chasm,
-#ICE,Ice,
-#VOLCANO,Volcano,
-#PLAINS_DESC,Plains description,
-#DESERT_DESC,Desert description,
-#TUNDRA_DESC,Tundra description,
-#SWAMP_DESC,Swamp description,
-#HILLS_DESC,Hills description,
-#FOREST_DESC,Forest description,
-#FORESTHILLS_DESC,ForestHills description,
-#MOUNTAINS_DESC,Mountains description,
-#SEA_DESC,Sea description,
-#CHASM_DESC,Chasm description,
-#ICE_DESC,Ice description,
-#VOLCANO_DESC,Volcano description,
+#MONSTERS,Monsters,Monstros
+#UNDEAD,Undead,Mortos-Vivos
+#HIGHMEN,HighMen,Altos Homens
+#LIZARDMEN,Lizardmen,Homens-Lagarto
+#DARKELVES,DarkElves,Elfos Negros
+#PLAINS,Plains,Planícies
+#DESERT,Desert,Deserto
+#TUNDRA,Tundra,Tundra
+#SWAMP,Swamp,Pântano
+#HILLS,Hills,Colinas
+#FOREST,Forest,Floresta
+#FORESTHILLS,ForestHills,Colinas Florestais
+#MOUNTAINS,Mountains,Montanhas
+#SEA,Sea,Mar
+#CHASM,Chasm,Abismo
+#ICE,Ice,Gelo
+#VOLCANO,Volcano,Vulcão
+#PLAINS_DESC,Plains description,Descrição das Planícies
+#DESERT_DESC,Desert description,Descrição do Deserto
+#TUNDRA_DESC,Tundra description,Descrição da Tundra
+#SWAMP_DESC,Swamp description,Descrição do Pântano
+#HILLS_DESC,Hills description,Descrição das Colinas
+#FOREST_DESC,Forest description,Descrição da Floresta
+#FORESTHILLS_DESC,ForestHills description,Descrição das Colinas Florestais
+#MOUNTAINS_DESC,Mountains description,Descrição das Montanhas
+#SEA_DESC,Sea description,Descrição do Mar
+#CHASM_DESC,Chasm description,Descrição do Abismo
+#ICE_DESC,Ice description,Descrição do Gelo
+#VOLCANO_DESC,Volcano description,Descrição do Vulcão
 #UNITPERK_FORESTER,Forester,Silvicultor
 #UNITPERK_FORESTER_DESC,ENTER TEXT HERE,ENTRE O TEXTO AQUI
 #UNITPERK_AMPHIBIOUS,Amphibious,Anfíbio
@@ -193,53 +193,53 @@ key,en,pt
 #RACEPERK_FARMERS_DESC,,
 #RACEPERK_SCIENTISTS,Scientists race,Raça de Cientistas
 #RACEPERK_SCIENTISTS_DESC,,
-#TOWNENCHANT_BLESSOFNATURE,Bless of nature,
+#TOWNENCHANT_BLESSOFNATURE,Bless of nature,Bênção da Natureza
 #TOWNENCHANT_BLESSOFNATURE_DESC,,
-#SUMMONDRAGON,Summon Dragon,
+#SUMMONDRAGON,Summon Dragon,Invocar Dragão
 #SUMMONDRAGON_DESC,,
-#SUMMONFIREGIANT,Summon Fire giant,
+#SUMMONFIREGIANT,Summon Fire giant,Invocar Gigante de Fogo
 #SUMMONFIREGIANT_DESC,,
-#SUMMONSKELETONS,Summon Skeletons,
+#SUMMONSKELETONS,Summon Skeletons,Invocar Esqueletos
 #SUMMONSKELETONS_DESC,,
-#SUMMONHERO,Summon Hero,
+#SUMMONHERO,Summon Hero,Invocar Herói
 #SUMMONHERO_DESC,,
-#SUMMONCHAMPION,Summon Champion,
+#SUMMONCHAMPION,Summon Champion,Invocar Campeão
 #SUMMONCHAMPION_DESC,,
-#INCARNATION,Incarnation,
+#INCARNATION,Incarnation,Encarnação
 #INCARNATION_DESC,,
-#FAMINE,Famine,
+#FAMINE,Famine,Fome
 #FAMINE_DESC,,
-#FIREBREATH,Fire breath,
+#FIREBREATH,Fire breath,Sopro de Fogo
 #FIREBREATH_DESC,,
-#POISONEDWEAPON,Poisoned weapon,
+#POISONEDWEAPON,Poisoned weapon,Arma envenenada
 #POISONEDWEAPON_DESC,,
-#ANTICAVALRY,Anti cavalry,
+#ANTICAVALRY,Anti cavalry,Anticavalaria
 #ANTICAVALRY_DESC,,
-#TRUESIGHT,True sight,
+#TRUESIGHT,True sight,Visão verdadeira
 #TRUESIGHT_DESC,,
 #FLIGHT,,
 #FLIGHT_DESC,,
 #SETINVISIBLE,,
 #SETINVISIBLE_DESC,,
-#SACREDWEAPON,Sacred weapon,
+#SACREDWEAPON,Sacred weapon,Arma sagrada
 #SACREDWEAPON_DESC,,
-#POISON,Poison,
+#POISON,Poison,Veneno
 #POISON_DESC,,
-#POWEROFLIFENODE,Power of Life Node,
+#POWEROFLIFENODE,Power of Life Node,Poder do Nó da Vida
 #POWEROFLIFENODE_DESC,,
-#LIGHTINGBOLT,Lighting bolt,
+#LIGHTINGBOLT,Lighting bolt,Relâmpago
 #LIGHTINGBOLT_DESC,,
-#RESURRECTION,Resurrection,
+#RESURRECTION,Resurrection,Ressurreição
 #RESURRECTION_DESC,,
-#NATURESCURES,Nature cures,
+#NATURESCURES,Nature cures,Curas da Natureza
 #NATURESCURES_DESC,,
-#EARTHLORE,Earth Lore,
+#EARTHLORE,Earth Lore,Conhecimento da Terra
 #EARTHLORE_DESC,,
-#WORDOFRECALL,Word of Recall,
+#WORDOFRECALL,Word of Recall,Palavra de Retorno
 #WORDOFRECALL_DESC,,
 #BLESSOFNATURE,,
 #BLESSOFNATURE_DESC,,
-#SELFTELEPORTATION,Self telepotation,
+#SELFTELEPORTATION,Self telepotation,Autoteleporte
 #SELFTELEPORTATION_DESC,,
 #UNITLIGHTINGBOLT,Unit Lighting Bolt,Unidade Relâmpago
 #UNITLIGHTINGBOLT_DESC,,
@@ -248,28 +248,28 @@ key,en,pt
 #SETUNDEADTOWN,,
 #SETUNDEADTOWN_DESC,,
 #POISONSPELL,,
-#TOWN_HUMANCAPITAL,Human Capital,
-#TOWN_MONSTERCAPITAL,Dark Elf Capital,
-#TOWN_UNDEADCAPITAL,Lizardmen Capital,
-#TOWN_HUMANTOWN01,Human Town 01,
-#TOWN_HUMANTOWN02,Human Town 02,
-#TOWN_HUMANTOWN03,Human Town 03,
-#TOWN_MONSTERTOWN01,Dark Elves Town 01,
-#TOWN_UNDEADTOWN01,Lizardmen Town 01,
-#NODE_LIFENODE,Life Node,
+#TOWN_HUMANCAPITAL,Human Capital,Capital Humana
+#TOWN_MONSTERCAPITAL,Dark Elf Capital,Capital dos Elfos Negros
+#TOWN_UNDEADCAPITAL,Lizardmen Capital,Capital dos Homens-Lagarto Mortos-Vivos
+#TOWN_HUMANTOWN01,Human Town 01,Cidade Humana 01
+#TOWN_HUMANTOWN02,Human Town 02,Cidade Humana 02
+#TOWN_HUMANTOWN03,Human Town 03,Cidade Humana 03
+#TOWN_MONSTERTOWN01,Dark Elves Town 01,Cidade dos Elfos Negros 01
+#TOWN_UNDEADTOWN01,Lizardmen Town 01,Cidade dos Homens-Lagarto Mortos-Vivos 01
+#NODE_LIFENODE,Life Node,Nó da Vida
 #NODE_LIFENODE_DESC,,
-#RUIN_LOCATION1,Location 1,
-#RUIN_LOCATION2,Location 2,
-#RUIN_LOCATION3,Location 3,
-#RUIN_TMP_LOCATION_1,Den 1,
-#RUIN_TMP_LOCATION_2,Den 2,
-#RUIN_TMP_LOCATION_3,Den 3,
-#RUIN_TMP_LOCATION_4,Den 4,
-#RUIN_TMP_LOCATION_5,Den 5,
-#RUIN_TMP_LOCATION_6,Den 6,
-#RUIN_TMP_LOCATION_7,Den 7,
-#RUIN_TMP_LOCATION_8,Den 8,
-#RUIN_TMP_LOCATION_9,Den 9,
+#RUIN_LOCATION1,Location 1,Localização 1
+#RUIN_LOCATION2,Location 2,Localização 2
+#RUIN_LOCATION3,Location 3,Localização 3
+#RUIN_TMP_LOCATION_1,Den 1,Covil 1
+#RUIN_TMP_LOCATION_2,Den 2,Covil 2
+#RUIN_TMP_LOCATION_3,Den 3,Covil 3
+#RUIN_TMP_LOCATION_4,Den 4,Covil 4
+#RUIN_TMP_LOCATION_5,Den 5,Covil 5
+#RUIN_TMP_LOCATION_6,Den 6,Covil 6
+#RUIN_TMP_LOCATION_7,Den 7,Covil 7
+#RUIN_TMP_LOCATION_8,Den 8,Covil 8
+#RUIN_TMP_LOCATION_9,Den 9,Covil 9
 #ACT_REST,Rest,Descansar
 #ACT_REST_DESC,Rest until the next turn and restore some health.,Descanse até o próximo turno e restaure um pouco de vida.
 #ACT_FOUNDATE_H,Build a city,Construir uma cidade
@@ -781,7 +781,7 @@ key,en,pt
 #BLD_W_SEA_KRAKEN_NEST_DESC,,
 #BLD_W_SEA_CHEST,Shipwreck,Naufrágio
 #BLD_W_SEA_CHEST_DESC,,
-#TEL_TELEPORT1,Mystic Portal,
+#TEL_TELEPORT1,Mystic Portal,Portal Místico
 #TEL_TELEPORT1_DESC,,
 #H_CITYNAME1,Deepwood,
 #H_CITYNAME2,Doomford,
@@ -1677,25 +1677,25 @@ Causa dano elemental e desacelera todas as unidades nas proximidades do alvo."
 #SP_GRU_CT_MANA_DEBUFF_DESC,Decreases mana production in the target city.,Diminui a produção de mana na cidade alvo.
 #SP_GRU_FR_INSECT_PUNISHMENT,,
 #SP_GRU_FR_INSECT_PUNISHMENT_DESC,,
-#GIFT_RESOURCE_GOLD,Treasury,
+#GIFT_RESOURCE_GOLD,Treasury,Tesouro
 #GIFT_RESOURCE_GOLD_DESC,adv_resource_gold_desc,
 #GIFT_RESOURCE_MANA,,
 #GIFT_RESOURCE_MANA_DESC,adv_resource_mana_desc,
-#LOVE_GOD_AGRELA,Favor of Agrela,
+#LOVE_GOD_AGRELA,Favor of Agrela,Favor de Agrela
 #LOVE_GOD_AGRELA_DESC,adv_god_agrela_desc,
-#LOVE_GOD_DAUROS,Favor of Dauros,
+#LOVE_GOD_DAUROS,Favor of Dauros,Favor de Dauros
 #LOVE_GOD_DAUROS_DESC,adv_god_dauros_desc,
-#LOVE_GOD_HELIA,Favor of Helia,
+#LOVE_GOD_HELIA,Favor of Helia,Favor de Helia
 #LOVE_GOD_HELIA_DESC,adv_god_helia_desc,
-#LOVE_GOD_KROLM,Favor of Krolm,
+#LOVE_GOD_KROLM,Favor of Krolm,Favor de Krolm
 #LOVE_GOD_KROLM_DESC,adv_god_krolm_desc,
-#LOVE_GOD_KRYPTA,Favor of Krypta,
+#LOVE_GOD_KRYPTA,Favor of Krypta,Favor de Krypta
 #LOVE_GOD_KRYPTA_DESC,adv_god_krypta_desc,
-#LOVE_GOD_FERVUS,Favor of Fervus,
+#LOVE_GOD_FERVUS,Favor of Fervus,Favor de Fervus
 #LOVE_GOD_FERVUS_DESC,adv_god_fervus_desc,
-#LOVE_GOD_LUNORD,Favor of Lunord,
+#LOVE_GOD_LUNORD,Favor of Lunord,Favor de Lunord
 #LOVE_GOD_LUNORD_DESC,adv_god_lunord_desc,
-#LOVE_GOD_GRUMGOG,Favor of Grum-Gog,
+#LOVE_GOD_GRUMGOG,Favor of Grum-Gog,Favor de Grum-Gog
 #LOVE_GOD_GRUMGOG_DESC,adv_god_grumgog_desc,
 #UNIT_H_WARRIOR,Warriors,Guerreiros
 #UNIT_H_WARRIOR_HINT,Common fighters,Lutadores comuns
@@ -2427,15 +2427,15 @@ O resultado desta primeira reunião foi a decisão de instituir a guilda livre d
 #UNIT_BLD_GUARDTOWER_DESC,,
 #UNIT_DE_VARLOK,Dark Elf Mage,Mago Élfico Negro
 #UNIT_DE_VARLOK_DESC,An Elven practicioner of the dark arts.,Um praticante élfico das artes sombrias.
-#MELEE,Melee,
-#MISSILE,Missile,
-#CHARGE,Charge,
-#AIRMELEE,Air Melee,
-#MAGICSHOT,Magic Shot,
-#FLAMEBREATH,Flame Breath,
-#TOWERSHOT,Tower Shot,
-#TOWERFIGHTBACK,Tower Counter-attack,
-#LONGPOLEARM,Polearm,
+#MELEE,Melee,Corpo a Corpo
+#MISSILE,Missile,Míssil
+#CHARGE,Charge,Carga
+#AIRMELEE,Air Melee,Corpo a Corpo Aéreo
+#MAGICSHOT,Magic Shot,Tiro Mágico
+#FLAMEBREATH,Flame Breath,Sopro Flamejante
+#TOWERSHOT,Tower Shot,Tiro de Torre
+#TOWERFIGHTBACK,Tower Counter-attack,Contra-Ataque de Torre
+#LONGPOLEARM,Polearm,Arma de Haste Longa
 #PRESET_ARDANIA_NAME1,Ardania,
 #PRESET_LAVA_NAME1,Hellplains,
 #PRESET_LAVA_NAME2,Firest,
@@ -2836,101 +2836,101 @@ Desenvolvido por Ino-Co Plus. Todos os direitos reservados."
 #UIDIPOFFERWAR,Declare war,Declarar guerra
 #UIDIPOFFERDEMAND,,
 #UIDIPOFFERBREAK,Break the treaty,Romper o tratado
-#DLGPLAYER,The player,
-#DLGPLAYEROVER,Defeat!,
-#DLGPLAYERVICTORY,Victory!,
-#DLGBATTLETITLE,Battle,
-#DLGDRAWNGAME,Drawn game!,
-#DLGOVERGAME,You have lost!,
-#DLGVICTORYGAME,You have won!,
-#DLGOLDVIDEO,"We are sorry, but your video card does not meet the minimum requirements for the game. Launching the game is not possible. Please upgrade your computer in order to play Warlock - Master of the Arcane.",
-#TIPS_1,Temples to gods can be built only on special locations called Holy Grounds. Note that you can only build on a location that is inside your city's boundaries.,
-#TIPS_2,A unit cannot rest if there is an enemy unit on an adjacent hex.,
-#TIPS_3,You cannot destroy a building if there is an enemy unit on an adjacent hex.,
-#TIPS_4,Commencing an attack expends all of a unit's remaining movement points.,
-#TIPS_5,Some spells can be combined for more powerful effect. Find the best combinations!,
-#TIPS_6,You can finish your turn at any time by pressing the 'Enter' key.,
-#TIPS_7,Completing divine quests can improve your relationship with that God.,
-#TIPS_8,Appealing to one God means worsening your relationship with his or her divine rival.,
-#TIPS_9,Rejecting a quest offered by a God worsens your relationship with him or her.,
-#TIPS_10,Buildings can be built only within a city's boundaries.,
-#TIPS_11,Settlers can found new cities in important strategic locations.,
-#TIPS_12,"To build on a local resource, first found a city near it.",
-#TIPS_13,"If you capture a city belonging to another race, you will be able to use that race's technologies and recruit its units.",
-#TIPS_14,"A building can be constructed only if there are sufficient resources, any prerequisite buildings, and an available construction site.",
-#TIPS_15,"Negotiate with other Great Mages in order to open the trade, declare peace or war, or request free passage of your troops over foreign territory.",
-#TIPS_16,You can easily scroll the map using the arrow or WASD keys.,
-#TIPS_17,Battle and movement animations can be skipped with a click of the mouse.,
-#TIPS_18,"Most of land units can move across seas in transport ships, provided you have built a harbor in one of your cities.",
-#TIPS_19,Each landscape type has its own movement cost.,
-#TIPS_20,"The Unity spell is rumored to be the most powerful of the Arcane magics, though it has never before been successfully cast…",
-#TIPS_21,Only the one who captures every single Holy Ground can become Archon of the Conclave.,
-#TIPS_22,"When choosing a spell to cast, note the indicator that shows how long the casting will take.",
-#TIPS_23,"During the game you can improve the abilities of your Great Mage, which shortens the time it takes to cast spells.",
-#TIPS_24,"As a city's population expands, so do its boundaries.",
-#TIPS_25,"To recruit a certain unit, you must build any requisite buildings and acquire sufficient resources.",
-#TIPS_26,"Mind the upkeep of buildings and units in your army. These costs can add up, and one cannot sustain a negative resource income.",
-#TIPS_27,You can travel to other worlds through special portals. Be warned that creatures from those other worlds can also enter Ardania…,
-#TIPS_28,"Any castle or fort can attack enemies and defend itself, even if there are no units in it.",
-#TIPS_29,A Great Mage can so worsen their relationship with a Gods that the God will declare the war on the Mage.,
-#TIPS_30,"The Gods of Ardania are immortal, but their avatars in the world -- though they are very strong -- can be killed and banished, and the powers they command seized by the victor!",
-#TIPS_31,"If you play on a cylindrical world, then a unit that moves to the East will eventually reappear in the West, and vice versa.",
-#FIGHTER,Fighter,
-#SHOOTER,Ranged,
-#BITER,Creature,
-#CASTER,Caster,
-#HEALER,Healer,
-#CONSTRUCT,Construct,
-#SHIP,Ship,
+#DLGPLAYER,The player,O jogador
+#DLGPLAYEROVER,Defeat!,Derrota!
+#DLGPLAYERVICTORY,Victory!,Vitória!
+#DLGBATTLETITLE,Battle,Batalha
+#DLGDRAWNGAME,Drawn game!,Jogo empatado!
+#DLGOVERGAME,You have lost!,Você perdeu!
+#DLGVICTORYGAME,You have won!,Você venceu!
+#DLGOLDVIDEO,"We are sorry, but your video card does not meet the minimum requirements for the game. Launching the game is not possible. Please upgrade your computer in order to play Warlock - Master of the Arcane.","Desculpe, mas sua placa de vídeo não atende aos requisitos mínimos para o jogo. Não é possível iniciar o jogo. Atualize seu computador para jogar Warlock - Master of the Arcane."
+#TIPS_1,Temples to gods can be built only on special locations called Holy Grounds. Note that you can only build on a location that is inside your city's boundaries.,Templos de deuses só podem ser construídos em locais especiais chamados Terras Sagradas. Note que você só pode construir em um local que esteja dentro dos limites da sua cidade.
+#TIPS_2,A unit cannot rest if there is an enemy unit on an adjacent hex.,Uma unidade não pode descansar se houver uma unidade inimiga em um hexágono adjacente.
+#TIPS_3,You cannot destroy a building if there is an enemy unit on an adjacent hex.,Você não pode destruir um edifício se houver uma unidade inimiga em um hexágono adjacente.
+#TIPS_4,Commencing an attack expends all of a unit's remaining movement points.,Iniciar um ataque consome todos os pontos de movimento restantes de uma unidade.
+#TIPS_5,Some spells can be combined for more powerful effect. Find the best combinations!,Algumas magias podem ser combinadas para um efeito mais poderoso. Encontre as melhores combinações!
+#TIPS_6,You can finish your turn at any time by pressing the 'Enter' key.,Você pode terminar seu turno a qualquer momento pressionando a tecla 'Enter'.
+#TIPS_7,Completing divine quests can improve your relationship with that God.,Completar missões divinas pode melhorar sua relação com aquele Deus.
+#TIPS_8,Appealing to one God means worsening your relationship with his or her divine rival.,Apelar a um Deus significa piorar sua relação com seu rival divino.
+#TIPS_9,Rejecting a quest offered by a God worsens your relationship with him or her.,Rejeitar uma missão oferecida por um Deus piora sua relação com ele.
+#TIPS_10,Buildings can be built only within a city's boundaries.,Edifícios só podem ser construídos dentro dos limites de uma cidade.
+#TIPS_11,Settlers can found new cities in important strategic locations.,Colonizadores podem fundar novas cidades em locais estrategicamente importantes.
+#TIPS_12,"To build on a local resource, first found a city near it.","Para construir sobre um recurso local, primeiro funde uma cidade perto dele."
+#TIPS_13,"If you capture a city belonging to another race, you will be able to use that race's technologies and recruit its units.","Se você capturar uma cidade pertencente a outra raça, poderá usar as tecnologias daquela raça e recrutar suas unidades."
+#TIPS_14,"A building can be constructed only if there are sufficient resources, any prerequisite buildings, and an available construction site.","Um edifício só pode ser construído se houver recursos suficientes, quaisquer edifícios pré-requisitos e um local de construção disponível."
+#TIPS_15,"Negotiate with other Great Mages in order to open the trade, declare peace or war, or request free passage of your troops over foreign territory.","Negocie com outros Grandes Magos para abrir o comércio, declarar paz ou guerra, ou solicitar passagem livre de suas tropas pelo território estrangeiro."
+#TIPS_16,You can easily scroll the map using the arrow or WASD keys.,Você pode rolar o mapa facilmente usando as teclas de seta ou WASD.
+#TIPS_17,Battle and movement animations can be skipped with a click of the mouse.,Animações de batalha e movimento podem ser puladas com um clique do mouse.
+#TIPS_18,"Most of land units can move across seas in transport ships, provided you have built a harbor in one of your cities.","A maioria das unidades terrestres pode atravessar mares em navios de transporte, desde que você tenha construído um porto em uma de suas cidades."
+#TIPS_19,Each landscape type has its own movement cost.,Cada tipo de paisagem tem seu próprio custo de movimento.
+#TIPS_20,"The Unity spell is rumored to be the most powerful of the Arcane magics, though it has never before been successfully cast…","Dizem que a magia da Unidade é a mais poderosa das magias Arcanas, embora nunca tenha sido conjurada com sucesso antes…"
+#TIPS_21,Only the one who captures every single Holy Ground can become Archon of the Conclave.,Apenas quem capturar cada Terras Sagrada pode se tornar o Arconte do Conclave.
+#TIPS_22,"When choosing a spell to cast, note the indicator that shows how long the casting will take.","Ao escolher uma magia para conjurar, observe o indicador que mostra quanto tempo a conjuração levará."
+#TIPS_23,"During the game you can improve the abilities of your Great Mage, which shortens the time it takes to cast spells.","Durante o jogo você pode melhorar as habilidades do seu Grande Mago, o que encurta o tempo necessário para conjurar magias."
+#TIPS_24,"As a city's population expands, so do its boundaries.","Conforme a população de uma cidade se expande, seus limites também se expandem."
+#TIPS_25,"To recruit a certain unit, you must build any requisite buildings and acquire sufficient resources.","Para recrutar uma certa unidade, você deve construir quaisquer edifícios requeridos e adquirir recursos suficientes."
+#TIPS_26,"Mind the upkeep of buildings and units in your army. These costs can add up, and one cannot sustain a negative resource income.","Preste atenção à manutenção de edifícios e unidades no seu exército. Esses custos podem somar, e não se pode sustentar uma renda de recursos negativa."
+#TIPS_27,You can travel to other worlds through special portals. Be warned that creatures from those other worlds can also enter Ardania…,Você pode viajar para outros mundos através de portais especiais. Seja avisado de que criaturas daqueles outros mundos também podem entrar em Ardania…
+#TIPS_28,"Any castle or fort can attack enemies and defend itself, even if there are no units in it.","Qualquer castelo ou forte pode atacar inimigos e se defender, mesmo se não houver unidades nele."
+#TIPS_29,A Great Mage can so worsen their relationship with a Gods that the God will declare the war on the Mage.,Um Grande Mago pode piorar tanto sua relação com um Deus a ponto de o Deus declarar guerra ao Mago.
+#TIPS_30,"The Gods of Ardania are immortal, but their avatars in the world -- though they are very strong -- can be killed and banished, and the powers they command seized by the victor!","Os Deuses de Ardania são imortais, mas seus avatares no mundo -- embora muito fortes -- podem ser mortos e banidos, e os poderes que comandam tomados pelo vencedor!"
+#TIPS_31,"If you play on a cylindrical world, then a unit that moves to the East will eventually reappear in the West, and vice versa.","Se você jogar em um mundo cilíndrico, então uma unidade que se mover para o Leste finalmente reaparecerá no Oeste, e vice-versa."
+#FIGHTER,Fighter,Lutador
+#SHOOTER,Ranged,À Distância
+#BITER,Creature,Criatura
+#CASTER,Caster,Conjurador
+#HEALER,Healer,Curador
+#CONSTRUCT,Construct,Construção
+#SHIP,Ship,Navio
 #FORT,,
-#NONCOMBAT,Peaceful,
+#NONCOMBAT,Peaceful,Pacífico
 #CLOSEATTACK,,
 #RANGEDATTACK,,
-#LIFEMAGIC,Life Magic,
-#DEATHMAGIC,Death Magic,
+#LIFEMAGIC,Life Magic,Magia da Vida
+#DEATHMAGIC,Death Magic,Magia da Morte
 #SPIRITMAGIC,Spirit Magic,Magia Espiritual
-#ELEMENTALMAGIC,Elemental Magic,
-#AOE_1,single target,
-#AOE_7,target plus the surrounding hexes,
-#AOE_19,target plus two rings of surrounding hexes,
-#AOE_RING,hexes around the target,
-#AOE_CHAIN_4,chain along 4 hexes,
-#AOE_BREATH_2,"target, plus the next hex in line",
-#AOE_BREATH_3,"target, plus the next two hexes in line",
-#AOE_CLEAVE_3,target and 2 adjacent hexes,
-#WALKER,Walker,
-#NAVAL,Naval,
+#ELEMENTALMAGIC,Elemental Magic,Magia Elemental
+#AOE_1,single target,alvo único
+#AOE_7,target plus the surrounding hexes,alvo + os hexágonos ao redor
+#AOE_19,target plus two rings of surrounding hexes,alvo + dois anéis de hexágonos ao redor
+#AOE_RING,hexes around the target,hexágonos ao redor do alvo
+#AOE_CHAIN_4,chain along 4 hexes,cadeia ao longo de 4 hexágonos
+#AOE_BREATH_2,"target, plus the next hex in line","alvo, mais o próximo hexágono em linha"
+#AOE_BREATH_3,"target, plus the next two hexes in line","alvo, mais os próximos dois hexágonos em linha"
+#AOE_CLEAVE_3,target and 2 adjacent hexes,alvo e 2 hexágonos adjacentes
+#WALKER,Walker,Andador
+#NAVAL,Naval,Naval
 #FLYER,,
 #AMPHIBIOUS,,
-#RES_IRON,Iron,
-#RES_NEVRIL,Nevril,
-#RES_ADAMANTIUM,Adamantium,
-#RES_SILVER,Silver,
-#RES_DONKEYS,Donkeys,
+#RES_IRON,Iron,Ferro
+#RES_NEVRIL,Nevril,Nevril
+#RES_ADAMANTIUM,Adamantium,Adamantium
+#RES_SILVER,Silver,Prata
+#RES_DONKEYS,Donkeys,Burros
 #RES_GOLD,,
-#RES_GEMS,Gems,
-#RES_PIGS,Pigs,
-#RES_PUMPKINS,Pumpkins,
-#RES_ANCIENT_RUINS,Ancient ruins,
-#RES_INFERNO_RIFT,Infernal rift,
-#RES_MAGIC_FIELDS,Magic fields,
-#RES_MAGIC_NODE,Magic node,
-#RES_DRAGON_EGGS,Dragon eggs,
-#RES_GOLD_DRAGON_EGGS,Gold dragon eggs,
-#RES_HOLY_GROUND,Holy Ground,
-#RES_ELVES,Elven village,
-#RES_DWARVES,Dwarven settlement,
-#RES_MINOTAUR,Minotaur caves,
-#RES_LIZARDMAN,Koatl village,
-#RES_HALBERDHALL,Halberdhall,
-#TILE_FLAT,Flat,
-#TILE_BAD,Poor,
-#TILE_HIGH,Hilly,
-#TILE_DENSE,Dense,
-#TILE_HIGHDENSE,Dense and Hilly,
-#TILE_FLYONLY,Fly over only,
-#TILE_WATER,Water,
-#TILE_IMPASSABLE,Impassable,
+#RES_GEMS,Gems,Gemas
+#RES_PIGS,Pigs,Porcos
+#RES_PUMPKINS,Pumpkins,Abóboras
+#RES_ANCIENT_RUINS,Ancient ruins,Ruínas antigas
+#RES_INFERNO_RIFT,Infernal rift,Fenda infernal
+#RES_MAGIC_FIELDS,Magic fields,Campos mágicos
+#RES_MAGIC_NODE,Magic node,Nó mágico
+#RES_DRAGON_EGGS,Dragon eggs,Ovos de dragão
+#RES_GOLD_DRAGON_EGGS,Gold dragon eggs,Ovos de dragão dourado
+#RES_HOLY_GROUND,Holy Ground,Terra Sagrada
+#RES_ELVES,Elven village,Vila élfica
+#RES_DWARVES,Dwarven settlement,Assentamento anão
+#RES_MINOTAUR,Minotaur caves,Cavernas de minotauros
+#RES_LIZARDMAN,Koatl village,Vila koatl
+#RES_HALBERDHALL,Halberdhall,Alabarda
+#TILE_FLAT,Flat,Plano
+#TILE_BAD,Poor,Pobre
+#TILE_HIGH,Hilly,Colinas
+#TILE_DENSE,Dense,Denso
+#TILE_HIGHDENSE,Dense and Hilly,Denso e Colinas
+#TILE_FLYONLY,Fly over only,Somente voar sobre
+#TILE_WATER,Water,Água
+#TILE_IMPASSABLE,Impassable,Impassável
 #LAND_SHALLOW,Shallow water,Águas rasas
 #LAND_DEEP,Deep water,Águas profundas
 #LAND_GREEN_GRASSLAND,,
@@ -2981,821 +2981,834 @@ Desenvolvido por Ino-Co Plus. Todos os direitos reservados."
 #LAND_BARRENS_DRY_TREES,Dead woods,Bosque morto
 #LAND_BARRENS_TREE_HILLS,Dead wood hills,Colinas de bosque morto
 #LAND_ASH_FOREST,Charred forest,Floresta carbonizada
-#STATUS_ARMORED,Armored,
+#STATUS_ARMORED,Armored,Blindado
 #STATUS_BEAST,,
 #STATUS_CITYFIGHTER,"Defense bonus in city;
-Bonus when attacking targets in a city.",
-#STATUS_COVER,Defense bonus on rugged terrain.,
-#STATUS_DEAD,Cannot be healed by life magic.,
-#STATUS_FEARLESS,Never retreats.,
-#STATUS_FINISHER,Bonus to attack on weakened units.,
+Bonus when attacking targets in a city.","Bônus de defesa em cidade;
+Bônus ao atacar alvos em uma cidade."
+#STATUS_COVER,Defense bonus on rugged terrain.,Bônus de defesa em terreno acidentado.
+#STATUS_DEAD,Cannot be healed by life magic.,Não pode ser curado por magia da vida.
+#STATUS_FEARLESS,Never retreats.,Nunca recua.
+#STATUS_FINISHER,Bonus to attack on weakened units.,Bônus de ataque em unidades enfraquecidas.
 #STATUS_FORESTER,"Defense bonus in forests;
-Bonus when attacking targets in a forest.",
-#STATUS_FRENZY,Does not lose movement points after attacks that finish a unit,
+Bonus when attacking targets in a forest.","Bônus de defesa em florestas;
+Bônus ao atacar alvos em uma floresta."
+#STATUS_FRENZY,Does not lose movement points after attacks that finish a unit,Não perde pontos de movimento após ataques que finalizam uma unidade
 #STATUS_HIGHLANDER,"Defense bonus in hills;
-Bonus when attacking targets on hills.",
-#STATUS_IN_DEFENCE,Reduced damage of all types.,
-#STATUS_INVISIBLE,Can only be seen from the adjacent hex.,
-#STATUS_RESTING,Resting,
-#STATUS_SIEGE,Bonus when attacking cities and forts.,
-#STATUS_TRUESIGHT,Can see invisible units.,
-#STATUS_WET,Plug,
-#REL_C_GIFTS,Gifts,
-#REL_C_RELIGION,Religion,
-#REL_C_COLLABORATION,Collaboration,
-#REL_C_EVILNESS,Merciless,
-#REL_C_TREACHERY,Treachery,
-#REL_C_ENVY,"Envy of ""the leader""",
-#REL_C_VIOLATIONS,Trespassing,
-#REL_C_WARWITHENEMY,War with Enemies,
-#REL_C_WARWITHALLY,War with Allies,
-#REL_WAR,War,
-#REL_NEUTRAL,Peace,
-#REL_NONAGGRESSION,Non-Aggression Pact,
-#REL_ALLIANCE,Alliance,
-#DIP_WAR,Declare War,
-#DIP_NEUTRAL,Make Peace,
-#DIP_NONAGGRESSION,Non-Aggression pact,
-#DIP_ALLIANCE,Declare Alliance,
-#DIP_BREAKNONAGGRESSION,Break Non-Aggression pact,
-#DIP_BREAKALLIANCE,Break Alliance,
+Bonus when attacking targets on hills.","Bônus de defesa em colinas;
+Bônus ao atacar alvos em colinas."
+#STATUS_IN_DEFENCE,Reduced damage of all types.,Dano reduzido de todos os tipos.
+#STATUS_INVISIBLE,Can only be seen from the adjacent hex.,Só pode ser visto do hexágono adjacente.
+#STATUS_RESTING,Resting,Descansando
+#STATUS_SIEGE,Bonus when attacking cities and forts.,Bônus ao atacar cidades e fortes.
+#STATUS_TRUESIGHT,Can see invisible units.,Pode ver unidades invisíveis.
+#STATUS_WET,Plug,Plug
+#REL_C_GIFTS,Gifts,Presentes
+#REL_C_RELIGION,Religion,Religião
+#REL_C_COLLABORATION,Collaboration,Colaboração
+#REL_C_EVILNESS,Merciless,Impiedoso
+#REL_C_TREACHERY,Treachery,Traição
+#REL_C_ENVY,"Envy of ""the leader""","Inveja ""do líder"""
+#REL_C_VIOLATIONS,Trespassing,Invasão
+#REL_C_WARWITHENEMY,War with Enemies,Guerra com Inimigos
+#REL_C_WARWITHALLY,War with Allies,Guerra com Aliados
+#REL_WAR,War,Guerra
+#REL_NEUTRAL,Peace,Paz
+#REL_NONAGGRESSION,Non-Aggression Pact,Pacto de Não Agressão
+#REL_ALLIANCE,Alliance,Aliança
+#DIP_WAR,Declare War,Declarar Guerra
+#DIP_NEUTRAL,Make Peace,Fazer Paz
+#DIP_NONAGGRESSION,Non-Aggression pact,Pacto de não agressão
+#DIP_ALLIANCE,Declare Alliance,Declarar Aliança
+#DIP_BREAKNONAGGRESSION,Break Non-Aggression pact,Romper pacto de não agressão
+#DIP_BREAKALLIANCE,Break Alliance,Romper Aliança
 #DIP_GIVEGOLD,,
 #DIP_GIVEMANA,,
 #DIP_GIVESPELL,,
 #REST,,
-#REST_HINT,"Order units to rest, which recovers some hit points.",
-#RAZE,Raze,
-#RAZE_HINT,Order units to destroy the building in their location.,
-#DEFEND,Defend,
-#DEFEND_HINT,Order units to enter a defensive position until next turn.,
-#SENTRY,Sentry,
-#SENTRY_HINT,Order units to enter a defensive position until an enemy appears nearby.,
-#DISBAND,Disband,
-#DISBAND_HINT,Order units to disband.,
-#HILLDEFENSE,Target in hills,
-#FORESTDEFENSE,Target in forest,
-#BADTERRAINDEFENSE,Target on bad terrain,
-#DIFFICULTATTACK,Uphill battle,
+#REST_HINT,"Order units to rest, which recovers some hit points.","Ordena às unidades que descansem, o que recupera alguns pontos de vida."
+#RAZE,Raze,Arrasar
+#RAZE_HINT,Order units to destroy the building in their location.,Ordena às unidades que destruam o edifício em sua localização.
+#DEFEND,Defend,Defender
+#DEFEND_HINT,Order units to enter a defensive position until next turn.,Ordena às unidades que entrem em posição defensiva até o próximo turno.
+#SENTRY,Sentry,Sentinela
+#SENTRY_HINT,Order units to enter a defensive position until an enemy appears nearby.,Ordena às unidades que entrem em posição defensiva até um inimigo aparecer nas proximidades.
+#DISBAND,Disband,Dissolver
+#DISBAND_HINT,Order units to disband.,Ordena às unidades que se dissolvam.
+#HILLDEFENSE,Target in hills,Alvo em colinas
+#FORESTDEFENSE,Target in forest,Alvo em floresta
+#BADTERRAINDEFENSE,Target on bad terrain,Alvo em terreno ruim
+#DIFFICULTATTACK,Uphill battle,Batalha em subida
 #FORESTERDEFENSEINWOOD,,
 #TAKINGCOVER,,
 #TAKINGCOVERINBUILDING,,
 #FORESTERATTACKINWOOD,,
 #CITYFIGHTER,,
-#SIEGE,Siege bonus,
+#SIEGE,Siege bonus,Bônus de cerco
 #HIGHLANDERDEFENSEINHILL,,
 #HIGHLANDERATTACKINHILL,,
-#INDEFENCE,Target is on guard,
-#ALIEN,different race,
-#ASKS_ADVISER_MAIN_SCREEN_1,"Greetings, my Lord! This is the main screen of the game. Here you can see the resources of your domain, the minimap of the world, and your capital! From here you can also open the research window, the spell book, enter your capital, and command your troops.",
-#ASKS_ADVISER_MAIN_SCREEN_2,"You may finish the turn by pressing the ""End Turn"" button at the bottom of the screen or simply by pressing the ""Enter"" key.",
-#ASKS_ADVISER_MAIN_SCREEN_3,"To give an order to a unit, you must first select it with a left click of the mouse. The selected unit can then be ordered to move or to attack. Orders are given also by mouse.",
+#INDEFENCE,Target is on guard,O alvo está de guarda
+#ALIEN,different race,raça diferente
+#ASKS_ADVISER_MAIN_SCREEN_1,"Greetings, my Lord! This is the main screen of the game. Here you can see the resources of your domain, the minimap of the world, and your capital! From here you can also open the research window, the spell book, enter your capital, and command your troops.","Saudações, meu Lorde! Esta é a tela principal do jogo. Aqui você pode ver os recursos do seu domínio, o minimapa do mundo e sua capital! Daqui você também pode abrir a janela de pesquisa, o livro de magias, entrar em sua capital e comandar suas tropas."
+#ASKS_ADVISER_MAIN_SCREEN_2,"You may finish the turn by pressing the ""End Turn"" button at the bottom of the screen or simply by pressing the ""Enter"" key.","Você pode terminar o turno pressionando o botão ""Encerrar Turno"" na parte inferior da tela ou simplesmente pressionando a tecla ""Enter""."
+#ASKS_ADVISER_MAIN_SCREEN_3,"To give an order to a unit, you must first select it with a left click of the mouse. The selected unit can then be ordered to move or to attack. Orders are given also by mouse.","Para dar uma ordem a uma unidade, você deve primeiro selecioná-la com um clique esquerdo do mouse. A unidade selecionada pode então ser ordenada a se mover ou atacar. As ordens também são dadas pelo mouse."
 #ASKS_ADVISER_MAIN_SCREEN_4,"The number of hexes a unit can travel in a turn depends on the movement type of the unit, its number of movement points, and the terrain type over which it is traveling.
 Flying units may cross almost any terrain without hindrance. Most land-bound units can cross the seas on ships, provided you have built a harbor in one of your cities.
-If a unit has spent all of its movement points, it cannot move further or attack that turn. Note that attacking uses up all remaining movement points.",
-#ASKS_ADVISER_MAIN_SCREEN_5,"In order to attack an enemy, your unit must be within striking distance. When you move your mouse cursor over a potential target, the ""battle prediction"" window will display. This allows you to consider the probable outcome of the attack.",
-#ASKS_ADVISER_MAIN_SCREEN_6,"You units may capture cities. To capture a city, you must defeat any unit in the city's castle, defeat the castle itself, and then enter it with one of your units.",
-#ASKS_ADVISER_MAIN_SCREEN_7,"Your units can explore new territories, raze enemy buildings and the lairs of terrifying monsters, and gather loot from lost trade caravans and wrecked trade ships.",
-#ASKS_ADVISER_MAIN_SCREEN_8,"In their travels, your troops may find portals to other worlds. To enter a portal, simply send a unit to its hex. But I must warn you, My Lord, that other worlds can be very dangerous places indeed. You had better have quite an army, or first send in a recon force. I would recommend a low-level unit, or even a summoned troop -- someone that won't be sorely missed.",
+If a unit has spent all of its movement points, it cannot move further or attack that turn. Note that attacking uses up all remaining movement points.","O número de hexágonos que uma unidade pode percorrer em um turno depende do tipo de movimento da unidade, seu número de pontos de movimento e o tipo de terreno sobre o qual está viajando.
+Unidades voadoras podem atravessar quase qualquer terreno sem impedimento. A maioria das unidades terrestres pode atravessar os mares em navios, desde que você tenha construído um porto em uma de suas cidades.
+Se uma unidade gastou todos os seus pontos de movimento, ela não pode se mover mais nem atacar naquele turno. Note que atacar consome todos os pontos de movimento restantes."
+#ASKS_ADVISER_MAIN_SCREEN_5,"In order to attack an enemy, your unit must be within striking distance. When you move your mouse cursor over a potential target, the ""battle prediction"" window will display. This allows you to consider the probable outcome of the attack.","Para atacar um inimigo, sua unidade deve estar dentro do alcance de ataque. Quando você mover o cursor do mouse sobre um alvo potencial, a janela ""previsão de batalha"" será exibida. Isso permite considerar o resultado provável do ataque."
+#ASKS_ADVISER_MAIN_SCREEN_6,"You units may capture cities. To capture a city, you must defeat any unit in the city's castle, defeat the castle itself, and then enter it with one of your units.","Suas unidades podem capturar cidades. Para capturar uma cidade, você deve derrotar qualquer unidade no castelo da cidade, derrotar o próprio castelo, e então entrar nele com uma de suas unidades."
+#ASKS_ADVISER_MAIN_SCREEN_7,"Your units can explore new territories, raze enemy buildings and the lairs of terrifying monsters, and gather loot from lost trade caravans and wrecked trade ships.","Suas unidades podem explorar novos territórios, arrasar edifícios inimigos e os covis de monstros aterrorizantes, e coletar saque de caravanas comerciais perdidas e navios comerciais naufragados."
+#ASKS_ADVISER_MAIN_SCREEN_8,"In their travels, your troops may find portals to other worlds. To enter a portal, simply send a unit to its hex. But I must warn you, My Lord, that other worlds can be very dangerous places indeed. You had better have quite an army, or first send in a recon force. I would recommend a low-level unit, or even a summoned troop -- someone that won't be sorely missed.","Em suas viagens, suas tropas podem encontrar portais para outros mundos. Para entrar em um portal, simplesmente envie uma unidade para o seu hexágono. Mas devo avisá-lo, Meu Lorde, que outros mundos podem ser lugares muito perigosos de fato. É melhor você ter um exército considerável, ou primeiro enviar uma força de reconhecimento. Eu recomendaria uma unidade de baixo nível, ou mesmo uma tropa invocada -- alguém de quem não se sentirá falta."
 #ASKS_ADVISER_DIPLOMACY_SCREEN_1,"You have opened the Diplomacy screen. From here you can enter negotiations with other Great Mages who you have encountered. With them you may offer trade, make peace or non-aggression pacts, declare war, and so on.
-Also note the Circle of Gods, which shows how you yourself and the other Great Mages stand with the Gods of Ardania. To improve the relationship with a God, you may complete his or her quests. Improving these relationships will allow you to gain new spells, and hire his or her servants.",
-#ASKS_ADVISER_MAGIC_SCREEN_1,"My Lord, you have opened the Research window. Here you can choose a spell to research. Choose wisely, and consider the information that appears when you hover the cursor over each spell's icon.",
-#ASKS_ADVISER_MAGIC_SCREEN_2,"This is your Spell Book, which contains all the spells you have learned. Note the indicator beside each spell's icon. This shows how much time is required to cast the spell.",
-#ASKS_ADVISER_CITY_SCREEN_1,"In the City View you can rename your city, switch between them, and select which buildings to construct and which units to recruit.",
+Also note the Circle of Gods, which shows how you yourself and the other Great Mages stand with the Gods of Ardania. To improve the relationship with a God, you may complete his or her quests. Improving these relationships will allow you to gain new spells, and hire his or her servants.","Você abriu a tela de Diplomacia. Daqui você pode iniciar negociações com outros Grandes Magos que encontrou. Com eles você pode oferecer comércio, fazer paz ou pactos de não agressão, declarar guerra, e assim por diante.
+Note também o Círculo dos Deuses, que mostra como você e os outros Grandes Magos estão com os Deuses de Ardania. Para melhorar a relação com um Deus, você pode completar suas missões. Melhorar essas relações permitirá ganhar novas magias, e contratar seus servos."
+#ASKS_ADVISER_MAGIC_SCREEN_1,"My Lord, you have opened the Research window. Here you can choose a spell to research. Choose wisely, and consider the information that appears when you hover the cursor over each spell's icon.","Meu Lorde, você abriu a janela de Pesquisa. Aqui você pode escolher uma magia para pesquisar. Escolha com sabedoria, e considere as informações que aparecem quando você passa o cursor sobre o ícone de cada magia."
+#ASKS_ADVISER_MAGIC_SCREEN_2,"This is your Spell Book, which contains all the spells you have learned. Note the indicator beside each spell's icon. This shows how much time is required to cast the spell.","Este é o seu Livro de Magias, que contém todas as magias que você aprendeu. Note o indicador ao lado do ícone de cada magia. Isso mostra quanto tempo é necessário para conjurar a magia."
+#ASKS_ADVISER_CITY_SCREEN_1,"In the City View you can rename your city, switch between them, and select which buildings to construct and which units to recruit.","Na Vista da Cidade você pode renomear sua cidade, alternar entre elas, e selecionar quais edifícios construir e quais unidades recrutar."
 #ASKS_ADVISER_CITY_SCREEN_2,"To construct a building, choose one from the list of buildings, and point to a hex where you wish to construct it.
 Remember that you may construct buildings only inside your city's boundaries, and that construction is possible only if you have enough resources, sufficient population and a suitable free hex.
-Some buildings also require other buildings to be erected first, or the presence of a local resource such as gold or donkeys.",
-#ASKS_ADVISER_CITY_SCREEN_3,"In order to hire a unit, you must first have built the requisite structures, and you must possess sufficient resources.",
-#ASKS_ADVISER_QUEST_SCREEN_1,"My Lord, you have received the first humble request for your assistance. You may agree to grant it, or you may refuse. But do consider who is asking. It is unwise to refuse quests offered by the Gods: they may become quite angry if you refuse, and even more angry if you fail to complete a task.",
-#ASKS_ADVISER_EXIT_GAME,"Exit the game, My Lord?",
-#ASKS_ADVISER_NEW_QUEST_1,"You have received a new request, My Lord!",
-#ASKS_ADVISER_NEW_QUEST_2,"Your Excellency, someone has humbly requested your aid!",
-#ASKS_ADVISER_MAGE_DEFEATED1,The Great Mage has been defeated!,
-#ASKS_ADVISER_MAGE_DEFEATED2,"My Lord, one member of the Great Council has fallen!",
-#ASKS_ADVISER_UNITY_CAST1,"My Lord, casting of the Unity spell has begun!",
-#ASKS_ADVISER_UNITY_CAST2,"My Lord, your rival intends to cast the Unity spell!",
-#ASKS_ADVISER_UNITY_CAST3,"The Unity spell is being cast, My Lord!",
-#ASKS_ADVISER_PORTAL_FOUND1,We have found a portal to another world!,
-#ASKS_ADVISER_PORTAL_FOUND2,"My Lord, another world portal had been found!",
-#ASKS_ADVISER_CITY_FOUNDED1,"A new city has been founded, My Lord!",
-#ASKS_ADVISER_CITY_FOUNDED2,We have founded a new city!,
-#ASKS_ADVISER_RIVAL_APPEARED1,"You have met one of your rivals, My Lord!",
-#ASKS_ADVISER_RIVAL_APPEARED2,It appears there is another Great Mage in these lands!,
-#ASKS_ADVISER_SPELL_COMPLETED1,"A new spell has been researched, My Lord!",
-#ASKS_ADVISER_SPELL_COMPLETED2,The new spell research is complete!,
-#ASKS_ADVISER_SPELL_COMPLETED3,"Congratulations! You have successfully researched a new spell, My Lord!",
-#ASKS_ADVISER_TEMPLE_COMPLETED1,"The construction of the new temple is complete, My Lord!",
-#ASKS_ADVISER_TEMPLE_COMPLETED2,"The new temple has been built, My Lord!",
-#ASKS_ADVISER_TEMPLE_COMPLETED3,We have finished the construction of a new temple!,
-#ASKS_ADVISER_AVATAR_APPEARED,You Highness! An avatar has appeared in Ardania! Prepare for battle!,
+Some buildings also require other buildings to be erected first, or the presence of a local resource such as gold or donkeys.","Para construir um edifício, escolha um da lista de edifícios, e aponte para um hexágono onde deseja construí-lo.
+Lembre-se de que você só pode construir edifícios dentro dos limites da sua cidade, e que a construção só é possível se você tiver recursos suficientes, população suficiente e um hexágono livre adequado.
+Alguns edifícios também exigem que outros edifícios sejam erguidos primeiro, ou a presença de um recurso local como ouro ou burros."
+#ASKS_ADVISER_CITY_SCREEN_3,"In order to hire a unit, you must first have built the requisite structures, and you must possess sufficient resources.","Para contratar uma unidade, você deve primeiro ter construído as estruturas necessárias, e deve possuir recursos suficientes."
+#ASKS_ADVISER_QUEST_SCREEN_1,"My Lord, you have received the first humble request for your assistance. You may agree to grant it, or you may refuse. But do consider who is asking. It is unwise to refuse quests offered by the Gods: they may become quite angry if you refuse, and even more angry if you fail to complete a task.","Meu Lorde, você recebeu o primeiro humilde pedido de sua assistência. Você pode concordar em concedê-la, ou pode recusar. Mas considere quem está pedindo. É imprudente recusar missões oferecidas pelos Deuses: eles podem ficar bastante zangados se você recusar, e ainda mais zangados se você falhar em completar uma tarefa."
+#ASKS_ADVISER_EXIT_GAME,"Exit the game, My Lord?","Sair do jogo, Meu Lorde?"
+#ASKS_ADVISER_NEW_QUEST_1,"You have received a new request, My Lord!","Você recebeu um novo pedido, Meu Lorde!"
+#ASKS_ADVISER_NEW_QUEST_2,"Your Excellency, someone has humbly requested your aid!","Vossa Excelência, alguém humildemente solicitou sua ajuda!"
+#ASKS_ADVISER_MAGE_DEFEATED1,The Great Mage has been defeated!,O Grande Mago foi derrotado!
+#ASKS_ADVISER_MAGE_DEFEATED2,"My Lord, one member of the Great Council has fallen!","Meu Lorde, um membro do Grande Conselho caiu!"
+#ASKS_ADVISER_UNITY_CAST1,"My Lord, casting of the Unity spell has begun!","Meu Lorde, a conjuração da magia da Unidade começou!"
+#ASKS_ADVISER_UNITY_CAST2,"My Lord, your rival intends to cast the Unity spell!","Meu Lorde, seu rival pretende conjurar a magia da Unidade!"
+#ASKS_ADVISER_UNITY_CAST3,"The Unity spell is being cast, My Lord!","A magia da Unidade está sendo conjurada, Meu Lorde!"
+#ASKS_ADVISER_PORTAL_FOUND1,We have found a portal to another world!,Encontramos um portal para outro mundo!
+#ASKS_ADVISER_PORTAL_FOUND2,"My Lord, another world portal had been found!","Meu Lorde, um portal para outro mundo foi encontrado!"
+#ASKS_ADVISER_CITY_FOUNDED1,"A new city has been founded, My Lord!","Uma nova cidade foi fundada, Meu Lorde!"
+#ASKS_ADVISER_CITY_FOUNDED2,We have founded a new city!,Fundamos uma nova cidade!
+#ASKS_ADVISER_RIVAL_APPEARED1,"You have met one of your rivals, My Lord!","Você conheceu um dos seus rivais, Meu Lorde!"
+#ASKS_ADVISER_RIVAL_APPEARED2,It appears there is another Great Mage in these lands!,Parece que há outro Grande Mago nestas terras!
+#ASKS_ADVISER_SPELL_COMPLETED1,"A new spell has been researched, My Lord!","Uma nova magia foi pesquisada, Meu Lorde!"
+#ASKS_ADVISER_SPELL_COMPLETED2,The new spell research is complete!,A nova pesquisa de magia está completa!
+#ASKS_ADVISER_SPELL_COMPLETED3,"Congratulations! You have successfully researched a new spell, My Lord!","Parabéns! Você pesquisou uma nova magia com sucesso, Meu Lorde!"
+#ASKS_ADVISER_TEMPLE_COMPLETED1,"The construction of the new temple is complete, My Lord!","A construção do novo templo está completa, Meu Lorde!"
+#ASKS_ADVISER_TEMPLE_COMPLETED2,"The new temple has been built, My Lord!","O novo templo foi construído, Meu Lorde!"
+#ASKS_ADVISER_TEMPLE_COMPLETED3,We have finished the construction of a new temple!,Terminamos a construção de um novo templo!
+#ASKS_ADVISER_AVATAR_APPEARED,You Highness! An avatar has appeared in Ardania! Prepare for battle!,Vossa Alteza! Um avatar apareceu em Ardania! Prepare-se para a batalha!
 #ASKS_ADVISER_VICTORY_CLERIC,"The Great Mage has achieved a great victory!
-He now dons the Archon's mantle, and inspires an unshakeable faith unifying all of Ardania.",
+He now dons the Archon's mantle, and inspires an unshakeable faith unifying all of Ardania.","O Grande Mago alcançou uma grande vitória!
+Ele agora veste o manto do Arconte, e inspira uma fé inabalável que une toda Ardania."
 #ASKS_ADVISER_VICTORY_TYRANT,"The Great Mage has achieved a great victory!
-All leaders and all races have bent their knees before him, and under his wise rule, Ardania will remember at last what the words peace and order truly mean.",
+All leaders and all races have bent their knees before him, and under his wise rule, Ardania will remember at last what the words peace and order truly mean.","O Grande Mago alcançou uma grande vitória!
+Todos os líderes e todas as raças dobraram seus joelhos diante dele, e sob seu governo sábio, Ardania finalmente lembrará o que as palavras paz e ordem realmente significam."
 #ASKS_ADVISER_VICTORY_UNITY,"The Great Mage has achieved a great victory!
-After the last syllable of the Unity spell was spoken, there came a great silence, and in that silence, illumined with power, the Great Mage ascended to the sky and became the One who stands above all magic -- and even the Gods themselves.",
+After the last syllable of the Unity spell was spoken, there came a great silence, and in that silence, illumined with power, the Great Mage ascended to the sky and became the One who stands above all magic -- and even the Gods themselves.","O Grande Mago alcançou uma grande vitória!
+Depois que a última sílaba da magia da Unidade foi pronunciada, veio um grande silêncio, e naquele silêncio, iluminado com poder, o Grande Mago ascendeu ao céu e se tornou Aquele que está acima de toda a magia -- e até dos próprios Deuses."
 #ASKS_ADVISER_VICTORY_GOD,"The Great Mage has achieved a great victory!
-After challenging one of the gods, divine fury rained down in the form of a great avatar. In defiance, the Great Mage defeated the avatar, and thereby took its place and gained all its powers. And never before was an avatar more benevolent to his followers -- or more severe to his enemies!",
+After challenging one of the gods, divine fury rained down in the form of a great avatar. In defiance, the Great Mage defeated the avatar, and thereby took its place and gained all its powers. And never before was an avatar more benevolent to his followers -- or more severe to his enemies!","O Grande Mago alcançou uma grande vitória!
+Após desafiar um dos deuses, a fúria divina choveu na forma de um grande avatar. Em desafio, o Grande Mago derrotou o avatar, e assim tomou seu lugar e ganhou todos os seus poderes. E nunca antes um avatar foi tão benevolente com seus seguidores -- ou tão severo com seus inimigos!"
 #ASKS_ADVISER_VICTORY_GOD2,"The Great Mage has achieved a great victory!
-By defeating the avatar of a god, he was rewarded by its domain and gained its powers. And never before was an avatar more benevolent to his followers -- or more severe to his enemies!",
-#ASKS_G_GRUMGOG_ATTACK1,The Plague will take you!,
-#ASKS_G_GRUMGOG_ATTACK2,You cannot hide from the Plague!,
-#ASKS_G_GRUMGOG_DEATH,What? What is that… Ahhh…,
-#ASKS_G_DAUROS_ATTACK1,I cannot be denied!,
-#ASKS_G_DAUROS_ATTACK2,You are mistaken!,
-#ASKS_G_DAUROS_DEATH,Then… was I mistaken...?,
-#ASKS_G_HELIA_ATTACK1,Burn!,
-#ASKS_G_HELIA_ATTACK2,You will learn to fear my wrath!,
-#ASKS_G_HELIA_DEATH,Noooooooo!,
-#ASKS_G_KROLM_ATTACK1,I will break you!,
-#ASKS_G_KROLM_ATTACK2,Feel my might!,
-#ASKS_G_KROLM_DEATH,You… Are… Strong….,
-#ASKS_G_KRYPTA_ATTACK1,Death has come for you!,
-#ASKS_G_KRYPTA_ATTACK2,You are mine!,
-#ASKS_G_KRYPTA_DEATH,How... ironic…,
-#ASKS_G_FERVUS_ATTACK1,[Angry bear roar],
-#ASKS_G_FERVUS_ATTACK2,[powerful yowling of a wolf],
-#ASKS_G_FERVUS_DEATH,Now you... are the true... lord of Nature...,
-#ASKS_G_LUNORD_ATTACK1,You cannot catch the Wind!,
-#ASKS_G_LUNORD_ATTACK2,You will vanish in the Night!,
-#ASKS_G_LUNORD_DEATH,So shall it be… master.,
-#ASKS_G_AGRELA_ATTACK1,I am powerful beyond measure!,
-#ASKS_G_AGRELA_ATTACK2,You cannot outlive me!,
-#ASKS_G_AGRELA_DEATH,Precious life… fades….,
-#ASKS_H_WARRIOR_ATTACK1,For glory and honor!,
+By defeating the avatar of a god, he was rewarded by its domain and gained its powers. And never before was an avatar more benevolent to his followers -- or more severe to his enemies!","O Grande Mago alcançou uma grande vitória!
+Ao derrotar o avatar de um deus, ele foi recompensado por seu domínio e ganhou seus poderes. E nunca antes um avatar foi tão benevolente com seus seguidores -- ou tão severo com seus inimigos!"
+#ASKS_G_GRUMGOG_ATTACK1,The Plague will take you!,A Praga o levará!
+#ASKS_G_GRUMGOG_ATTACK2,You cannot hide from the Plague!,Você não pode se esconder da Praga!
+#ASKS_G_GRUMGOG_DEATH,What? What is that… Ahhh…,O quê? O que é isso… Ahhh…
+#ASKS_G_DAUROS_ATTACK1,I cannot be denied!,Não posso ser negado!
+#ASKS_G_DAUROS_ATTACK2,You are mistaken!,Você está enganado!
+#ASKS_G_DAUROS_DEATH,Then… was I mistaken...?,Então… eu estava enganado...?
+#ASKS_G_HELIA_ATTACK1,Burn!,Queime!
+#ASKS_G_HELIA_ATTACK2,You will learn to fear my wrath!,Você aprenderá a temer minha ira!
+#ASKS_G_HELIA_DEATH,Noooooooo!,Nãããããããã!
+#ASKS_G_KROLM_ATTACK1,I will break you!,Eu vou quebrá-lo!
+#ASKS_G_KROLM_ATTACK2,Feel my might!,Sinta meu poder!
+#ASKS_G_KROLM_DEATH,You… Are… Strong….,Você… É… Forte….
+#ASKS_G_KRYPTA_ATTACK1,Death has come for you!,A Morte veio buscá-lo!
+#ASKS_G_KRYPTA_ATTACK2,You are mine!,Você é meu!
+#ASKS_G_KRYPTA_DEATH,How... ironic…,Que... irônico…
+#ASKS_G_FERVUS_ATTACK1,[Angry bear roar],[Rugido furioso de urso]
+#ASKS_G_FERVUS_ATTACK2,[powerful yowling of a wolf],[uivo poderoso de lobo]
+#ASKS_G_FERVUS_DEATH,Now you... are the true... lord of Nature...,Agora você... é o verdadeiro... senhor da Natureza...
+#ASKS_G_LUNORD_ATTACK1,You cannot catch the Wind!,Você não pode pegar o Vento!
+#ASKS_G_LUNORD_ATTACK2,You will vanish in the Night!,Você desaparecerá na Noite!
+#ASKS_G_LUNORD_DEATH,So shall it be… master.,Assim seja… mestre.
+#ASKS_G_AGRELA_ATTACK1,I am powerful beyond measure!,Sou poderosa além da medida!
+#ASKS_G_AGRELA_ATTACK2,You cannot outlive me!,Você não pode me sobreviver!
+#ASKS_G_AGRELA_DEATH,Precious life… fades….,Vida preciosa… se vai….
+#ASKS_H_WARRIOR_ATTACK1,For glory and honor!,Pela glória e pela honra!
 #ASKS_H_WARRIOR_ADV_ATTACK1,,
-#ASKS_H_WARRIOR_ATTACK2,Attack!,
+#ASKS_H_WARRIOR_ATTACK2,Attack!,Atacar!
 #ASKS_H_WARRIOR_ADV_ATTACK2,,
-#ASKS_H_WARRIOR_DEATH,I can fight no more...,
+#ASKS_H_WARRIOR_DEATH,I can fight no more...,Não posso mais lutar...
 #ASKS_H_WARRIOR_ADV_DEATH,,
-#ASKS_H_WARRIOR_SELECTING1,Warriors!,
-#ASKS_H_WARRIOR_SELECTING2,"Yes, my lord?",
+#ASKS_H_WARRIOR_SELECTING1,Warriors!,Guerreiros!
+#ASKS_H_WARRIOR_SELECTING2,"Yes, my lord?","Sim, meu senhor?"
 #ASKS_H_WARRIOR_ADV_SELECTING2,,
-#ASKS_H_WARRIOR_SELECTING3,Clear-eyed and ready!,
+#ASKS_H_WARRIOR_SELECTING3,Clear-eyed and ready!,Olhos claros e prontos!
 #ASKS_H_WARRIOR_ADV_SELECTING3,,
-#ASKS_H_WARRIOR_SELECTING4,Attention!,
+#ASKS_H_WARRIOR_SELECTING4,Attention!,Atenção!
 #ASKS_H_WARRIOR_ADV_SELECTING4,,
-#ASKS_H_WARRIOR_ADV_SELECTING1,Veterans!,
-#ASKS_H_ROGUE_ATTACK1,For gold!,
+#ASKS_H_WARRIOR_ADV_SELECTING1,Veterans!,Veteranos!
+#ASKS_H_ROGUE_ATTACK1,For gold!,Pelo ouro!
 #ASKS_H_ROGUE_ADV_ATTACK1,,
-#ASKS_H_ROGUE_ATTACK2,With pleasure!,
+#ASKS_H_ROGUE_ATTACK2,With pleasure!,Com prazer!
 #ASKS_H_ROGUE_ADV_ATTACK2,,
-#ASKS_H_ROGUE_DEATH,LEAVE MY GOLD ALONE!,
+#ASKS_H_ROGUE_DEATH,LEAVE MY GOLD ALONE!,DEIXE MEU OURO EM PAZ!
 #ASKS_H_ROGUE_ADV_DEATH,,
-#ASKS_H_ROGUE_SELECTING1,Rogues here!,
-#ASKS_H_ROGUE_SELECTING2,What?,
+#ASKS_H_ROGUE_SELECTING1,Rogues here!,Ladinos aqui!
+#ASKS_H_ROGUE_SELECTING2,What?,O quê?
 #ASKS_H_ROGUE_ADV_SELECTING2,,
-#ASKS_H_ROGUE_SELECTING3,"Do you need something, handsome?",
+#ASKS_H_ROGUE_SELECTING3,"Do you need something, handsome?","Você precisa de algo, gatinho?"
 #ASKS_H_ROGUE_ADV_SELECTING3,,
-#ASKS_H_ROGUE_SELECTING4,What will it cost you…,
+#ASKS_H_ROGUE_SELECTING4,What will it cost you…,Quanto vai custar…
 #ASKS_H_ROGUE_ADV_SELECTING4,,
-#ASKS_H_ROGUE_ADV_SELECTING1,Cutthroats!,
-#ASKS_H_RANGER_ATTACK1,Aiiiiim! Release!,
+#ASKS_H_ROGUE_ADV_SELECTING1,Cutthroats!,Assassinos à Faca!
+#ASKS_H_RANGER_ATTACK1,Aiiiiim! Release!,Miiiirar! Soltar!
 #ASKS_H_RANGER_ADV_ATTACK1,,
-#ASKS_H_RANGER_ATTACK2,No escape for you!,
+#ASKS_H_RANGER_ATTACK2,No escape for you!,Sem escapatória para você!
 #ASKS_H_RANGER_ADV_ATTACK2,,
-#ASKS_H_RANGER_DEATH,I join the wild spirits...,
+#ASKS_H_RANGER_DEATH,I join the wild spirits...,Junto-me aos espíritos selvagens...
 #ASKS_H_RANGER_ADV_DEATH,,
-#ASKS_H_RANGER_SELECTING1,Hunters!,
-#ASKS_H_RANGER_SELECTING2,Where shall we go?,
+#ASKS_H_RANGER_SELECTING1,Hunters!,Caçadores!
+#ASKS_H_RANGER_SELECTING2,Where shall we go?,Para onde iremos?
 #ASKS_H_RANGER_ADV_SELECTING2,,
-#ASKS_H_RANGER_SELECTING3,Aye!,
+#ASKS_H_RANGER_SELECTING3,Aye!,Sim!
 #ASKS_H_RANGER_ADV_SELECTING3,,
-#ASKS_H_RANGER_SELECTING4,Merry men!,
+#ASKS_H_RANGER_SELECTING4,Merry men!,Homens alegres!
 #ASKS_H_RANGER_ADV_SELECTING4,,
-#ASKS_H_RANGER_ADV_SELECTING1,Rangers!,
-#ASKS_H_SETTLER_PEASANT_ATTACK1,Bash it!,
-#ASKS_H_SETTLER_PEASANT_ATTACK2,YAAAA!,
-#ASKS_H_SETTLER_PEASANT_DEATH,[death exhalation],
-#ASKS_H_SETTLER_PEASANT_SELECTING1,Yes?,
-#ASKS_H_SETTLER_PEASANT_SELECTING2,Er… My Lord?,
-#ASKS_H_SETTLER_PEASANT_SELECTING3,Settlers…,
-#ASKS_H_SETTLER_PEASANT_SELECTING4,What now?,
-#ASKS_H_CLERIC_ATTACK1,If we must.,
+#ASKS_H_RANGER_ADV_SELECTING1,Rangers!,Patrulheiros!
+#ASKS_H_SETTLER_PEASANT_ATTACK1,Bash it!,Pancada nele!
+#ASKS_H_SETTLER_PEASANT_ATTACK2,YAAAA!,YAAAA!
+#ASKS_H_SETTLER_PEASANT_DEATH,[death exhalation],[exalação de morte]
+#ASKS_H_SETTLER_PEASANT_SELECTING1,Yes?,Sim?
+#ASKS_H_SETTLER_PEASANT_SELECTING2,Er… My Lord?,Er… Meu Lorde?
+#ASKS_H_SETTLER_PEASANT_SELECTING3,Settlers…,Colonizadores…
+#ASKS_H_SETTLER_PEASANT_SELECTING4,What now?,E agora?
+#ASKS_H_CLERIC_ATTACK1,If we must.,Se devemos.
 #ASKS_H_CLERIC_ADV_ATTACK1,,
-#ASKS_H_CLERIC_ATTACK2,Forgive us!,
+#ASKS_H_CLERIC_ATTACK2,Forgive us!,Perdoe-nos!
 #ASKS_H_CLERIC_ADV_ATTACK2,,
-#ASKS_H_CLERIC_DEATH,So soon. I'm not…,
+#ASKS_H_CLERIC_DEATH,So soon. I'm not…,Tão cedo. Eu não…
 #ASKS_H_CLERIC_ADV_DEATH,,
-#ASKS_H_CLERIC_SELECTING1,Clerics!,
-#ASKS_H_CLERIC_SELECTING2,Someone in need?,
+#ASKS_H_CLERIC_SELECTING1,Clerics!,Clérigos!
+#ASKS_H_CLERIC_SELECTING2,Someone in need?,Alguém precisando?
 #ASKS_H_CLERIC_ADV_SELECTING2,,
-#ASKS_H_CLERIC_SELECTING3,Ready to help!,
+#ASKS_H_CLERIC_SELECTING3,Ready to help!,Pronto para ajudar!
 #ASKS_H_CLERIC_ADV_SELECTING3,,
-#ASKS_H_CLERIC_SELECTING4,Rule 3: Obey,
+#ASKS_H_CLERIC_SELECTING4,Rule 3: Obey,Regra 3: Obedecer
 #ASKS_H_CLERIC_ADV_SELECTING4,,
-#ASKS_H_CLERIC_ADV_SELECTING1,Healers!,
-#ASKS_H_MAGE_ATTACK1,By Fandall’s Beard!,
+#ASKS_H_CLERIC_ADV_SELECTING1,Healers!,Curadores!
+#ASKS_H_MAGE_ATTACK1,By Fandall’s Beard!,Pela Barba de Fandall!
 #ASKS_H_MAGE_ADV_ATTACK1,,
-#ASKS_H_MAGE_ATTACK2,"[intense humming, then] KA!",
+#ASKS_H_MAGE_ATTACK2,"[intense humming, then] KA!","[zumbido intenso, então] KA!"
 #ASKS_H_MAGE_ADV_ATTACK2,,
-#ASKS_H_MAGE_DEATH,I’m melting!,
+#ASKS_H_MAGE_DEATH,I’m melting!,Estou derretendo!
 #ASKS_H_MAGE_ADV_DEATH,,
-#ASKS_H_MAGE_SELECTING1,Mages!,
-#ASKS_H_MAGE_SELECTING2,"Yes, yes?",
+#ASKS_H_MAGE_SELECTING1,Mages!,Magos!
+#ASKS_H_MAGE_SELECTING2,"Yes, yes?","Sim, sim?"
 #ASKS_H_MAGE_ADV_SELECTING2,,
-#ASKS_H_MAGE_SELECTING3,They are Doooomed!,
+#ASKS_H_MAGE_SELECTING3,They are Doooomed!,Eles estão Condenadosss!
 #ASKS_H_MAGE_ADV_SELECTING3,,
-#ASKS_H_MAGE_SELECTING4,Don't do that!,
+#ASKS_H_MAGE_SELECTING4,Don't do that!,Não faça isso!
 #ASKS_H_MAGE_ADV_SELECTING4,,
-#ASKS_H_MAGE_ADV_SELECTING1,Magisters!,
-#ASKS_H_PALADIN_ATTACK1,For Dauros!,
+#ASKS_H_MAGE_ADV_SELECTING1,Magisters!,Magisters!
+#ASKS_H_PALADIN_ATTACK1,For Dauros!,Por Dauros!
 #ASKS_H_PALADIN_ADV_ATTACK1,,
-#ASKS_H_PALADIN_ATTACK2,Justice is served!,
+#ASKS_H_PALADIN_ATTACK2,Justice is served!,A justiça foi feita!
 #ASKS_H_PALADIN_ADV_ATTACK2,,
-#ASKS_H_PALADIN_DEATH,You won't… get… me…,
+#ASKS_H_PALADIN_DEATH,You won't… get… me…,Você não vai… conseguir… me…
 #ASKS_H_PALADIN_ADV_DEATH,,
-#ASKS_H_PALADIN_SELECTING1,Paladins!,
-#ASKS_H_PALADIN_SELECTING2,Justice is here!,
+#ASKS_H_PALADIN_SELECTING1,Paladins!,Paladinos!
+#ASKS_H_PALADIN_SELECTING2,Justice is here!,A justiça está aqui!
 #ASKS_H_PALADIN_ADV_SELECTING2,,
-#ASKS_H_PALADIN_SELECTING3,What must be done?,
+#ASKS_H_PALADIN_SELECTING3,What must be done?,O que deve ser feito?
 #ASKS_H_PALADIN_ADV_SELECTING3,,
-#ASKS_H_PALADIN_SELECTING4,We stand ready!,
+#ASKS_H_PALADIN_SELECTING4,We stand ready!,Estamos prontos!
 #ASKS_H_PALADIN_ADV_SELECTING4,,
-#ASKS_H_PALADIN_ADV_SELECTING1,Seneschals!,
-#ASKS_H_PRIEST_ATTACK1,In Her name!,
+#ASKS_H_PALADIN_ADV_SELECTING1,Seneschals!,Senescais!
+#ASKS_H_PRIEST_ATTACK1,In Her name!,Em Nome Dela!
 #ASKS_H_PRIEST_ADV_ATTACK1,,
-#ASKS_H_PRIEST_ATTACK2,We have the cure!,
+#ASKS_H_PRIEST_ATTACK2,We have the cure!,Temos a cura!
 #ASKS_H_PRIEST_ADV_ATTACK2,,
-#ASKS_H_PRIEST_DEATH,I'll live forever…,
+#ASKS_H_PRIEST_DEATH,I'll live forever…,Viverei para sempre…
 #ASKS_H_PRIEST_ADV_DEATH,,
-#ASKS_H_PRIEST_SELECTING1,Priestesses!,
-#ASKS_H_PRIEST_SELECTING2,Her servants!,
+#ASKS_H_PRIEST_SELECTING1,Priestesses!,Sacerdotisas!
+#ASKS_H_PRIEST_SELECTING2,Her servants!,Servas Dela!
 #ASKS_H_PRIEST_ADV_SELECTING2,,
-#ASKS_H_PRIEST_SELECTING3,Someone is hurt?,
+#ASKS_H_PRIEST_SELECTING3,Someone is hurt?,Alguém está ferido?
 #ASKS_H_PRIEST_ADV_SELECTING3,,
-#ASKS_H_PRIEST_SELECTING4,Our prayers are heard!,
+#ASKS_H_PRIEST_SELECTING4,Our prayers are heard!,Nossas orações são ouvidas!
 #ASKS_H_PRIEST_ADV_SELECTING4,,
-#ASKS_H_PRIEST_ADV_SELECTING1,High priestesses!,
-#ASKS_H_BEASTMASTER_ATTACK1,Kill em!,
+#ASKS_H_PRIEST_ADV_SELECTING1,High priestesses!,Altas sacerdotisas!
+#ASKS_H_BEASTMASTER_ATTACK1,Kill em!,Mate-os!
 #ASKS_H_BEASTMASTER_ADV_ATTACK1,,
-#ASKS_H_BEASTMASTER_ATTACK2,[Wolf howl],
+#ASKS_H_BEASTMASTER_ATTACK2,[Wolf howl],[Uivo de lobo]
 #ASKS_H_BEASTMASTER_ADV_ATTACK2,,
-#ASKS_H_BEASTMASTER_DEATH,Fervus! Avenge us!,
+#ASKS_H_BEASTMASTER_DEATH,Fervus! Avenge us!,Fervus! Vingue-nos!
 #ASKS_H_BEASTMASTER_ADV_DEATH,,
-#ASKS_H_BEASTMASTER_SELECTING1,Beastmasters!,
-#ASKS_H_BEASTMASTER_SELECTING2,New prey?,
+#ASKS_H_BEASTMASTER_SELECTING1,Beastmasters!,Domadores de Feras!
+#ASKS_H_BEASTMASTER_SELECTING2,New prey?,Nova presa?
 #ASKS_H_BEASTMASTER_ADV_SELECTING2,,
-#ASKS_H_BEASTMASTER_SELECTING3,No one gets away...,
+#ASKS_H_BEASTMASTER_SELECTING3,No one gets away...,Ninguém escapa...
 #ASKS_H_BEASTMASTER_ADV_SELECTING3,,
-#ASKS_H_BEASTMASTER_SELECTING4,Set us on the trail…,
+#ASKS_H_BEASTMASTER_SELECTING4,Set us on the trail…,Coloque-nos na trilha…
 #ASKS_H_BEASTMASTER_ADV_SELECTING4,,
-#ASKS_H_BEASTMASTER_ADV_SELECTING1,Trailseekers!,
-#ASKS_H_BLADEMASTER_ATTACK1,Crush! [Conan/Schwarzenegger reference],
+#ASKS_H_BEASTMASTER_ADV_SELECTING1,Trailseekers!,Buscadores de Trilhas!
+#ASKS_H_BLADEMASTER_ATTACK1,Crush! [Conan/Schwarzenegger reference],Esmagar! [referência a Conan/Schwarzenegger]
 #ASKS_H_BLADEMASTER_ADV_ATTACK1,,
-#ASKS_H_BLADEMASTER_ATTACK2,Aaar!,
+#ASKS_H_BLADEMASTER_ATTACK2,Aaar!,Aaar!
 #ASKS_H_BLADEMASTER_ADV_ATTACK2,,
-#ASKS_H_BLADEMASTER_DEATH,[Crazy laughing],
+#ASKS_H_BLADEMASTER_DEATH,[Crazy laughing],[Risada maluca]
 #ASKS_H_BLADEMASTER_ADV_DEATH,,
-#ASKS_H_BLADEMASTER_SELECTING1,Blademasters!,
-#ASKS_H_BLADEMASTER_SELECTING2,Ready for slashing!,
+#ASKS_H_BLADEMASTER_SELECTING1,Blademasters!,Mestres de Lâminas!
+#ASKS_H_BLADEMASTER_SELECTING2,Ready for slashing!,Pronto para cortar!
 #ASKS_H_BLADEMASTER_ADV_SELECTING2,,
-#ASKS_H_BLADEMASTER_SELECTING3,Need someone gone?,
+#ASKS_H_BLADEMASTER_SELECTING3,Need someone gone?,Precisa de alguém eliminado?
 #ASKS_H_BLADEMASTER_ADV_SELECTING3,,
-#ASKS_H_BLADEMASTER_SELECTING4,Our blades will sing…,
+#ASKS_H_BLADEMASTER_SELECTING4,Our blades will sing…,Nossas lâminas cantarão…
 #ASKS_H_BLADEMASTER_ADV_SELECTING4,,
-#ASKS_H_BLADEMASTER_ADV_SELECTING1,Virtuosi!,
-#ASKS_H_MARKSMAN_ATTACK1,Our aim is true!,
+#ASKS_H_BLADEMASTER_ADV_SELECTING1,Virtuosi!,Virtuosos!
+#ASKS_H_MARKSMAN_ATTACK1,Our aim is true!,Nossa mira é verdadeira!
 #ASKS_H_MARKSMAN_ADV_ATTACK1,,
-#ASKS_H_MARKSMAN_ATTACK2,Will do!,
+#ASKS_H_MARKSMAN_ATTACK2,Will do!,Entendido!
 #ASKS_H_MARKSMAN_ADV_ATTACK2,,
-#ASKS_H_MARKSMAN_DEATH,The Light... fades...,
+#ASKS_H_MARKSMAN_DEATH,The Light... fades...,A Luz... se apaga...
 #ASKS_H_MARKSMAN_ADV_DEATH,,
-#ASKS_H_MARKSMAN_SELECTING1,Archers of Helia!,
-#ASKS_H_MARKSMAN_SELECTING2,We bring Her wraith!,
+#ASKS_H_MARKSMAN_SELECTING1,Archers of Helia!,Arqueiros de Helia!
+#ASKS_H_MARKSMAN_SELECTING2,We bring Her wraith!,Trazemos Sua ira!
 #ASKS_H_MARKSMAN_ADV_SELECTING2,,
-#ASKS_H_MARKSMAN_SELECTING3,Bows at the ready!,
+#ASKS_H_MARKSMAN_SELECTING3,Bows at the ready!,Arcos prontos!
 #ASKS_H_MARKSMAN_ADV_SELECTING3,,
-#ASKS_H_MARKSMAN_SELECTING4,Light awaits!,
+#ASKS_H_MARKSMAN_SELECTING4,Light awaits!,A Luz aguarda!
 #ASKS_H_MARKSMAN_ADV_SELECTING4,,
-#ASKS_H_MARKSMAN_ADV_SELECTING1,Champions!,
-#ASKS_H_DARKPRIEST_ATTACK1,Prepare to meet my master!,
+#ASKS_H_MARKSMAN_ADV_SELECTING1,Champions!,Campeões!
+#ASKS_H_DARKPRIEST_ATTACK1,Prepare to meet my master!,Prepare-se para conhecer minha mestra!
 #ASKS_H_DARKPRIEST_ADV_ATTACK1,,
-#ASKS_H_DARKPRIEST_ATTACK2,They are Hers -- in death!,
+#ASKS_H_DARKPRIEST_ATTACK2,They are Hers -- in death!,Eles são Dela -- na morte!
 #ASKS_H_DARKPRIEST_ADV_ATTACK2,,
-#ASKS_H_DARKPRIEST_DEATH,At last…,
+#ASKS_H_DARKPRIEST_DEATH,At last…,Finalmente…
 #ASKS_H_DARKPRIEST_ADV_DEATH,,
-#ASKS_H_DARKPRIEST_SELECTING1,Sisters of Krypta!,
-#ASKS_H_DARKPRIEST_SELECTING2,Do you know what to ask?,
+#ASKS_H_DARKPRIEST_SELECTING1,Sisters of Krypta!,Irmãs de Krypta!
+#ASKS_H_DARKPRIEST_SELECTING2,Do you know what to ask?,Você sabe o que perguntar?
 #ASKS_H_DARKPRIEST_ADV_SELECTING2,,
-#ASKS_H_DARKPRIEST_SELECTING3,Speak!,
+#ASKS_H_DARKPRIEST_SELECTING3,Speak!,Fale!
 #ASKS_H_DARKPRIEST_ADV_SELECTING3,,
-#ASKS_H_DARKPRIEST_SELECTING4,Who shall die today?,
+#ASKS_H_DARKPRIEST_SELECTING4,Who shall die today?,Quem morrerá hoje?
 #ASKS_H_DARKPRIEST_ADV_SELECTING4,,
-#ASKS_H_DARKPRIEST_ADV_SELECTING1,Elder sisters!,
-#ASKS_H_ASSASSIN_ATTACK1,[sneaky assassin attacking sound],
+#ASKS_H_DARKPRIEST_ADV_SELECTING1,Elder sisters!,Irmãs anciãs!
+#ASKS_H_ASSASSIN_ATTACK1,[sneaky assassin attacking sound],[som de ataque sorrateiro de assassino]
 #ASKS_H_ASSASSIN_ADV_ATTACK1,,
 #ASKS_H_ASSASSIN_ATTACK2,,
 #ASKS_H_ASSASSIN_ADV_ATTACK2,,
-#ASKS_H_ASSASSIN_DEATH,The wind fails me…,
+#ASKS_H_ASSASSIN_DEATH,The wind fails me…,O vento me abandona…
 #ASKS_H_ASSASSIN_ADV_DEATH,,
-#ASKS_H_ASSASSIN_SELECTING1,Assasins!,
-#ASKS_H_ASSASSIN_SELECTING2,We are listening…,
+#ASKS_H_ASSASSIN_SELECTING1,Assasins!,Assassinos!
+#ASKS_H_ASSASSIN_SELECTING2,We are listening…,Estamos ouvindo…
 #ASKS_H_ASSASSIN_ADV_SELECTING2,,
-#ASKS_H_ASSASSIN_SELECTING3,New target?,
+#ASKS_H_ASSASSIN_SELECTING3,New target?,Novo alvo?
 #ASKS_H_ASSASSIN_ADV_SELECTING3,,
-#ASKS_H_ASSASSIN_SELECTING4,Name it!,
+#ASKS_H_ASSASSIN_SELECTING4,Name it!,Diga o nome!
 #ASKS_H_ASSASSIN_ADV_SELECTING4,,
-#ASKS_H_ASSASSIN_ADV_SELECTING1,Nightshades!,
-#ASKS_H_SHIP_WAR_ATTACK1,"First battery, fire!",
+#ASKS_H_ASSASSIN_ADV_SELECTING1,Nightshades!,Sombras Noturnas!
+#ASKS_H_SHIP_WAR_ATTACK1,"First battery, fire!","Primeira bateria, fogo!"
 #ASKS_H_SHIP_ADV_ATTACK1,,
-#ASKS_H_SHIP_WAR_ATTACK2,Fire at ready!,
+#ASKS_H_SHIP_WAR_ATTACK2,Fire at ready!,Fogo à vontade!
 #ASKS_H_SHIP_ADV_ATTACK2,,
-#ASKS_H_SHIP_WAR_DEATH,Abandon ship!,
+#ASKS_H_SHIP_WAR_DEATH,Abandon ship!,Abandonar o navio!
 #ASKS_H_SHIP_ADV_DEATH,,
-#ASKS_H_SHIP_WAR_SELECTING1,Caravell!,
-#ASKS_H_SHIP_WAR_SELECTING2,Ready about!,
+#ASKS_H_SHIP_WAR_SELECTING1,Caravell!,Caravela!
+#ASKS_H_SHIP_WAR_SELECTING2,Ready about!,Prontos para virar!
 #ASKS_H_SHIP_ADV_SELECTING2,,
-#ASKS_H_SHIP_WAR_SELECTING3,Full ahead!,
+#ASKS_H_SHIP_WAR_SELECTING3,Full ahead!,Avante com tudo!
 #ASKS_H_SHIP_ADV_SELECTING3,,
-#ASKS_H_SHIP_WAR_SELECTING4,Aye aye captain!,
+#ASKS_H_SHIP_WAR_SELECTING4,Aye aye captain!,"Sim, capitão!"
 #ASKS_H_SHIP_ADV_SELECTING4,,
-#ASKS_H_SHIP_ADV_SELECTING1,Galleon!,
-#ASKS_F_AGRELA_PRIESTESS_START,Kind greetings to you! What a pleasure it is to see you here!,
-#ASKS_F_AGRELA_PRIESTESS_HAPPY,Wonderful! How very nice!,
-#ASKS_F_AGRELA_PRIESTESS_NORMAL,I'm glad we could come to a happy agreement!,
-#ASKS_F_AGRELA_PRIESTESS_FURY,What? Who do you think you are?,
-#ASKS_F_AGRELA_PRIESTESS_WAR,"I had hoped we could avoid this, but… War it shall be!",
-#ASKS_F_AGRELA_PRIESTESS_PEACE,You won't regret our agreement!,
-#ASKS_F_AGRELA_PRIESTESS_FORCED_PEACE,"In the name of Agrela, let there be peace.",
-#ASKS_F_AGRELA_PRIESTESS_TALKS,There is something you can help me with…,
-#ASKS_F_AGRELA_PRIESTESS_TALKS_ASKED,I shall hear your request.,
-#ASKS_F_WIZARD_START,"How do you do, old colleague? Still trying to master firebolt?",
-#ASKS_F_WIZARD_HAPPY,Perfect! You are wiser than I thought…,
-#ASKS_F_WIZARD_NORMAL,So we have an agreement then!,
-#ASKS_F_WIZARD_FURY,I have a piece of advice for you: never play a wizard for a fool.,
-#ASKS_F_WIZARD_WAR,You have called this upon yourself. Prepare for war!,
-#ASKS_F_WIZARD_PEACE,"Join with me, and your name may be known across all Ardania!",
-#ASKS_F_WIZARD_FORCED_PEACE,It takes a fool to turn away from an opportunity for peace.,
-#ASKS_F_WIZARD_TALKS,"We have something to discuss, wouldn't you say?",
-#ASKS_F_WIZARD_TALKS_ASKED,Be quick with it! I have much research to do.,
-#ASKS_F_ICE_MAGE_START,"Well hello there! What a nice frosty day, wouldn't you say?",
-#ASKS_F_ICE_MAGE_HAPPY,Ho-ho! That is what I call an agreement!,
-#ASKS_F_ICE_MAGE_NORMAL,And so it shall be!,
-#ASKS_F_ICE_MAGE_FURY,Don't play with cold!,
-#ASKS_F_ICE_MAGE_WAR,War is war… Only one of us may win!,
-#ASKS_F_ICE_MAGE_PEACE,"Ho there, my friend! Let us dine together and celebrate!",
-#ASKS_F_ICE_MAGE_FORCED_PEACE,"Peace then! Normally I would never agree to such terms, but I like you!",
-#ASKS_F_ICE_MAGE_TALKS,"Umm… Listen, I wanted to speak with you about something…",
-#ASKS_F_ICE_MAGE_TALKS_ASKED,"So, how are you, my friend?",
-#ASKS_F_CLOWN_START,"Good day to you! Allow me to introduce myself. I am the Grand Librarian of Dauros, at your service…",
-#ASKS_F_CLOWN_HAPPY,Let me express my pleasure at the mutual agreement we have reached.,
-#ASKS_F_CLOWN_NORMAL,This negotiation has been perfectly reasonable for all parties.,
-#ASKS_F_CLOWN_FURY,You have crossed into my borders -- and you shall feel my wraith!,
-#ASKS_F_CLOWN_WAR,"I am sorry tell you this, but you have left me no choice -- prepare for war!",
-#ASKS_F_CLOWN_PEACE,The peace between our realms will be cause for perpetual celebration of our peoples!,
-#ASKS_F_CLOWN_FORCED_PEACE,"I'll accept your offer, but I do not feel easy about it.",
-#ASKS_F_CLOWN_TALKS,I demand your attention on an important matter!,
-#ASKS_F_CLOWN_TALKS_ASKED,"We may negotiate, if you believe it is quite necessary.",
-#ASKS_F_GHOST_START,Who would disturb an old ghost?,
-#ASKS_F_GHOST_HAPPY,It is good to see there are still those who consider the needs of an old man.,
-#ASKS_F_GHOST_NORMAL,"Very well… Until next time, then.",
-#ASKS_F_GHOST_FURY,"You know, I really had thought better of you.",
-#ASKS_F_GHOST_WAR,"I might be an old chap, but I still remember how to wage war!",
-#ASKS_F_GHOST_PEACE,"Peace is precisely what the doctor ordered. Peace, and warm weather.",
-#ASKS_F_GHOST_FORCED_PEACE,"Take it or leave it, eh? Very well… Let it be peace!",
-#ASKS_F_GHOST_TALKS,Will you hear the words of an old man?,
-#ASKS_F_GHOST_TALKS_ASKED,Go ahead and speak your mind. I have all of eternity!,
-#ASKS_F_KRYPTA_PRIESTESS_START,You! Do not delude yourself into thinking us equals.,
-#ASKS_F_KRYPTA_PRIESTESS_HAPPY,This agreement pleases me.,
-#ASKS_F_KRYPTA_PRIESTESS_NORMAL,We are done here.,
-#ASKS_F_KRYPTA_PRIESTESS_FURY,We shall see who has the last word…,
-#ASKS_F_KRYPTA_PRIESTESS_WAR,You will beg for mercy -- and you shan't have it!,
-#ASKS_F_KRYPTA_PRIESTESS_PEACE,"Pray, our peace doesn't disappoint me…",
-#ASKS_F_KRYPTA_PRIESTESS_FORCED_PEACE,"You'll have your peace, but I shall watch you closely…",
-#ASKS_F_KRYPTA_PRIESTESS_TALKS,You! There is something I require.,
-#ASKS_F_KRYPTA_PRIESTESS_TALKS_ASKED,What do you want?,
-#ASKS_F_RAT_START,Greeetings! Greeetings! What a meeeeting!,
-#ASKS_F_RAT_HAPPY,It's a veeery cheeeeeerful agreeeement!,
-#ASKS_F_RAT_NORMAL,It was a good parley. Yes? No?,
-#ASKS_F_RAT_FURY,You will reeeeegrat iiit!,
-#ASKS_F_RAT_WAR,War! War! War! War!,
-#ASKS_F_RAT_PEACE,Peace is like a piece of cheeese. He-he…,
-#ASKS_F_RAT_FORCED_PEACE,All right! All right! I agreeee to make peace! Happy now?,
-#ASKS_F_RAT_TALKS,Parley! I demand parley!,
-#ASKS_F_RAT_TALKS_ASKED,Parley? Why not?,
-#ASKS_F_DOG_START,You have my greetings! Be blessed by the Sun!,
-#ASKS_F_DOG_HAPPY,The Sun herself has blessed our negotiations!,
-#ASKS_F_DOG_NORMAL,"I have heard you, and you have heard me.",
-#ASKS_F_DOG_FURY,The Sun will not forget your blasphemy!,
-#ASKS_F_DOG_WAR,This war will end with you burnt to ash!,
-#ASKS_F_DOG_PEACE,Helia endorses this peace between us!,
-#ASKS_F_DOG_FORCED_PEACE,I agree because I must.,
-#ASKS_F_DOG_TALKS,"We will speak, and let Helia guide our words!",
-#ASKS_F_DOG_TALKS_ASKED,The Sun hears you through me.,
-#ASKS_F_LICH_START,"GREETINGS, MORTAL!",
-#ASKS_F_LICH_HAPPY,"IF I COULD FEEL, I WOULD SAY, THAT I AM HAPPY!",
-#ASKS_F_LICH_NORMAL,SO BE IT!,
-#ASKS_F_LICH_FURY,I FEEL THAT… I AM DISAPPOINTED!,
-#ASKS_F_LICH_WAR,"I WILL ASSIST IN YOUR DISAPPEARANCE, MORTAL!",
-#ASKS_F_LICH_PEACE,YOU ARE WISE TO MAKE PEACE WITH ME.,
-#ASKS_F_LICH_FORCED_PEACE,YOU MAY HAVE YOUR PEACE!,
-#ASKS_F_LICH_TALKS,"HEAR ME, MORTAL!",
-#ASKS_F_LICH_TALKS_ASKED,YES?,
-#ASKS_F_DEATH_KNIGHT_START,"What have we here? A Great Mage, I see…",
-#ASKS_F_DEATH_KNIGHT_HAPPY,So you can be useful after all…,
-#ASKS_F_DEATH_KNIGHT_NORMAL,That was… tolerable.,
-#ASKS_F_DEATH_KNIGHT_FURY,You are making a big mistake…,
-#ASKS_F_DEATH_KNIGHT_WAR,"If it is war you desire, then war you shall have!",
-#ASKS_F_DEATH_KNIGHT_PEACE,This peace will serve us both.,
-#ASKS_F_DEATH_KNIGHT_FORCED_PEACE,"You are quite persuasive, I grant you that.",
-#ASKS_F_DEATH_KNIGHT_TALKS,I have something to tell you…,
-#ASKS_F_DEATH_KNIGHT_TALKS_ASKED,You wish to speak with me?,
-#ASKS_F_SHAMAN_START,"Ash-Haar see you, and wish you well!",
-#ASKS_F_SHAMAN_HAPPY,"Ash-Haar is happy to talk with you, my friend!",
-#ASKS_F_SHAMAN_NORMAL,Ash-Haar hopes we will talk again someday.,
-#ASKS_F_SHAMAN_FURY,Ash-Haar is not pleased! Not pleased at all!,
-#ASKS_F_SHAMAN_WAR,"You call the wrath of Ash-Haar, and you shall perish!",
-#ASKS_F_SHAMAN_PEACE,A peace between you and Ash-Haar is all Ash-Haar ever dreamed of!,
-#ASKS_F_SHAMAN_FORCED_PEACE,"You wanted peace, but Ash-Haar didn't. But you wanted it so much, that Ash-Haar said ""Ok. Let it be peace!""",
-#ASKS_F_SHAMAN_TALKS,Ash-Haar want to ask you a question! A small question.,
-#ASKS_F_SHAMAN_TALKS_ASKED,Ash-Haar will talk and Ash-Haar will listen!,
-#ASKS_F_DRAGON_START,We see you!,
-#ASKS_F_DRAGON_HAPPY,We are pleased!,
-#ASKS_F_DRAGON_NORMAL,Dov-dah.,
-#ASKS_F_DRAGON_FURY,We shall crush your bones!,
-#ASKS_F_DRAGON_WAR,We shall rain destruction upon you!,
-#ASKS_F_DRAGON_PEACE,We have no wish for battle!,
-#ASKS_F_DRAGON_FORCED_PEACE,We will not fight you. For now.,
-#ASKS_F_DRAGON_TALKS,Hear us and tremble!,
-#ASKS_F_DRAGON_TALKS_ASKED,We will hear your whimpers…,
-#ASKS_M_RATMAN_ATTACK1,Yaaaaa!,
+#ASKS_H_SHIP_ADV_SELECTING1,Galleon!,Galeão!
+#ASKS_F_AGRELA_PRIESTESS_START,Kind greetings to you! What a pleasure it is to see you here!,Saudações gentis a você! Que prazer vê-lo aqui!
+#ASKS_F_AGRELA_PRIESTESS_HAPPY,Wonderful! How very nice!,Maravilhoso! Que bom!
+#ASKS_F_AGRELA_PRIESTESS_NORMAL,I'm glad we could come to a happy agreement!,Fico feliz que pudemos chegar a um acordo feliz!
+#ASKS_F_AGRELA_PRIESTESS_FURY,What? Who do you think you are?,O quê? Quem você pensa que é?
+#ASKS_F_AGRELA_PRIESTESS_WAR,"I had hoped we could avoid this, but… War it shall be!","Eu esperava que pudéssemos evitar isso, mas… Guerra então!"
+#ASKS_F_AGRELA_PRIESTESS_PEACE,You won't regret our agreement!,Você não se arrependerá do nosso acordo!
+#ASKS_F_AGRELA_PRIESTESS_FORCED_PEACE,"In the name of Agrela, let there be peace.","Em nome de Agrela, haja paz."
+#ASKS_F_AGRELA_PRIESTESS_TALKS,There is something you can help me with…,Há algo em que você pode me ajudar…
+#ASKS_F_AGRELA_PRIESTESS_TALKS_ASKED,I shall hear your request.,Ouvirei seu pedido.
+#ASKS_F_WIZARD_START,"How do you do, old colleague? Still trying to master firebolt?","Como você está, velho colega? Ainda tentando dominar a bola de fogo?"
+#ASKS_F_WIZARD_HAPPY,Perfect! You are wiser than I thought…,Perfeito! Você é mais sábio do que eu pensava…
+#ASKS_F_WIZARD_NORMAL,So we have an agreement then!,Então temos um acordo!
+#ASKS_F_WIZARD_FURY,I have a piece of advice for you: never play a wizard for a fool.,Tenho um conselho para você: nunca faça um mago de tolo.
+#ASKS_F_WIZARD_WAR,You have called this upon yourself. Prepare for war!,Você chamou isso sobre si mesmo. Prepare-se para a guerra!
+#ASKS_F_WIZARD_PEACE,"Join with me, and your name may be known across all Ardania!","Junte-se a mim, e seu nome pode ser conhecido por toda Ardania!"
+#ASKS_F_WIZARD_FORCED_PEACE,It takes a fool to turn away from an opportunity for peace.,É preciso ser tolo para rejeitar uma oportunidade de paz.
+#ASKS_F_WIZARD_TALKS,"We have something to discuss, wouldn't you say?","Temos algo a discutir, você não diria?"
+#ASKS_F_WIZARD_TALKS_ASKED,Be quick with it! I have much research to do.,Seja rápido! Tenho muita pesquisa a fazer.
+#ASKS_F_ICE_MAGE_START,"Well hello there! What a nice frosty day, wouldn't you say?","Bem, olá! Que dia geladinho agradável, você não diria?"
+#ASKS_F_ICE_MAGE_HAPPY,Ho-ho! That is what I call an agreement!,Ho-ho! Isso é que eu chamo de acordo!
+#ASKS_F_ICE_MAGE_NORMAL,And so it shall be!,E assim será!
+#ASKS_F_ICE_MAGE_FURY,Don't play with cold!,Não brinque com o frio!
+#ASKS_F_ICE_MAGE_WAR,War is war… Only one of us may win!,Guerra é guerra… Só um de nós pode vencer!
+#ASKS_F_ICE_MAGE_PEACE,"Ho there, my friend! Let us dine together and celebrate!","Olá, meu amigo! Vamos jantar juntos e comemorar!"
+#ASKS_F_ICE_MAGE_FORCED_PEACE,"Peace then! Normally I would never agree to such terms, but I like you!","Paz então! Normalmente eu jamais concordaria com tais termos, mas eu gosto de você!"
+#ASKS_F_ICE_MAGE_TALKS,"Umm… Listen, I wanted to speak with you about something…","Hmm… Escute, eu queria falar com você sobre algo…"
+#ASKS_F_ICE_MAGE_TALKS_ASKED,"So, how are you, my friend?","Então, como você está, meu amigo?"
+#ASKS_F_CLOWN_START,"Good day to you! Allow me to introduce myself. I am the Grand Librarian of Dauros, at your service…","Bom dia a você! Permita-me apresentar-me. Sou o Grande Bibliotecário de Dauros, ao seu serviço…"
+#ASKS_F_CLOWN_HAPPY,Let me express my pleasure at the mutual agreement we have reached.,Deixe-me expressar meu prazer pelo acordo mútuo que alcançamos.
+#ASKS_F_CLOWN_NORMAL,This negotiation has been perfectly reasonable for all parties.,Esta negociação foi perfeitamente razoável para todas as partes.
+#ASKS_F_CLOWN_FURY,You have crossed into my borders -- and you shall feel my wraith!,Você cruzou para dentro das minhas fronteiras -- e sentirá minha ira!
+#ASKS_F_CLOWN_WAR,"I am sorry tell you this, but you have left me no choice -- prepare for war!","Sinto muito dizer-lhe isso, mas você não me deixou escolha -- prepare-se para a guerra!"
+#ASKS_F_CLOWN_PEACE,The peace between our realms will be cause for perpetual celebration of our peoples!,A paz entre nossos reinos será causa de celebração perpétua de nossos povos!
+#ASKS_F_CLOWN_FORCED_PEACE,"I'll accept your offer, but I do not feel easy about it.","Aceitarei sua oferta, mas não me sinto à vontade com isso."
+#ASKS_F_CLOWN_TALKS,I demand your attention on an important matter!,Exijo sua atenção em um assunto importante!
+#ASKS_F_CLOWN_TALKS_ASKED,"We may negotiate, if you believe it is quite necessary.","Podemos negociar, se você acreditar que é bastante necessário."
+#ASKS_F_GHOST_START,Who would disturb an old ghost?,Quem perturbaria um velho fantasma?
+#ASKS_F_GHOST_HAPPY,It is good to see there are still those who consider the needs of an old man.,É bom ver que ainda há aqueles que consideram as necessidades de um velho.
+#ASKS_F_GHOST_NORMAL,"Very well… Until next time, then.","Muito bem… Até a próxima, então."
+#ASKS_F_GHOST_FURY,"You know, I really had thought better of you.","Sabe, eu realmente tinha uma opinião melhor de você."
+#ASKS_F_GHOST_WAR,"I might be an old chap, but I still remember how to wage war!","Posso ser um velhote, mas ainda sei como fazer guerra!"
+#ASKS_F_GHOST_PEACE,"Peace is precisely what the doctor ordered. Peace, and warm weather.","Paz é exatamente o que o médico receitou. Paz, e tempo quente."
+#ASKS_F_GHOST_FORCED_PEACE,"Take it or leave it, eh? Very well… Let it be peace!","É pegar ou largar, é? Muito bem… Que haja paz!"
+#ASKS_F_GHOST_TALKS,Will you hear the words of an old man?,Você ouvirá as palavras de um velho?
+#ASKS_F_GHOST_TALKS_ASKED,Go ahead and speak your mind. I have all of eternity!,Fale o que você pensa. Tenho toda a eternidade!
+#ASKS_F_KRYPTA_PRIESTESS_START,You! Do not delude yourself into thinking us equals.,Você! Não se iluda pensando que somos iguais.
+#ASKS_F_KRYPTA_PRIESTESS_HAPPY,This agreement pleases me.,Este acordo me agrada.
+#ASKS_F_KRYPTA_PRIESTESS_NORMAL,We are done here.,Terminamos aqui.
+#ASKS_F_KRYPTA_PRIESTESS_FURY,We shall see who has the last word…,Veremos quem tem a última palavra…
+#ASKS_F_KRYPTA_PRIESTESS_WAR,You will beg for mercy -- and you shan't have it!,Você implorará por misericórdia -- e não a terá!
+#ASKS_F_KRYPTA_PRIESTESS_PEACE,"Pray, our peace doesn't disappoint me…",Reze para que nossa paz não me decepcione…
+#ASKS_F_KRYPTA_PRIESTESS_FORCED_PEACE,"You'll have your peace, but I shall watch you closely…","Você terá sua paz, mas eu o vigiarei de perto…"
+#ASKS_F_KRYPTA_PRIESTESS_TALKS,You! There is something I require.,Você! Há algo que eu exijo.
+#ASKS_F_KRYPTA_PRIESTESS_TALKS_ASKED,What do you want?,O que você quer?
+#ASKS_F_RAT_START,Greeetings! Greeetings! What a meeeeting!,Saudações! Saudações! Que encooontro!
+#ASKS_F_RAT_HAPPY,It's a veeery cheeeeeerful agreeeement!,É um acordooo muito aleeeegre!
+#ASKS_F_RAT_NORMAL,It was a good parley. Yes? No?,Foi uma boa conversa. Sim? Não?
+#ASKS_F_RAT_FURY,You will reeeeegrat iiit!,Você vai se arrenpender disssso!
+#ASKS_F_RAT_WAR,War! War! War! War!,Guerra! Guerra! Guerra! Guerra!
+#ASKS_F_RAT_PEACE,Peace is like a piece of cheeese. He-he…,Paz é como um pedaço de queiiijo. He-he…
+#ASKS_F_RAT_FORCED_PEACE,All right! All right! I agreeee to make peace! Happy now?,Está bem! Está bem! Eu concordo em fazer paz! Feliz agora?
+#ASKS_F_RAT_TALKS,Parley! I demand parley!,Parley! Eu exijo um parley!
+#ASKS_F_RAT_TALKS_ASKED,Parley? Why not?,Parley? Por que não?
+#ASKS_F_DOG_START,You have my greetings! Be blessed by the Sun!,Você tem minhas saudações! Seja abençoado pelo Sol!
+#ASKS_F_DOG_HAPPY,The Sun herself has blessed our negotiations!,A própria Sol abençoou nossas negociações!
+#ASKS_F_DOG_NORMAL,"I have heard you, and you have heard me.","Eu o ouvi, e você me ouviu."
+#ASKS_F_DOG_FURY,The Sun will not forget your blasphemy!,O Sol não esquecerá sua blasfêmia!
+#ASKS_F_DOG_WAR,This war will end with you burnt to ash!,Esta guerra terminará com você queimado até virar cinzas!
+#ASKS_F_DOG_PEACE,Helia endorses this peace between us!,Helia endossa esta paz entre nós!
+#ASKS_F_DOG_FORCED_PEACE,I agree because I must.,Concordo porque devo.
+#ASKS_F_DOG_TALKS,"We will speak, and let Helia guide our words!","Falaremos, e deixaremos Helia guiar nossas palavras!"
+#ASKS_F_DOG_TALKS_ASKED,The Sun hears you through me.,O Sol o ouve através de mim.
+#ASKS_F_LICH_START,"GREETINGS, MORTAL!","SAUDAÇÕES, MORTAL!"
+#ASKS_F_LICH_HAPPY,"IF I COULD FEEL, I WOULD SAY, THAT I AM HAPPY!","SE EU PUDESSE SENTIR, EU DIRIA, QUE ESTOU FELIZ!"
+#ASKS_F_LICH_NORMAL,SO BE IT!,ASSIM SEJA!
+#ASKS_F_LICH_FURY,I FEEL THAT… I AM DISAPPOINTED!,SINTO QUE… ESTOU DECEPCIONADO!
+#ASKS_F_LICH_WAR,"I WILL ASSIST IN YOUR DISAPPEARANCE, MORTAL!","AJUDAREI NO SEU DESAPARECIMENTO, MORTAL!"
+#ASKS_F_LICH_PEACE,YOU ARE WISE TO MAKE PEACE WITH ME.,VOCÊ É SÁBIO AO FAZER PAZ COMIGO.
+#ASKS_F_LICH_FORCED_PEACE,YOU MAY HAVE YOUR PEACE!,VOCÊ PODE TER SUA PAZ!
+#ASKS_F_LICH_TALKS,"HEAR ME, MORTAL!","OUÇA-ME, MORTAL!"
+#ASKS_F_LICH_TALKS_ASKED,YES?,SIM?
+#ASKS_F_DEATH_KNIGHT_START,"What have we here? A Great Mage, I see…","O que temos aqui? Um Grande Mago, eu vejo…"
+#ASKS_F_DEATH_KNIGHT_HAPPY,So you can be useful after all…,Então você pode ser útil afinal…
+#ASKS_F_DEATH_KNIGHT_NORMAL,That was… tolerable.,Isso foi… tolerável.
+#ASKS_F_DEATH_KNIGHT_FURY,You are making a big mistake…,Você está cometendo um grande erro…
+#ASKS_F_DEATH_KNIGHT_WAR,"If it is war you desire, then war you shall have!","Se é guerra que você deseja, então guerra terá!"
+#ASKS_F_DEATH_KNIGHT_PEACE,This peace will serve us both.,Esta paz servirá a ambos.
+#ASKS_F_DEATH_KNIGHT_FORCED_PEACE,"You are quite persuasive, I grant you that.","Você é bastante persuasivo, concedo-lhe isso."
+#ASKS_F_DEATH_KNIGHT_TALKS,I have something to tell you…,Tenho algo a lhe dizer…
+#ASKS_F_DEATH_KNIGHT_TALKS_ASKED,You wish to speak with me?,Você deseja falar comigo?
+#ASKS_F_SHAMAN_START,"Ash-Haar see you, and wish you well!","Ash-Haar vê você, e deseja-lhe bem!"
+#ASKS_F_SHAMAN_HAPPY,"Ash-Haar is happy to talk with you, my friend!","Ash-Haar está feliz em falar com você, meu amigo!"
+#ASKS_F_SHAMAN_NORMAL,Ash-Haar hopes we will talk again someday.,Ash-Haar espera que falemos de novo algum dia.
+#ASKS_F_SHAMAN_FURY,Ash-Haar is not pleased! Not pleased at all!,Ash-Haar não está satisfeito! Não satisfeito de jeito nenhum!
+#ASKS_F_SHAMAN_WAR,"You call the wrath of Ash-Haar, and you shall perish!","Você chama a ira de Ash-Haar, e perecerá!"
+#ASKS_F_SHAMAN_PEACE,A peace between you and Ash-Haar is all Ash-Haar ever dreamed of!,Uma paz entre você e Ash-Haar é tudo com que Ash-Haar sempre sonhou!
+#ASKS_F_SHAMAN_FORCED_PEACE,"You wanted peace, but Ash-Haar didn't. But you wanted it so much, that Ash-Haar said ""Ok. Let it be peace!""","Você queria paz, mas Ash-Haar não. Mas você queria tanto, que Ash-Haar disse ""Ok. Que haja paz!"""
+#ASKS_F_SHAMAN_TALKS,Ash-Haar want to ask you a question! A small question.,Ash-Haar quer lhe fazer uma pergunta! Uma pergunta pequena.
+#ASKS_F_SHAMAN_TALKS_ASKED,Ash-Haar will talk and Ash-Haar will listen!,Ash-Haar falará e Ash-Haar ouvirá!
+#ASKS_F_DRAGON_START,We see you!,Nós vemos você!
+#ASKS_F_DRAGON_HAPPY,We are pleased!,Estamos satisfeitos!
+#ASKS_F_DRAGON_NORMAL,Dov-dah.,Dov-dah.
+#ASKS_F_DRAGON_FURY,We shall crush your bones!,Esmagaremos seus ossos!
+#ASKS_F_DRAGON_WAR,We shall rain destruction upon you!,Choveremos destruição sobre você!
+#ASKS_F_DRAGON_PEACE,We have no wish for battle!,Não desejamos batalha!
+#ASKS_F_DRAGON_FORCED_PEACE,We will not fight you. For now.,Não lutaremos com você. Por enquanto.
+#ASKS_F_DRAGON_TALKS,Hear us and tremble!,Ouça-nos e trema!
+#ASKS_F_DRAGON_TALKS_ASKED,We will hear your whimpers…,Ouviremos seus gemidos…
+#ASKS_M_RATMAN_ATTACK1,Yaaaaa!,Yaaaaa!
 #ASKS_M_RATMAN_ADV_ATTACK1,,
-#ASKS_M_RATMAN_ATTACK2,To battle!,
+#ASKS_M_RATMAN_ATTACK2,To battle!,Para a batalha!
 #ASKS_M_RATMAN_ADV_ATTACK2,,
-#ASKS_M_RATMAN_DEATH,That's it… I'm….,
+#ASKS_M_RATMAN_DEATH,That's it… I'm….,É isso… Eu….
 #ASKS_M_RATMAN_ADV_DEATH,,
-#ASKS_M_RATMAN_SELECTING1,Robbers!,
-#ASKS_M_RATMAN_SELECTING2,"Loot, loot, loot, loot!",
+#ASKS_M_RATMAN_SELECTING1,Robbers!,Salteadores!
+#ASKS_M_RATMAN_SELECTING2,"Loot, loot, loot, loot!","Saque, saque, saque, saque!"
 #ASKS_M_RATMAN_ADV_SELECTING2,,
-#ASKS_M_RATMAN_SELECTING3,Ready to pillage!,
+#ASKS_M_RATMAN_SELECTING3,Ready to pillage!,Pronto para pilhar!
 #ASKS_M_RATMAN_ADV_SELECTING3,,
-#ASKS_M_RATMAN_SELECTING4,"Oooh, time to move!",
+#ASKS_M_RATMAN_SELECTING4,"Oooh, time to move!","Oooh, hora de se mover!"
 #ASKS_M_RATMAN_ADV_SELECTING4,,
-#ASKS_M_RATMAN_ADV_SELECTING1,Pirates!,
-#ASKS_M_GOBLIN_SPEAR_ATTACK1,Chaaaarge!,
+#ASKS_M_RATMAN_ADV_SELECTING1,Pirates!,Piratas!
+#ASKS_M_GOBLIN_SPEAR_ATTACK1,Chaaaarge!,Caaarga!
 #ASKS_M_GOBLIN_SPEAR_ADV_ATTACK1,,
-#ASKS_M_GOBLIN_SPEAR_ATTACK2,Cut! Cut! Cut!,
+#ASKS_M_GOBLIN_SPEAR_ATTACK2,Cut! Cut! Cut!,Corta! Corta! Corta!
 #ASKS_M_GOBLIN_SPEAR_ADV_ATTACK2,,
-#ASKS_M_GOBLIN_SPEAR_DEATH,"Oh no, not again.",
+#ASKS_M_GOBLIN_SPEAR_DEATH,"Oh no, not again.","Oh não, de novo não."
 #ASKS_M_GOBLIN_SPEAR_ADV_DEATH,,
-#ASKS_M_GOBLIN_SPEAR_SELECTING1,Spears ready!,
-#ASKS_M_GOBLIN_SPEAR_SELECTING2,We are here!,
+#ASKS_M_GOBLIN_SPEAR_SELECTING1,Spears ready!,Lanças prontas!
+#ASKS_M_GOBLIN_SPEAR_SELECTING2,We are here!,Estamos aqui!
 #ASKS_M_GOBLIN_SPEAR_ADV_SELECTING2,,
-#ASKS_M_GOBLIN_SPEAR_SELECTING3,Atten-tion!,
+#ASKS_M_GOBLIN_SPEAR_SELECTING3,Atten-tion!,Aten-ção!
 #ASKS_M_GOBLIN_SPEAR_ADV_SELECTING3,,
-#ASKS_M_GOBLIN_SPEAR_SELECTING4,"Spea… Oh, you know we spears, yes?",
+#ASKS_M_GOBLIN_SPEAR_SELECTING4,"Spea… Oh, you know we spears, yes?","Lança… Ah, você sabe, nós somos lanças, sim?"
 #ASKS_M_GOBLIN_SPEAR_ADV_SELECTING4,,
-#ASKS_M_GOBLIN_SPEAR_ADV_SELECTING1,Seasoned spears!,
-#ASKS_M_GOBLIN_BOW_ATTACK1,Release! Aaaaim!!!,
+#ASKS_M_GOBLIN_SPEAR_ADV_SELECTING1,Seasoned spears!,Lanças experientes!
+#ASKS_M_GOBLIN_BOW_ATTACK1,Release! Aaaaim!!!,Soltar! Miiirar!!!
 #ASKS_M_GOBLIN_BOW_ADV_ATTACK1,,
-#ASKS_M_GOBLIN_BOW_ATTACK2,Sproing!,
+#ASKS_M_GOBLIN_BOW_ATTACK2,Sproing!,Sproing!
 #ASKS_M_GOBLIN_BOW_ADV_ATTACK2,,
-#ASKS_M_GOBLIN_BOW_DEATH,It's not fair!... I shot him first…,
+#ASKS_M_GOBLIN_BOW_DEATH,It's not fair!... I shot him first…,Não é justo!... Eu atirei nele primeiro…
 #ASKS_M_GOBLIN_BOW_ADV_DEATH,,
-#ASKS_M_GOBLIN_BOW_SELECTING1,Archers!,
-#ASKS_M_GOBLIN_BOW_SELECTING2,Best archers in the world!,
+#ASKS_M_GOBLIN_BOW_SELECTING1,Archers!,Arqueiros!
+#ASKS_M_GOBLIN_BOW_SELECTING2,Best archers in the world!,Melhores arqueiros do mundo!
 #ASKS_M_GOBLIN_BOW_ADV_SELECTING2,,
-#ASKS_M_GOBLIN_BOW_SELECTING3,You point - we shoot!,
+#ASKS_M_GOBLIN_BOW_SELECTING3,You point - we shoot!,Você aponta - nós atiramos!
 #ASKS_M_GOBLIN_BOW_ADV_SELECTING3,,
-#ASKS_M_GOBLIN_BOW_SELECTING4,Ready to shoot something!,
+#ASKS_M_GOBLIN_BOW_SELECTING4,Ready to shoot something!,Pronto para atirar em algo!
 #ASKS_M_GOBLIN_BOW_ADV_SELECTING4,,
-#ASKS_M_GOBLIN_BOW_ADV_SELECTING1,Sharpshooters!,
+#ASKS_M_GOBLIN_BOW_ADV_SELECTING1,Sharpshooters!,Atiradores de Elite!
 #ASKS_M_SETTLER_GNOMES_ATTACK1,,
-#ASKS_M_SETTLER_GNOMES_ATTACK2,"Chop, chop!",
+#ASKS_M_SETTLER_GNOMES_ATTACK2,"Chop, chop!","Corta, corta!"
 #ASKS_M_SETTLER_GNOMES_DEATH,,
 #ASKS_M_SETTLER_GNOMES_SELECTING1,,
-#ASKS_M_SETTLER_GNOMES_SELECTING2,"Build, build, build!",
-#ASKS_M_SETTLER_GNOMES_SELECTING3,You know a nice place for a city?,
+#ASKS_M_SETTLER_GNOMES_SELECTING2,"Build, build, build!","Construir, construir, construir!"
+#ASKS_M_SETTLER_GNOMES_SELECTING3,You know a nice place for a city?,Você conhece um lugar legal para uma cidade?
 #ASKS_M_SETTLER_GNOMES_SELECTING4,,
-#ASKS_M_WEREWOLF_ATTACK1,En garde!,
+#ASKS_M_WEREWOLF_ATTACK1,En garde!,En garde!
 #ASKS_M_WEREWOLF_ADV_ATTACK1,,
-#ASKS_M_WEREWOLF_ATTACK2,[Wolf growl],
+#ASKS_M_WEREWOLF_ATTACK2,[Wolf growl],[Rosnado de lobo]
 #ASKS_M_WEREWOLF_ADV_ATTACK2,,
-#ASKS_M_WEREWOLF_DEATH,It's just a scra…,
+#ASKS_M_WEREWOLF_DEATH,It's just a scra…,É só um arranh…
 #ASKS_M_WEREWOLF_ADV_DEATH,,
-#ASKS_M_WEREWOLF_SELECTING1,Noble werewolves!,
-#ASKS_M_WEREWOLF_SELECTING2,My Lord?,
+#ASKS_M_WEREWOLF_SELECTING1,Noble werewolves!,Lobisomens nobres!
+#ASKS_M_WEREWOLF_SELECTING2,My Lord?,Meu Lorde?
 #ASKS_M_WEREWOLF_ADV_SELECTING2,,
-#ASKS_M_WEREWOLF_SELECTING3,At your service!,
+#ASKS_M_WEREWOLF_SELECTING3,At your service!,Ao seu serviço!
 #ASKS_M_WEREWOLF_ADV_SELECTING3,,
-#ASKS_M_WEREWOLF_SELECTING4,"All for one, and one for all!",
+#ASKS_M_WEREWOLF_SELECTING4,"All for one, and one for all!","Todos por um, e um por todos!"
 #ASKS_M_WEREWOLF_ADV_SELECTING4,,
-#ASKS_M_WEREWOLF_ADV_SELECTING1,Court Werewolves!,
-#ASKS_M_GOBLIN_SHAMAN_ATTACK1,Ha!,
+#ASKS_M_WEREWOLF_ADV_SELECTING1,Court Werewolves!,Lobisomens da Corte!
+#ASKS_M_GOBLIN_SHAMAN_ATTACK1,Ha!,Ha!
 #ASKS_M_GOBLIN_SHAMAN_ADV_ATTACK1,,
-#ASKS_M_GOBLIN_SHAMAN_ATTACK2,See how you like THIS!,
+#ASKS_M_GOBLIN_SHAMAN_ATTACK2,See how you like THIS!,Veja como você gosta DISSO!
 #ASKS_M_GOBLIN_SHAMAN_ADV_ATTACK2,,
-#ASKS_M_GOBLIN_SHAMAN_DEATH,What? I'm wounded? How very odd…,
+#ASKS_M_GOBLIN_SHAMAN_DEATH,What? I'm wounded? How very odd…,O quê? Estou ferido? Que muito estranho…
 #ASKS_M_GOBLIN_SHAMAN_ADV_DEATH,,
-#ASKS_M_GOBLIN_SHAMAN_SELECTING1,Shamans!,
-#ASKS_M_GOBLIN_SHAMAN_SELECTING2,Healing to death!,
+#ASKS_M_GOBLIN_SHAMAN_SELECTING1,Shamans!,Xamãs!
+#ASKS_M_GOBLIN_SHAMAN_SELECTING2,Healing to death!,Cura até a morte!
 #ASKS_M_GOBLIN_SHAMAN_ADV_SELECTING2,,
-#ASKS_M_GOBLIN_SHAMAN_SELECTING3,Your call?,
+#ASKS_M_GOBLIN_SHAMAN_SELECTING3,Your call?,Sua chamada?
 #ASKS_M_GOBLIN_SHAMAN_ADV_SELECTING3,,
-#ASKS_M_GOBLIN_SHAMAN_SELECTING4,[sound of chewing] ..yes?,
+#ASKS_M_GOBLIN_SHAMAN_SELECTING4,[sound of chewing] ..yes?,[som de mastigação] ..sim?
 #ASKS_M_GOBLIN_SHAMAN_ADV_SELECTING4,,
-#ASKS_M_GOBLIN_SHAMAN_ADV_SELECTING1,Ordained Ones…,
-#ASKS_M_TROLL_ATTACK1,Eeeeh!,
+#ASKS_M_GOBLIN_SHAMAN_ADV_SELECTING1,Ordained Ones…,Ordenados…
+#ASKS_M_TROLL_ATTACK1,Eeeeh!,Eeeeh!
 #ASKS_M_TROLL_ADV_ATTACK1,,
-#ASKS_M_TROLL_ATTACK2,Me like fight!,
+#ASKS_M_TROLL_ATTACK2,Me like fight!,Eu gosto de luta!
 #ASKS_M_TROLL_ADV_ATTACK2,,
-#ASKS_M_TROLL_DEATH,Whaaaaaa…,
+#ASKS_M_TROLL_DEATH,Whaaaaaa…,Uaaaaa…
 #ASKS_M_TROLL_ADV_DEATH,,
-#ASKS_M_TROLL_SELECTING1,Trooooolls!,
-#ASKS_M_TROLL_SELECTING2,Market! Where is market?,
+#ASKS_M_TROLL_SELECTING1,Trooooolls!,Trooooools!
+#ASKS_M_TROLL_SELECTING2,Market! Where is market?,Mercado! Onde está o mercado?
 #ASKS_M_TROLL_ADV_SELECTING2,,
 #ASKS_M_TROLL_SELECTING3,,
 #ASKS_M_TROLL_ADV_SELECTING3,,
-#ASKS_M_TROLL_SELECTING4,Orders?,
+#ASKS_M_TROLL_SELECTING4,Orders?,Ordens?
 #ASKS_M_TROLL_ADV_SELECTING4,,
-#ASKS_M_TROLL_ADV_SELECTING1,Oooold trooooolls!,
-#ASKS_M_GOBLIN_CHAMPION_ATTACK1,For Grum-Gog!,
+#ASKS_M_TROLL_ADV_SELECTING1,Oooold trooooolls!,Trooooools veeeelhos!
+#ASKS_M_GOBLIN_CHAMPION_ATTACK1,For Grum-Gog!,Por Grum-Gog!
 #ASKS_M_GOBLIN_CHAMPION_ADV_ATTACK1,,
-#ASKS_M_GOBLIN_CHAMPION_ATTACK2,Plague shall take it!,
+#ASKS_M_GOBLIN_CHAMPION_ATTACK2,Plague shall take it!,A Praga o levará!
 #ASKS_M_GOBLIN_CHAMPION_ADV_ATTACK2,,
-#ASKS_M_GOBLIN_CHAMPION_DEATH,How… could it... be…?,
+#ASKS_M_GOBLIN_CHAMPION_DEATH,How… could it... be…?,Como… pode… ser…?
 #ASKS_M_GOBLIN_CHAMPION_ADV_DEATH,,
 #ASKS_M_GOBLIN_CHAMPION_SELECTING1,,
-#ASKS_M_GOBLIN_CHAMPION_SELECTING2,The Plague awaits!,
+#ASKS_M_GOBLIN_CHAMPION_SELECTING2,The Plague awaits!,A Praga aguarda!
 #ASKS_M_GOBLIN_CHAMPION_ADV_SELECTING2,,
-#ASKS_M_GOBLIN_CHAMPION_SELECTING3,Show us the target!,
+#ASKS_M_GOBLIN_CHAMPION_SELECTING3,Show us the target!,Mostre-nos o alvo!
 #ASKS_M_GOBLIN_CHAMPION_ADV_SELECTING3,,
-#ASKS_M_GOBLIN_CHAMPION_SELECTING4,Nothing can stand against us!,
+#ASKS_M_GOBLIN_CHAMPION_SELECTING4,Nothing can stand against us!,Nada pode ficar diante de nós!
 #ASKS_M_GOBLIN_CHAMPION_ADV_SELECTING4,,
-#ASKS_M_GOBLIN_CHAMPION_ADV_SELECTING1,The Chosen Ones!,
-#ASKS_M_DRUID_ATTACK1,Feast time!,
+#ASKS_M_GOBLIN_CHAMPION_ADV_SELECTING1,The Chosen Ones!,Os Escolhidos!
+#ASKS_M_DRUID_ATTACK1,Feast time!,Hora do banquete!
 #ASKS_M_DRUID_ADV_ATTACK1,,
-#ASKS_M_DRUID_ATTACK2,In Fervus name!,
+#ASKS_M_DRUID_ATTACK2,In Fervus name!,Em nome de Fervus!
 #ASKS_M_DRUID_ADV_ATTACK2,,
-#ASKS_M_DRUID_DEATH,To ash and soil…,
+#ASKS_M_DRUID_DEATH,To ash and soil…,Para cinzas e terra…
 #ASKS_M_DRUID_ADV_DEATH,,
-#ASKS_M_DRUID_SELECTING1,Druids!,
-#ASKS_M_DRUID_SELECTING2,Servants of Nature!,
+#ASKS_M_DRUID_SELECTING1,Druids!,Druidas!
+#ASKS_M_DRUID_SELECTING2,Servants of Nature!,Servos da Natureza!
 #ASKS_M_DRUID_ADV_SELECTING2,,
-#ASKS_M_DRUID_SELECTING3,Fervus calls!,
+#ASKS_M_DRUID_SELECTING3,Fervus calls!,Fervus chama!
 #ASKS_M_DRUID_ADV_SELECTING3,,
-#ASKS_M_DRUID_SELECTING4,For Fervus!,
+#ASKS_M_DRUID_SELECTING4,For Fervus!,Por Fervus!
 #ASKS_M_DRUID_ADV_SELECTING4,,
-#ASKS_M_DRUID_ADV_SELECTING1,Ancients!,
-#ASKS_M_ANUBIS_ATTACK1,R-r-ra!,
+#ASKS_M_DRUID_ADV_SELECTING1,Ancients!,Anciãos!
+#ASKS_M_ANUBIS_ATTACK1,R-r-ra!,R-r-ra!
 #ASKS_M_ANUBIS_ADV_ATTACK1,,
 #ASKS_M_ANUBIS_ATTACK2,,
 #ASKS_M_ANUBIS_ADV_ATTACK2,,
-#ASKS_M_ANUBIS_DEATH,My Light... Will…,
+#ASKS_M_ANUBIS_DEATH,My Light... Will…,Minha Luz... Vai…
 #ASKS_M_ANUBIS_ADV_DEATH,,
-#ASKS_M_ANUBIS_SELECTING1,Wolves of Helia!,
-#ASKS_M_ANUBIS_SELECTING2,Listen and obey!,
+#ASKS_M_ANUBIS_SELECTING1,Wolves of Helia!,Lobos de Helia!
+#ASKS_M_ANUBIS_SELECTING2,Listen and obey!,Ouça e obedeça!
 #ASKS_M_ANUBIS_ADV_SELECTING2,,
-#ASKS_M_ANUBIS_SELECTING3,We stand in Her light!,
+#ASKS_M_ANUBIS_SELECTING3,We stand in Her light!,Estamos em Sua luz!
 #ASKS_M_ANUBIS_ADV_SELECTING3,,
-#ASKS_M_ANUBIS_SELECTING4,Prayers be heard!,
+#ASKS_M_ANUBIS_SELECTING4,Prayers be heard!,Orações serão ouvidas!
 #ASKS_M_ANUBIS_ADV_SELECTING4,,
-#ASKS_M_ANUBIS_ADV_SELECTING1,Fangs of Helia!,
-#ASKS_M_RATMAN_PALADIN_ATTACK1,Ad aciem!,
+#ASKS_M_ANUBIS_ADV_SELECTING1,Fangs of Helia!,Presas de Helia!
+#ASKS_M_RATMAN_PALADIN_ATTACK1,Ad aciem!,Ad aciem!
 #ASKS_M_RATMAN_PALADIN_ADV_ATTACK1,,
-#ASKS_M_RATMAN_PALADIN_ATTACK2,Percute!,
+#ASKS_M_RATMAN_PALADIN_ATTACK2,Percute!,Percute!
 #ASKS_M_RATMAN_PALADIN_ADV_ATTACK2,,
-#ASKS_M_RATMAN_PALADIN_DEATH,I.. Go.. To.. Agrela…,
+#ASKS_M_RATMAN_PALADIN_DEATH,I.. Go.. To.. Agrela…,Eu.. Vou.. Para.. Agrela…
 #ASKS_M_RATMAN_PALADIN_ADV_DEATH,,
 #ASKS_M_RATMAN_PALADIN_SELECTING1,,
-#ASKS_M_RATMAN_PALADIN_SELECTING2,War! Plague! Life!,
+#ASKS_M_RATMAN_PALADIN_SELECTING2,War! Plague! Life!,Guerra! Praga! Vida!
 #ASKS_M_RATMAN_PALADIN_ADV_SELECTING2,,
-#ASKS_M_RATMAN_PALADIN_SELECTING3,Silentium!,
+#ASKS_M_RATMAN_PALADIN_SELECTING3,Silentium!,Silentium!
 #ASKS_M_RATMAN_PALADIN_ADV_SELECTING3,,
-#ASKS_M_RATMAN_PALADIN_SELECTING4,Ad signa!,
+#ASKS_M_RATMAN_PALADIN_SELECTING4,Ad signa!,Ad signa!
 #ASKS_M_RATMAN_PALADIN_ADV_SELECTING4,,
-#ASKS_M_RATMAN_PALADIN_ADV_SELECTING1,Wardens!,
+#ASKS_M_RATMAN_PALADIN_ADV_SELECTING1,Wardens!,Guardiões!
 #ASKS_M_SHIP_WAR_ATTACK1,,
 #ASKS_M_SHIP_ADV_ATTACK1,,
-#ASKS_M_SHIP_WAR_ATTACK2,"Ready, fire!",
+#ASKS_M_SHIP_WAR_ATTACK2,"Ready, fire!","Pronto, fogo!"
 #ASKS_M_SHIP_ADV_ATTACK2,,
 #ASKS_M_SHIP_WAR_DEATH,,
 #ASKS_M_SHIP_ADV_DEATH,,
-#ASKS_M_SHIP_WAR_SELECTING1,Carrav!,
-#ASKS_M_SHIP_WAR_SELECTING2,About ready!,
+#ASKS_M_SHIP_WAR_SELECTING1,Carrav!,Carrav!
+#ASKS_M_SHIP_WAR_SELECTING2,About ready!,Pronto para virar!
 #ASKS_M_SHIP_ADV_SELECTING2,,
-#ASKS_M_SHIP_WAR_SELECTING3,Roar like the wind!,
+#ASKS_M_SHIP_WAR_SELECTING3,Roar like the wind!,Ruja como o vento!
 #ASKS_M_SHIP_ADV_SELECTING3,,
-#ASKS_M_SHIP_WAR_SELECTING4,"My eye, captain!",
+#ASKS_M_SHIP_WAR_SELECTING4,"My eye, captain!","Entendido, capitão!"
 #ASKS_M_SHIP_ADV_SELECTING4,,
-#ASKS_M_SHIP_ADV_SELECTING1,Garreon!,
-#ASKS_A_ELF_BOW_ATTACK1,For the Elves!,
+#ASKS_M_SHIP_ADV_SELECTING1,Garreon!,Garreon!
+#ASKS_A_ELF_BOW_ATTACK1,For the Elves!,Pelos Elfos!
 #ASKS_A_ELF_BOW_ADV_ATTACK1,,
-#ASKS_A_ELF_BOW_ATTACK2,As you wish!,
+#ASKS_A_ELF_BOW_ATTACK2,As you wish!,Como você deseja!
 #ASKS_A_ELF_BOW_ADV_ATTACK2,,
-#ASKS_A_ELF_BOW_DEATH,No fun... at all...,
+#ASKS_A_ELF_BOW_DEATH,No fun... at all...,Nenhuma diversão... de jeito nenhum...
 #ASKS_A_ELF_BOW_ADV_DEATH,,
-#ASKS_A_ELF_BOW_SELECTING1,Elven archers!,
-#ASKS_A_ELF_BOW_SELECTING2,Do you need our service?,
+#ASKS_A_ELF_BOW_SELECTING1,Elven archers!,Arqueiros élficos!
+#ASKS_A_ELF_BOW_SELECTING2,Do you need our service?,Você precisa do nosso serviço?
 #ASKS_A_ELF_BOW_ADV_SELECTING2,,
-#ASKS_A_ELF_BOW_SELECTING3,Command us then.,
+#ASKS_A_ELF_BOW_SELECTING3,Command us then.,Comande-nos então.
 #ASKS_A_ELF_BOW_ADV_SELECTING3,,
-#ASKS_A_ELF_BOW_SELECTING4,Let's have some fun!,
+#ASKS_A_ELF_BOW_SELECTING4,Let's have some fun!,Vamos nos divertir um pouco!
 #ASKS_A_ELF_BOW_ADV_SELECTING4,,
 #ASKS_A_ELF_BOW_ADV_SELECTING1,,
-#ASKS_A_MINOTAUR_WAR_ATTACK1,You will be gored!,
+#ASKS_A_MINOTAUR_WAR_ATTACK1,You will be gored!,Você será chifrado!
 #ASKS_A_MINOTAUR_ADV_ATTACK1,,
-#ASKS_A_MINOTAUR_WAR_ATTACK2,[Roar],
+#ASKS_A_MINOTAUR_WAR_ATTACK2,[Roar],[Rugido]
 #ASKS_A_MINOTAUR_ADV_ATTACK2,,
-#ASKS_A_MINOTAUR_WAR_DEATH,It's… the... end…,
+#ASKS_A_MINOTAUR_WAR_DEATH,It's… the... end…,É… o... fim…
 #ASKS_A_MINOTAUR_ADV_DEATH,,
-#ASKS_A_MINOTAUR_WAR_SELECTING1,Minotaurs!,
-#ASKS_A_MINOTAUR_WAR_SELECTING2,[loud sniffing],
+#ASKS_A_MINOTAUR_WAR_SELECTING1,Minotaurs!,Minotauros!
+#ASKS_A_MINOTAUR_WAR_SELECTING2,[loud sniffing],[farejar alto]
 #ASKS_A_MINOTAUR_ADV_SELECTING2,,
-#ASKS_A_MINOTAUR_WAR_SELECTING3,Say it already!,
+#ASKS_A_MINOTAUR_WAR_SELECTING3,Say it already!,Diga logo!
 #ASKS_A_MINOTAUR_ADV_SELECTING3,,
-#ASKS_A_MINOTAUR_WAR_SELECTING4,"Did someone say ""bull""?",
+#ASKS_A_MINOTAUR_WAR_SELECTING4,"Did someone say ""bull""?","Alguém disse ""touro""?"
 #ASKS_A_MINOTAUR_ADV_SELECTING4,,
-#ASKS_A_MINOTAUR_ADV_SELECTING1,Black minotaurs!,
-#ASKS_A_DWARF_WAR_ATTACK1,Ho!,
+#ASKS_A_MINOTAUR_ADV_SELECTING1,Black minotaurs!,Minotauros negros!
+#ASKS_A_DWARF_WAR_ATTACK1,Ho!,Ho!
 #ASKS_A_DWARF_WAR_ADV_ATTACK1,,
-#ASKS_A_DWARF_WAR_ATTACK2,Ha! Have at them!,
+#ASKS_A_DWARF_WAR_ATTACK2,Ha! Have at them!,Ha! Peguem-nos!
 #ASKS_A_DWARF_WAR_ADV_ATTACK2,,
-#ASKS_A_DWARF_WAR_DEATH,[Grunting],
+#ASKS_A_DWARF_WAR_DEATH,[Grunting],[Grunhindo]
 #ASKS_A_DWARF_WAR_ADV_DEATH,,
-#ASKS_A_DWARF_WAR_SELECTING1,Dwarves!,
-#ASKS_A_DWARF_WAR_SELECTING2,To build or to bash?,
+#ASKS_A_DWARF_WAR_SELECTING1,Dwarves!,Anões!
+#ASKS_A_DWARF_WAR_SELECTING2,To build or to bash?,Para construir ou para bater?
 #ASKS_A_DWARF_WAR_ADV_SELECTING2,,
-#ASKS_A_DWARF_WAR_SELECTING3,Hammers ready!,
+#ASKS_A_DWARF_WAR_SELECTING3,Hammers ready!,Martelos prontos!
 #ASKS_A_DWARF_WAR_ADV_SELECTING3,,
-#ASKS_A_DWARF_WAR_SELECTING4,[Low questioning grunting],
+#ASKS_A_DWARF_WAR_SELECTING4,[Low questioning grunting],[Grunhido baixo interrogativo]
 #ASKS_A_DWARF_WAR_ADV_SELECTING4,,
-#ASKS_A_DWARF_WAR_ADV_SELECTING1,Overcomers!,
-#ASKS_A_HALBERDIER_ATTACK1,Get 'em!,
+#ASKS_A_DWARF_WAR_ADV_SELECTING1,Overcomers!,Vencedores!
+#ASKS_A_HALBERDIER_ATTACK1,Get 'em!,Pegue-os!
 #ASKS_A_HALBERDIER_ADV_ATTACK1,,
-#ASKS_A_HALBERDIER_ATTACK2,Halt! Who goes there?!,
+#ASKS_A_HALBERDIER_ATTACK2,Halt! Who goes there?!,Alto! Quem vai aí?!
 #ASKS_A_HALBERDIER_ADV_ATTACK2,,
-#ASKS_A_HALBERDIER_DEATH,That… wasn't in... the contract..,
+#ASKS_A_HALBERDIER_DEATH,That… wasn't in... the contract..,Isso… não estava... no contrato..
 #ASKS_A_HALBERDIER_ADV_DEATH,,
-#ASKS_A_HALBERDIER_SELECTING1,Halberdiers!,
-#ASKS_A_HALBERDIER_SELECTING2,Standing proud!,
+#ASKS_A_HALBERDIER_SELECTING1,Halberdiers!,Alabardeiros!
+#ASKS_A_HALBERDIER_SELECTING2,Standing proud!,De pé com orgulho!
 #ASKS_A_HALBERDIER_ADV_SELECTING2,,
-#ASKS_A_HALBERDIER_SELECTING3,Guardians of Hallberdhall!,
+#ASKS_A_HALBERDIER_SELECTING3,Guardians of Hallberdhall!,Guardiões de Alabarda!
 #ASKS_A_HALBERDIER_ADV_SELECTING3,,
-#ASKS_A_HALBERDIER_SELECTING4,Bearers of the halberd!,
+#ASKS_A_HALBERDIER_SELECTING4,Bearers of the halberd!,Portadores da alabarda!
 #ASKS_A_HALBERDIER_ADV_SELECTING4,,
-#ASKS_A_HALBERDIER_ADV_SELECTING1,Royal guards!,
-#ASKS_A_KNIGHT_DONKEY_ATTACK1,Chee-hawrge!,
-#ASKS_A_KNIGHT_DONKEY_ATTACK2,Forward!,
-#ASKS_A_KNIGHT_DONKEY_DEATH,I refuse to die…,
-#ASKS_A_KNIGHT_DONKEY_SELECTING1,Stubborn knights!,
-#ASKS_A_KNIGHT_DONKEY_SELECTING2,We will stand right here!,
-#ASKS_A_KNIGHT_DONKEY_SELECTING3,Cavalry!,
-#ASKS_A_KNIGHT_DONKEY_SELECTING4,Ardania's finest!,
-#ASKS_A_LIZARDMAN_BOW_ATTACK1,Hiss!,
-#ASKS_A_LIZARDMAN_BOW_ATTACK2,Aiiisss!,
-#ASKS_A_LIZARDMAN_BOW_DEATH,Coatlicue…,
-#ASKS_A_LIZARDMAN_BOW_SELECTING1,Sss-sss-sss-sss.,
-#ASKS_A_LIZARDMAN_BOW_SELECTING2,Ti-shah!,
-#ASKS_A_LIZARDMAN_BOW_SELECTING3,Lssah!,
-#ASKS_A_LIZARDMAN_BOW_SELECTING4,Vor-shih!,
-#ASKS_A_LIZARDMAN_SPEAR_ATTACK1,Aiiss ka-ta!,
-#ASKS_A_LIZARDMAN_SPEAR_ATTACK2,Astack!,
-#ASKS_A_LIZARDMAN_SPEAR_DEATH,Tzonte….,
-#ASKS_A_LIZARDMAN_SPEAR_SELECTING1,Koatl!,
-#ASKS_A_LIZARDMAN_SPEAR_SELECTING2,Corfiul.,
-#ASKS_A_LIZARDMAN_SPEAR_SELECTING3,Slisha.,
-#ASKS_A_LIZARDMAN_SPEAR_SELECTING4,Tilvok.,
-#ASKS_A_LIZARDMAN_SHAMAN_ATTACK1,Salu-KA!,
-#ASKS_A_LIZARDMAN_SHAMAN_ATTACK2,Aiiss Shar!,
-#ASKS_A_LIZARDMAN_SHAMAN_DEATH,Tzontemoc shah…,
-#ASKS_A_LIZARDMAN_SHAMAN_SELECTING1,Shak-rah-tal!,
-#ASKS_A_LIZARDMAN_SHAMAN_SELECTING2,Elusish!,
-#ASKS_A_LIZARDMAN_SHAMAN_SELECTING3,Katal!,
-#ASKS_A_LIZARDMAN_SHAMAN_SELECTING4,Lssahlotl!,
-#ASKS_LORD_IMP_ATTACK1,Ignis!,
-#ASKS_LORD_IMP_ATTACK2,Terror!,
-#ASKS_LORD_IMP_DEATH,Aaaah!,
-#ASKS_LORD_IMP_SELECTING1,Consul!,
-#ASKS_LORD_IMP_SELECTING2,Servus!,
-#ASKS_LORD_IMP_SELECTING3,Erus!,
-#ASKS_LORD_IMP_SELECTING4,Dominus!,
-#ASKS_LORD_BLADEMASTER_ATTACK1,Aaaar!,
-#ASKS_LORD_BLADEMASTER_ATTACK2,Crush!,
-#ASKS_LORD_BLADEMASTER_DEATH,"Oh, It's just a scra…",
-#ASKS_LORD_BLADEMASTER_SELECTING1,Blademaster!,
-#ASKS_LORD_BLADEMASTER_SELECTING2,I'm back!,
-#ASKS_LORD_BLADEMASTER_SELECTING3,Who calls?,
-#ASKS_LORD_BLADEMASTER_SELECTING4,Just name it!,
-#ASKS_U_GHOST_ATTACK1,Aa-a! [a ghost attacking the enemy],
-#ASKS_U_GHOST_ATTACK2,"Oooo-aaaaah! [yowling like a ghost, attacking the enemy]",
-#ASKS_U_GHOST_DEATH,A-a-a-a-a-a-h... [dying ghost],
-#ASKS_U_GHOST_SELECTING1,Ghosts!,
-#ASKS_U_GHOST_SELECTING2,Woooo! [like a ghost],
-#ASKS_U_GHOST_SELECTING3,[ringings of chains],
-#ASKS_U_GHOST_SELECTING4,[i-ia],
-#ASKS_U_ZOMBIE_ATTACK1,A-ar!,
-#ASKS_U_ZOMBIE_ATTACK2,[mindless growl],
-#ASKS_U_ZOMBIE_DEATH,I… baa…,
-#ASKS_U_ZOMBIE_SELECTING1,Zom…,
-#ASKS_U_ZOMBIE_SELECTING2,E-er.. Nam-na..,
-#ASKS_U_ZOMBIE_SELECTING3,[quiet roraring],
-#ASKS_U_ZOMBIE_SELECTING4,[E-eh?],
-#ASKS_U_VAMPIRE_ATTACK1,They will pay!,
+#ASKS_A_HALBERDIER_ADV_SELECTING1,Royal guards!,Guardas reais!
+#ASKS_A_KNIGHT_DONKEY_ATTACK1,Chee-hawrge!,Carregaaa!
+#ASKS_A_KNIGHT_DONKEY_ATTACK2,Forward!,Avante!
+#ASKS_A_KNIGHT_DONKEY_DEATH,I refuse to die…,Recuso-me a morrer…
+#ASKS_A_KNIGHT_DONKEY_SELECTING1,Stubborn knights!,Cavaleiros teimosos!
+#ASKS_A_KNIGHT_DONKEY_SELECTING2,We will stand right here!,Ficaremos bem aqui!
+#ASKS_A_KNIGHT_DONKEY_SELECTING3,Cavalry!,Cavalaria!
+#ASKS_A_KNIGHT_DONKEY_SELECTING4,Ardania's finest!,Os melhores de Ardania!
+#ASKS_A_LIZARDMAN_BOW_ATTACK1,Hiss!,Ssss!
+#ASKS_A_LIZARDMAN_BOW_ATTACK2,Aiiisss!,Aiiisss!
+#ASKS_A_LIZARDMAN_BOW_DEATH,Coatlicue…,Coatlicue…
+#ASKS_A_LIZARDMAN_BOW_SELECTING1,Sss-sss-sss-sss.,Sss-sss-sss-sss.
+#ASKS_A_LIZARDMAN_BOW_SELECTING2,Ti-shah!,Ti-shah!
+#ASKS_A_LIZARDMAN_BOW_SELECTING3,Lssah!,Lssah!
+#ASKS_A_LIZARDMAN_BOW_SELECTING4,Vor-shih!,Vor-shih!
+#ASKS_A_LIZARDMAN_SPEAR_ATTACK1,Aiiss ka-ta!,Aiiss ka-ta!
+#ASKS_A_LIZARDMAN_SPEAR_ATTACK2,Astack!,Astack!
+#ASKS_A_LIZARDMAN_SPEAR_DEATH,Tzonte….,Tzonte….
+#ASKS_A_LIZARDMAN_SPEAR_SELECTING1,Koatl!,Koatl!
+#ASKS_A_LIZARDMAN_SPEAR_SELECTING2,Corfiul.,Corfiul.
+#ASKS_A_LIZARDMAN_SPEAR_SELECTING3,Slisha.,Slisha.
+#ASKS_A_LIZARDMAN_SPEAR_SELECTING4,Tilvok.,Tilvok.
+#ASKS_A_LIZARDMAN_SHAMAN_ATTACK1,Salu-KA!,Salu-KA!
+#ASKS_A_LIZARDMAN_SHAMAN_ATTACK2,Aiiss Shar!,Aiiss Shar!
+#ASKS_A_LIZARDMAN_SHAMAN_DEATH,Tzontemoc shah…,Tzontemoc shah…
+#ASKS_A_LIZARDMAN_SHAMAN_SELECTING1,Shak-rah-tal!,Shak-rah-tal!
+#ASKS_A_LIZARDMAN_SHAMAN_SELECTING2,Elusish!,Elusish!
+#ASKS_A_LIZARDMAN_SHAMAN_SELECTING3,Katal!,Katal!
+#ASKS_A_LIZARDMAN_SHAMAN_SELECTING4,Lssahlotl!,Lssahlotl!
+#ASKS_LORD_IMP_ATTACK1,Ignis!,Ignis!
+#ASKS_LORD_IMP_ATTACK2,Terror!,Terror!
+#ASKS_LORD_IMP_DEATH,Aaaah!,Aaaah!
+#ASKS_LORD_IMP_SELECTING1,Consul!,Consul!
+#ASKS_LORD_IMP_SELECTING2,Servus!,Servus!
+#ASKS_LORD_IMP_SELECTING3,Erus!,Erus!
+#ASKS_LORD_IMP_SELECTING4,Dominus!,Dominus!
+#ASKS_LORD_BLADEMASTER_ATTACK1,Aaaar!,Aaaar!
+#ASKS_LORD_BLADEMASTER_ATTACK2,Crush!,Esmagar!
+#ASKS_LORD_BLADEMASTER_DEATH,"Oh, It's just a scra…","Ah, é só um arranh…"
+#ASKS_LORD_BLADEMASTER_SELECTING1,Blademaster!,Mestre de Lâminas!
+#ASKS_LORD_BLADEMASTER_SELECTING2,I'm back!,Voltei!
+#ASKS_LORD_BLADEMASTER_SELECTING3,Who calls?,Quem chama?
+#ASKS_LORD_BLADEMASTER_SELECTING4,Just name it!,É só dizer!
+#ASKS_U_GHOST_ATTACK1,Aa-a! [a ghost attacking the enemy],Aa-a! [um fantasma atacando o inimigo]
+#ASKS_U_GHOST_ATTACK2,"Oooo-aaaaah! [yowling like a ghost, attacking the enemy]","Oooo-aaaaah! [uivando como um fantasma, atacando o inimigo]"
+#ASKS_U_GHOST_DEATH,A-a-a-a-a-a-h... [dying ghost],A-a-a-a-a-a-h... [fantasma morrendo]
+#ASKS_U_GHOST_SELECTING1,Ghosts!,Fantasmas!
+#ASKS_U_GHOST_SELECTING2,Woooo! [like a ghost],Uuuuu! [como um fantasma]
+#ASKS_U_GHOST_SELECTING3,[ringings of chains],[tilintar de correntes]
+#ASKS_U_GHOST_SELECTING4,[i-ia],[i-ia]
+#ASKS_U_ZOMBIE_ATTACK1,A-ar!,A-ar!
+#ASKS_U_ZOMBIE_ATTACK2,[mindless growl],[rosnado sem mente]
+#ASKS_U_ZOMBIE_DEATH,I… baa…,Eu… baa…
+#ASKS_U_ZOMBIE_SELECTING1,Zom…,Zom…
+#ASKS_U_ZOMBIE_SELECTING2,E-er.. Nam-na..,E-er.. Nam-na..
+#ASKS_U_ZOMBIE_SELECTING3,[quiet roraring],[rugido baixo]
+#ASKS_U_ZOMBIE_SELECTING4,[E-eh?],[E-eh?]
+#ASKS_U_VAMPIRE_ATTACK1,They will pay!,Eles pagarão!
 #ASKS_U_VAMPIRE_ADV_ATTACK1,,
-#ASKS_U_VAMPIRE_ATTACK2,Let us begin!,
+#ASKS_U_VAMPIRE_ATTACK2,Let us begin!,Comecemos!
 #ASKS_U_VAMPIRE_ADV_ATTACK2,,
-#ASKS_U_VAMPIRE_DEATH,[sound of quick paper burning],
+#ASKS_U_VAMPIRE_DEATH,[sound of quick paper burning],[som de papel queimando rapidamente]
 #ASKS_U_VAMPIRE_ADV_DEATH,,
-#ASKS_U_VAMPIRE_SELECTING1,Vampires.,
-#ASKS_U_VAMPIRE_SELECTING2,Lords of Night.,
+#ASKS_U_VAMPIRE_SELECTING1,Vampires.,Vampiros.
+#ASKS_U_VAMPIRE_SELECTING2,Lords of Night.,Senhores da Noite.
 #ASKS_U_VAMPIRE_ADV_SELECTING2,,
-#ASKS_U_VAMPIRE_SELECTING3,Your faithul…,
+#ASKS_U_VAMPIRE_SELECTING3,Your faithul…,Seu fiel…
 #ASKS_U_VAMPIRE_ADV_SELECTING3,,
-#ASKS_U_VAMPIRE_SELECTING4,It's time to pay…,
+#ASKS_U_VAMPIRE_SELECTING4,It's time to pay…,Está na hora de pagar…
 #ASKS_U_VAMPIRE_ADV_SELECTING4,,
-#ASKS_U_VAMPIRE_ADV_SELECTING1,Elders.,
+#ASKS_U_VAMPIRE_ADV_SELECTING1,Elders.,Anciãos.
 #ASKS_U_BOMBER_ATTACK1,,
 #ASKS_U_BOMBER_ADV_ATTACK1,,
-#ASKS_U_BOMBER_ATTACK2,Fire when ready!,
+#ASKS_U_BOMBER_ATTACK2,Fire when ready!,Fogo quando estiver pronto!
 #ASKS_U_BOMBER_ADV_ATTACK2,,
-#ASKS_U_BOMBER_DEATH,Look out below!,
+#ASKS_U_BOMBER_DEATH,Look out below!,Abaixo!
 #ASKS_U_BOMBER_ADV_DEATH,,
-#ASKS_U_BOMBER_SELECTING1,Flying galleus!,
-#ASKS_U_BOMBER_SELECTING2,Fly like the wind!,
+#ASKS_U_BOMBER_SELECTING1,Flying galleus!,Galeão voador!
+#ASKS_U_BOMBER_SELECTING2,Fly like the wind!,Voe como o vento!
 #ASKS_U_BOMBER_ADV_SELECTING2,,
 #ASKS_U_BOMBER_SELECTING3,,
 #ASKS_U_BOMBER_ADV_SELECTING3,,
 #ASKS_U_BOMBER_SELECTING4,,
 #ASKS_U_BOMBER_ADV_SELECTING4,,
-#ASKS_U_BOMBER_ADV_SELECTING1,Galleus of the Sky!,
-#ASKS_U_DRAGON_BONE_TWOHEAD_ATTACK1,Ar-har!,
+#ASKS_U_BOMBER_ADV_SELECTING1,Galleus of the Sky!,Galeão do Céu!
+#ASKS_U_DRAGON_BONE_TWOHEAD_ATTACK1,Ar-har!,Ar-har!
 #ASKS_U_DRAGON_BONE_TWOHEAD_ADV_ATTACK1,,
 #ASKS_U_DRAGON_BONE_TWOHEAD_ATTACK2,,
 #ASKS_U_DRAGON_BONE_TWOHEAD_ADV_ATTACK2,,
-#ASKS_U_DRAGON_BONE_TWOHEAD_DEATH,Sat kharu-u…,
+#ASKS_U_DRAGON_BONE_TWOHEAD_DEATH,Sat kharu-u…,Sat kharu-u…
 #ASKS_U_DRAGON_BONE_TWOHEAD_ADV_DEATH,,
-#ASKS_U_DRAGON_BONE_TWOHEAD_SELECTING1,Vandrahii!,
-#ASKS_U_DRAGON_BONE_TWOHEAD_SELECTING2,Shala har ta!,
+#ASKS_U_DRAGON_BONE_TWOHEAD_SELECTING1,Vandrahii!,Vandrahii!
+#ASKS_U_DRAGON_BONE_TWOHEAD_SELECTING2,Shala har ta!,Shala har ta!
 #ASKS_U_DRAGON_BONE_TWOHEAD_ADV_SELECTING2,,
-#ASKS_U_DRAGON_BONE_TWOHEAD_SELECTING3,Hai-rshin…,
+#ASKS_U_DRAGON_BONE_TWOHEAD_SELECTING3,Hai-rshin…,Hai-rshin…
 #ASKS_U_DRAGON_BONE_TWOHEAD_ADV_SELECTING3,,
-#ASKS_U_DRAGON_BONE_TWOHEAD_SELECTING4,"Dohar, mortal!",
+#ASKS_U_DRAGON_BONE_TWOHEAD_SELECTING4,"Dohar, mortal!","Dohar, mortal!"
 #ASKS_U_DRAGON_BONE_TWOHEAD_ADV_SELECTING4,,
-#ASKS_U_DRAGON_BONE_TWOHEAD_ADV_SELECTING1,Sa-vandrahii!,
-#ASKS_U_KROLM_CHOSEN_ATTACK1,Krooolm!,
+#ASKS_U_DRAGON_BONE_TWOHEAD_ADV_SELECTING1,Sa-vandrahii!,Sa-vandrahii!
+#ASKS_U_KROLM_CHOSEN_ATTACK1,Krooolm!,Krooolm!
 #ASKS_U_KROLM_CHOSEN_ADV_ATTACK1,,
-#ASKS_U_KROLM_CHOSEN_ATTACK2,Catch this!,
+#ASKS_U_KROLM_CHOSEN_ATTACK2,Catch this!,Pegue isso!
 #ASKS_U_KROLM_CHOSEN_ADV_ATTACK2,,
-#ASKS_U_KROLM_CHOSEN_DEATH,To Krolmhall…,
+#ASKS_U_KROLM_CHOSEN_DEATH,To Krolmhall…,Para Krolmhall…
 #ASKS_U_KROLM_CHOSEN_ADV_DEATH,,
-#ASKS_U_KROLM_CHOSEN_SELECTING1,Krolm's housecarls!,
-#ASKS_U_KROLM_CHOSEN_SELECTING2,Krolm! Krolm! Krolm!,
+#ASKS_U_KROLM_CHOSEN_SELECTING1,Krolm's housecarls!,Housecarls de Krolm!
+#ASKS_U_KROLM_CHOSEN_SELECTING2,Krolm! Krolm! Krolm!,Krolm! Krolm! Krolm!
 #ASKS_U_KROLM_CHOSEN_ADV_SELECTING2,,
-#ASKS_U_KROLM_CHOSEN_SELECTING3,[knocking of axe handles],
+#ASKS_U_KROLM_CHOSEN_SELECTING3,[knocking of axe handles],[batidas de cabos de machado]
 #ASKS_U_KROLM_CHOSEN_ADV_SELECTING3,,
-#ASKS_U_KROLM_CHOSEN_SELECTING4,The battle calls!,
+#ASKS_U_KROLM_CHOSEN_SELECTING4,The battle calls!,A batalha chama!
 #ASKS_U_KROLM_CHOSEN_ADV_SELECTING4,,
-#ASKS_U_KROLM_CHOSEN_ADV_SELECTING1,Krolm's jarls!,
-#ASKS_U_LICH_ATTACK1,It shall die.,
+#ASKS_U_KROLM_CHOSEN_ADV_SELECTING1,Krolm's jarls!,Jarls de Krolm!
+#ASKS_U_LICH_ATTACK1,It shall die.,Ele morrerá.
 #ASKS_U_LICH_ADV_ATTACK1,,
-#ASKS_U_LICH_ATTACK2,By Fandall’s bones!,
+#ASKS_U_LICH_ATTACK2,By Fandall’s bones!,Pelos ossos de Fandall!
 #ASKS_U_LICH_ADV_ATTACK2,,
-#ASKS_U_LICH_DEATH,I speak with Death once more…,
+#ASKS_U_LICH_DEATH,I speak with Death once more…,Falo com a Morte mais uma vez…
 #ASKS_U_LICH_ADV_DEATH,,
-#ASKS_U_LICH_SELECTING1,Liches!,
-#ASKS_U_LICH_SELECTING2,We listen.,
+#ASKS_U_LICH_SELECTING1,Liches!,Liches!
+#ASKS_U_LICH_SELECTING2,We listen.,Nós ouvimos.
 #ASKS_U_LICH_ADV_SELECTING2,,
 #ASKS_U_LICH_SELECTING3,,
 #ASKS_U_LICH_ADV_SELECTING3,,
-#ASKS_U_LICH_SELECTING4,Think. Then ask.,
+#ASKS_U_LICH_SELECTING4,Think. Then ask.,Pense. Então pergunte.
 #ASKS_U_LICH_ADV_SELECTING4,,
-#ASKS_U_LICH_ADV_SELECTING1,Those who were before…,
-#ASKS_U_DEAD_PALADIN_GIRL_ATTACK1,To Death!,
+#ASKS_U_LICH_ADV_SELECTING1,Those who were before…,Aqueles que vieram antes…
+#ASKS_U_DEAD_PALADIN_GIRL_ATTACK1,To Death!,Para a Morte!
 #ASKS_U_DEAD_PALADIN_GIRL_ADV_ATTACK1,,
 #ASKS_U_DEAD_PALADIN_GIRL_ATTACK2,,
 #ASKS_U_DEAD_PALADIN_GIRL_ADV_ATTACK2,,
-#ASKS_U_DEAD_PALADIN_GIRL_DEATH,My vengeance will live on!,
+#ASKS_U_DEAD_PALADIN_GIRL_DEATH,My vengeance will live on!,Minha vingança viverá!
 #ASKS_U_DEAD_PALADIN_GIRL_ADV_DEATH,,
 #ASKS_U_DEAD_PALADIN_GIRL_SELECTING1,,
-#ASKS_U_DEAD_PALADIN_GIRL_SELECTING2,Vengeance!,
+#ASKS_U_DEAD_PALADIN_GIRL_SELECTING2,Vengeance!,Vingança!
 #ASKS_U_DEAD_PALADIN_GIRL_ADV_SELECTING2,,
-#ASKS_U_DEAD_PALADIN_GIRL_SELECTING3,No mercy! No remorse!,
+#ASKS_U_DEAD_PALADIN_GIRL_SELECTING3,No mercy! No remorse!,Sem misericórdia! Sem remorso!
 #ASKS_U_DEAD_PALADIN_GIRL_ADV_SELECTING3,,
-#ASKS_U_DEAD_PALADIN_GIRL_SELECTING4,We bring justice!,
+#ASKS_U_DEAD_PALADIN_GIRL_SELECTING4,We bring justice!,Trazemos a justiça!
 #ASKS_U_DEAD_PALADIN_GIRL_ADV_SELECTING4,,
 #ASKS_U_DEAD_PALADIN_GIRL_ADV_SELECTING1,,
-#ASKS_U_ADEPT_ATTACK1,Ka!,
+#ASKS_U_ADEPT_ATTACK1,Ka!,Ka!
 #ASKS_U_ADEPT_ADV_ATTACK1,,
-#ASKS_U_ADEPT_ATTACK2,[sound like clappings of long sleeves in Hong Kong kunfu movies],
+#ASKS_U_ADEPT_ATTACK2,[sound like clappings of long sleeves in Hong Kong kunfu movies],[som como palmas de mangas longas em filmes de kung fu de Hong Kong]
 #ASKS_U_ADEPT_ADV_ATTACK2,,
-#ASKS_U_ADEPT_DEATH,It is time…,
+#ASKS_U_ADEPT_DEATH,It is time…,É hora…
 #ASKS_U_ADEPT_ADV_DEATH,,
-#ASKS_U_ADEPT_SELECTING1,Adepts!,
-#ASKS_U_ADEPT_SELECTING2,Inner peace...,
+#ASKS_U_ADEPT_SELECTING1,Adepts!,Adeptos!
+#ASKS_U_ADEPT_SELECTING2,Inner peace...,Paz interior...
 #ASKS_U_ADEPT_ADV_SELECTING2,,
-#ASKS_U_ADEPT_SELECTING3,Drain your cups.,
+#ASKS_U_ADEPT_SELECTING3,Drain your cups.,Esvazie suas copas.
 #ASKS_U_ADEPT_ADV_SELECTING3,,
-#ASKS_U_ADEPT_SELECTING4,We are ready.,
+#ASKS_U_ADEPT_SELECTING4,We are ready.,Estamos prontos.
 #ASKS_U_ADEPT_ADV_SELECTING4,,
-#ASKS_U_ADEPT_ADV_SELECTING1,Masters!,
+#ASKS_U_ADEPT_ADV_SELECTING1,Masters!,Mestres!
 #ASKS_U_SHIP_WAR_ATTACK1,,
-#ASKS_U_SHIP_WAR_ATTACK2,Fire at will!,
+#ASKS_U_SHIP_WAR_ATTACK2,Fire at will!,Fogo à vontade!
 #ASKS_U_SHIP_WAR_DEATH,,
-#ASKS_U_SHIP_WAR_SELECTING1,Caravellus!,
-#ASKS_U_SHIP_WAR_SELECTING2,"Aye, captain!",
-#ASKS_U_SHIP_WAR_SELECTING3,Full sails!,
-#ASKS_U_SHIP_WAR_SELECTING4,"Your orders, sir?",
+#ASKS_U_SHIP_WAR_SELECTING1,Caravellus!,Caravelus!
+#ASKS_U_SHIP_WAR_SELECTING2,"Aye, captain!","Sim, capitão!"
+#ASKS_U_SHIP_WAR_SELECTING3,Full sails!,Velas cheias!
+#ASKS_U_SHIP_WAR_SELECTING4,"Your orders, sir?","Suas ordens, senhor?"
 #ARCH_HIGHLANDER_NAME,The Highlander,O Montanhês
 #ARCH_HIGHLANDER_DESC,Win the game by defeating all other Great Mages.,Vença o jogo derrotando todos os outros Grandes Magos.
 #ARCH_ARCHON_NAME,Archon,Arconte
@@ -3977,17 +3990,17 @@ By defeating the avatar of a god, he was rewarded by its domain and gained its p
 #UICOUNT7,VII,
 #UICOUNT8,VIII,
 #UICOUNT9,IX,
-#STATUS_PARALIZED,Stunned,
-#STATUS_PALADIN,Paladin,
-#STATUS_DONKEY,Donkey cavalry,
-#STATUS_HITANDRUN,Hit and run,
-#STATUS_FLEET,Fleet of foot,
-#STATUS_AVATAR,Avatar,
-#STATUS_WEAKENED,Weakened,
-#STATUS_BLESSED,Blessed,
-#STATUS_BLIND,Blinded,
+#STATUS_PARALIZED,Stunned,Atordoado
+#STATUS_PALADIN,Paladin,Paladino
+#STATUS_DONKEY,Donkey cavalry,Cavalaria de burros
+#STATUS_HITANDRUN,Hit and run,Bater e correr
+#STATUS_FLEET,Fleet of foot,Pé rápido
+#STATUS_AVATAR,Avatar,Avatar
+#STATUS_WEAKENED,Weakened,Enfraquecido
+#STATUS_BLESSED,Blessed,Abençoado
+#STATUS_BLIND,Blinded,Cegado
 #STATUS_DROUGHT,,
-#STATUS_SHIELDED,Shielded,
+#STATUS_SHIELDED,Shielded,Protegido
 #PERK_PALADIN,,
 #PERK_PALADIN_DESC,perk_paladin_desc,
 #PERK_DONKEY,Donkey Cavalry,Cavalaria de Burros
@@ -4205,7 +4218,7 @@ By defeating the avatar of a god, he was rewarded by its domain and gained its p
 #UICITYPREV_HINT,Previous city,Cidade anterior
 #UICITYRENAME_HINT,Rename the city,Renomear a cidade
 #UICITYDESTROY_HINT,Destroy the city,Destruir a cidade
-#UMODIFYCASTINGTIME,Casting speed:,
+#UMODIFYCASTINGTIME,Casting speed:,Velocidade de conjuração:
 #UIRESSURECT,Resurrect,Ressuscitar
 #UIRESSURECTLIST_TITLE,Choose a unit to resurrect,Escolha uma unidade para ressuscitar
 #UIRESSURECTLISTEMPTY,Resurrect list is empty,A lista de ressurreição está vazia
@@ -4311,7 +4324,7 @@ By defeating the avatar of a god, he was rewarded by its domain and gained its p
 #UNIT_LORD_BLADEMASTER_DESC,lord_blademaster,
 #UNIT_LORD_BLADEMASTER_TEXT,"""Schwarz the Terminator became High Blademaster because nobody ever dared to answer his simple question: 'I'll be the boss. Any questions?'"" (From ""The Overall Description of Everything"" by Master Alfus Bumblegate)","""Schwarz, o Exterminador, se tornou Alto Mestre de Lâminas porque ninguém jamais ousou responder à sua simples pergunta: 'Serei o chefe. Alguma pergunta?'"" (De ""A Descrição Geral de Tudo"", do Mestre Alfus Bumblegate)"
 #UIOPTIONSSHOWTUTORIAL,Show tutorial,Mostrar tutorial
-#STATUS_FEAR,Enemies always retreat after fights,
+#STATUS_FEAR,Enemies always retreat after fights,Inimigos sempre recuam após lutas
 #UIONGOINCONSTRUCTION,Construction is already in progress,A construção já está em andamento
 #UINOPOPULATION,There is insufficient population,População insuficiente
 #UINOPLACE,There are no free construction sites for new buildings,Não há locais livres de construção para novos edifícios
@@ -4320,23 +4333,23 @@ By defeating the avatar of a god, he was rewarded by its domain and gained its p
 #UIENTERPORTAL,Do you want to send the unit into the portal?,Deseja enviar a unidade para o portal?
 #MAGE_F_LIZARD_QUEEN,Malinalxochi,Malinalxochi
 #MAGE_F_LIZARD_QUEEN_DESC,"""The wizard queen of Koatls is highly praised for her cruelty, and her power over her reptile kin. Some even believe her to be a goddess, although this point of view is fiercely debated by the Conclave of High Priests. The most outspoken have even demanded a vote to banish all Koatls from Ardania, but as the Koatls and their queen are still here, the measure can be considered a failure. And the power of Malinalxochi herself was in no small part responsible for this."" (From ""The Overall Description of Everything"" by Master Alfus Bumblegate)","""A rainha maga dos Koatls é muito elogiada por sua crueldade, e seu poder sobre seus parentes répteis. Alguns até acreditam que ela seja uma deusa, embora esse ponto de vista seja ferozmente debatido pelo Conclave dos Altos Sacerdotes. Os mais eloquentes chegaram até a exigir uma votação para banir todos os Koatls de Ardania, mas como os Koatls e sua rainha ainda estão aqui, a medida pode ser considerada um fracasso. E o poder da própria Malinalxochi foi em grande parte responsável por isso."" (De ""A Descrição Geral de Tudo"", do Mestre Alfus Bumblegate)"
-#ASKS_F_LIZARD_QUEEN_START,You know that I have come here to rule!,
-#ASKS_F_LIZARD_QUEEN_HAPPY,Good!,
-#ASKS_F_LIZARD_QUEEN_NORMAL,Now you may leave!,
-#ASKS_F_LIZARD_QUEEN_FURY,You dare to anger me?,
-#ASKS_F_LIZARD_QUEEN_WAR,Vislipuzli will guide my knife to your heart!,
-#ASKS_F_LIZARD_QUEEN_PEACE,Atlatonin has blessed us!,
-#ASKS_F_LIZARD_QUEEN_FORCED_PEACE,"I bend not before you, but before the wishes of Ehecatl!",
-#ASKS_F_LIZARD_QUEEN_TALKS,I will speak to you!,
-#ASKS_F_LIZARD_QUEEN_TALKS_ASKED,You may speak to me…,
+#ASKS_F_LIZARD_QUEEN_START,You know that I have come here to rule!,Você sabe que eu vim aqui para governar!
+#ASKS_F_LIZARD_QUEEN_HAPPY,Good!,Bom!
+#ASKS_F_LIZARD_QUEEN_NORMAL,Now you may leave!,Agora você pode sair!
+#ASKS_F_LIZARD_QUEEN_FURY,You dare to anger me?,Você ousa me irritar?
+#ASKS_F_LIZARD_QUEEN_WAR,Vislipuzli will guide my knife to your heart!,Vislipuzli guiará minha faca ao seu coração!
+#ASKS_F_LIZARD_QUEEN_PEACE,Atlatonin has blessed us!,Atlatonin nos abençoou!
+#ASKS_F_LIZARD_QUEEN_FORCED_PEACE,"I bend not before you, but before the wishes of Ehecatl!","Não me curvo diante de você, mas diante dos desejos de Ehecatl!"
+#ASKS_F_LIZARD_QUEEN_TALKS,I will speak to you!,Falarei com você!
+#ASKS_F_LIZARD_QUEEN_TALKS_ASKED,You may speak to me…,Você pode falar comigo…
 #UINEWSAVATAR_HINT,enters the realm of Ardania to show the full might of its wrath to,entra no reino de Ardania para mostrar todo o poder de sua fúria a
 #UITOCAPITAL_HINT,View your capital city,Ver sua cidade capital
 #SP_ARC_FR_MAGIC_BOOST,Agile Mind,Mente Ágil
 #SP_ARC_FR_MAGIC_BOOST_DESC,Reduces the spell casting time of a Great Mage.,Reduz o tempo de conjuração de um Grande Mago.
 #PERK_FR_MAGIC_BOOST,,
 #PERK_FR_MAGIC_BOOST_DESC,perk_fr_magic_boost_desc,
-#NEIGHBOURFRIENDUNIT,Effect is applied to all neighboring friendly units,
-#NEIGHBOURENEMYUNIT,Effect is applied to all neighboring enemy units,
+#NEIGHBOURFRIENDUNIT,Effect is applied to all neighboring friendly units,O efeito é aplicado a todas as unidades aliadas vizinhas
+#NEIGHBOURENEMYUNIT,Effect is applied to all neighboring enemy units,O efeito é aplicado a todas as unidades inimigas vizinhas
 #UIBALANCEOTHERCITY,Other cities,Outras cidades
 #UIDESTROYTARGETBUILD,Destroy unfortified target building.,Destrói o edifício alvo sem fortificação.
 #UIBUILDONRESOURCE,can be built on,pode ser construído sobre
@@ -4359,20 +4372,20 @@ By defeating the avatar of a god, he was rewarded by its domain and gained its p
 #UITOCITY,To the city,Para a cidade
 #UIRECRUITINGINFOTEXT,A new unit is available!,Uma nova unidade está disponível!
 #HATRED,,
-#FINISHER,Bonus to attack on weakened units,
-#ASKS_F_AGRELA_PRIESTESS_OFFENSE,Priestess - You must be more careful with area spells.,
-#ASKS_F_WIZARD_OFFENSE,Wizard - You must be more careful with area spells.,
-#ASKS_F_ICE_MAGE_OFFENSE,Ice Mage - You must be more careful with area spells.,
-#ASKS_F_CLOWN_OFFENSE,Clown - You must be more careful with area spells.,
-#ASKS_F_GHOST_OFFENSE,Ghost - You must be more careful with area spells.,
-#ASKS_F_KRYPTA_PRIESTESS_OFFENSE,Krypta - You must be more careful with area spells.,
-#ASKS_F_RAT_OFFENSE,Rat - You must be more careful with area spells.,
-#ASKS_F_DOG_OFFENSE,Dog - You must be more careful with area spells.,
-#ASKS_F_LICH_OFFENSE,Lich - You must be more careful with area spells.,
-#ASKS_F_DEATH_KNIGHT_OFFENSE,Death knight - You must be more careful with area spells.,
-#ASKS_F_SHAMAN_OFFENSE,Shaman - You must be more careful with area spells.,
-#ASKS_F_DRAGON_OFFENSE,Dragon - You must be more careful with area spells.,
-#ASKS_F_LIZARD_QUEEN_OFFENSE,Lizard Queen - You must be more careful with area spells.,
+#FINISHER,Bonus to attack on weakened units,Bônus de ataque em unidades enfraquecidas
+#ASKS_F_AGRELA_PRIESTESS_OFFENSE,Priestess - You must be more careful with area spells.,Sacerdotisa - Você deve ter mais cuidado com magias de área.
+#ASKS_F_WIZARD_OFFENSE,Wizard - You must be more careful with area spells.,Mago - Você deve ter mais cuidado com magias de área.
+#ASKS_F_ICE_MAGE_OFFENSE,Ice Mage - You must be more careful with area spells.,Mago do Gelo - Você deve ter mais cuidado com magias de área.
+#ASKS_F_CLOWN_OFFENSE,Clown - You must be more careful with area spells.,Palhaço - Você deve ter mais cuidado com magias de área.
+#ASKS_F_GHOST_OFFENSE,Ghost - You must be more careful with area spells.,Fantasma - Você deve ter mais cuidado com magias de área.
+#ASKS_F_KRYPTA_PRIESTESS_OFFENSE,Krypta - You must be more careful with area spells.,Krypta - Você deve ter mais cuidado com magias de área.
+#ASKS_F_RAT_OFFENSE,Rat - You must be more careful with area spells.,Rato - Você deve ter mais cuidado com magias de área.
+#ASKS_F_DOG_OFFENSE,Dog - You must be more careful with area spells.,Cão - Você deve ter mais cuidado com magias de área.
+#ASKS_F_LICH_OFFENSE,Lich - You must be more careful with area spells.,Lich - Você deve ter mais cuidado com magias de área.
+#ASKS_F_DEATH_KNIGHT_OFFENSE,Death knight - You must be more careful with area spells.,Cavaleiro da Morte - Você deve ter mais cuidado com magias de área.
+#ASKS_F_SHAMAN_OFFENSE,Shaman - You must be more careful with area spells.,Xamã - Você deve ter mais cuidado com magias de área.
+#ASKS_F_DRAGON_OFFENSE,Dragon - You must be more careful with area spells.,Dragão - Você deve ter mais cuidado com magias de área.
+#ASKS_F_LIZARD_QUEEN_OFFENSE,Lizard Queen - You must be more careful with area spells.,Rainha Lagarto - Você deve ter mais cuidado com magias de área.
 #UIMAGEOFFENSE,You should be more careful with area spells!,Você deveria ter mais cuidado com magias de área!
 #UICANCELTASKTEXT,Cancel current task - LMB,Cancelar tarefa atual - Botão esquerdo
 #UISPELLCOMBO,Spell combo!,Combo de magias!
@@ -4381,8 +4394,8 @@ By defeating the avatar of a god, he was rewarded by its domain and gained its p
 #UILINKWARLOCK,Game website,Site do jogo
 #UILINKFACEBOOK,Facebook,Facebook
 #UILINKTWITTER,Twitter,Twitter
-#REL_C_BORDERS,Border tensions,
-#REL_C_BORDERSNERVOUSNESS,Military threat,
+#REL_C_BORDERS,Border tensions,Tensões de fronteira
+#REL_C_BORDERSNERVOUSNESS,Military threat,Ameaça militar
 #PERK_FAVOUR_AGRELA,The Gift of Life,O Dom da Vida
 #PERK_FAVOUR_AGRELA_DESC,perk_favour_agrela,
 #PERK_FAVOUR_DAUROS,The Gift of Order,O Dom da Ordem
@@ -4420,7 +4433,7 @@ By defeating the avatar of a god, he was rewarded by its domain and gained its p
 #UIVICTORYHOLYGROUND,Capture 50% of Holy Grounds,Capturar 50% das Terras Sagradas
 #UICLICKMERESEARCHCOMPLETE,Research complete,Pesquisa concluída
 #UINEWSRESEARCHCOMPLETE_HINT,A new spell has been researched!,Uma nova magia foi pesquisada!
-#AOE_INV_RING,all hexes around the attacker,
+#AOE_INV_RING,all hexes around the attacker,todos os hexágonos ao redor do atacante
 #UITELEPORTSELF,Self Teleport,Teleporte de Si Mesmo
 #UITELEPORTFRIEND,Teleports a friendly unit,Teleporta uma unidade aliada
 #UITELEPORTENEMY,Teleports an enemy unit to the caster,Teleporta uma unidade inimiga para o conjurador
@@ -4434,17 +4447,17 @@ By defeating the avatar of a god, he was rewarded by its domain and gained its p
 #UIRESETPOINTS_HINT,Reset improvements of a Great mage,Redefinir melhorias de um Grande Mago
 #UICOUNT,Amount,Quantidade
 #UIEFFECT,Effect,Efeito
-#EFFECT_RAISE_DEAD,Resurrects a destroyed unit as a friendly unit,
-#DISPEL_RANDOM_BAD,removes one curse,
-#DISPEL_ALL,removes all enchantments,
-#DISPEL_ALL_BAD,removes all curses,
-#DISPEL_COUNTER,cancels the spell cast,
+#EFFECT_RAISE_DEAD,Resurrects a destroyed unit as a friendly unit,Ressuscita uma unidade destruída como unidade aliada
+#DISPEL_RANDOM_BAD,removes one curse,remove uma maldição
+#DISPEL_ALL,removes all enchantments,remove todos os encantamentos
+#DISPEL_ALL_BAD,removes all curses,remove todas as maldições
+#DISPEL_COUNTER,cancels the spell cast,cancela a magia conjurada
 #UIDONTREMOVEBUILDPREREQUNIT,The building cannot be demolished -- it is required for a unit being hired,O edifício não pode ser demolido -- ele é necessário para uma unidade sendo recrutada
 #UIDONTREMOVEBUILDPREREQBUILDS,The building cannot be demolished -- it is required for other buildings:,O edifício não pode ser demolido -- ele é necessário para outros edifícios:
 #UIRIGHTCLICKTODESTROYBUILD,Right-click on the banner to demolish the building,Clique direito no estandarte para demolir o edifício
 #UICONFIRMDESTROYBUILD,Are you sure you want to demolish the building? The city's population will be reduced by:,Tem certeza de que deseja demolir o edifício? A população da cidade será reduzida em:
-#REL_C_FIRSTIMPRESSION,First impression,
-#REL_C_CONSTANT,Attitude to colleagues,
+#REL_C_FIRSTIMPRESSION,First impression,Primeira impressão
+#REL_C_CONSTANT,Attitude to colleagues,Atitude com colegas
 #ACT_GOBLIN_BOW_AOE_SHOT,Sniper Shot,Tiro de Franco-Atirador
 #ACT_GOBLIN_BOW_AOE_SHOT_DESC,Inflicts Ranged damage to all enemy units in range.,Causa dano à distância a todas as unidades inimigas no alcance.
 #ACT_WARRIOR_SHIELD_BASH,Shield Bash,Pancada com Escudo
@@ -4994,7 +5007,7 @@ Causa dano elemental e desacelera todas as unidades inimigas nas proximidades do
 #ASKS_LORD_GOBLIN_BOW_DEATH,,
 #ASKS_LORD_GOBLIN_BOW_SELECTING1,Wa?,
 #ASKS_LORD_GOBLIN_BOW_SELECTING2,,
-#ASKS_LORD_GOBLIN_BOW_SELECTING3,[whistles lispingly],
+#ASKS_LORD_GOBLIN_BOW_SELECTING3,[whistles lispingly],[assobia ceceando]
 #ASKS_LORD_GOBLIN_BOW_SELECTING4,,
 #ASKS_LORD_PALADIN_SPIRIT_ATTACK1,In nomen regum!,
 #ASKS_LORD_PALADIN_SPIRIT_ATTACK2,Ardania!,
@@ -5004,14 +5017,14 @@ Causa dano elemental e desacelera todas as unidades inimigas nas proximidades do
 #ASKS_LORD_PALADIN_SPIRIT_SELECTING3,Regere et tueri!,
 #ASKS_LORD_PALADIN_SPIRIT_SELECTING4,Non haesitavit!,
 #ASKS_LORD_BARLOG_ATTACK1,Agzar!,
-#ASKS_LORD_BARLOG_ATTACK2,[Demonic roar],
-#ASKS_LORD_BARLOG_DEATH,[Demonic laugh],
+#ASKS_LORD_BARLOG_ATTACK2,[Demonic roar],[Rugido demoníaco]
+#ASKS_LORD_BARLOG_DEATH,[Demonic laugh],[Risada demoníaca]
 #ASKS_LORD_BARLOG_SELECTING1,Dazul Maldar!,
 #ASKS_LORD_BARLOG_SELECTING2,"Daranzar lag ""Hazol Malguz""?",
 #ASKS_LORD_BARLOG_SELECTING3,Agzar dhaz tgol!,
 #ASKS_LORD_BARLOG_SELECTING4,Tgo har Dazur!,
 #ASKS_LORD_WEREWOLF_DRAGON_ATTACK1,Grind Dinok!,
-#ASKS_LORD_WEREWOLF_DRAGON_ATTACK2,[dragon-wolf roar],
+#ASKS_LORD_WEREWOLF_DRAGON_ATTACK2,[dragon-wolf roar],[rugido de dragão-lobo]
 #ASKS_LORD_WEREWOLF_DRAGON_DEATH,Zu'u Los Dir…,
 #ASKS_LORD_WEREWOLF_DRAGON_SELECTING1,Do Torvega,
 #ASKS_LORD_WEREWOLF_DRAGON_SELECTING2,Zulaan Ahrk Sizaan!,
@@ -5028,10 +5041,10 @@ Causa dano elemental e desacelera todas as unidades inimigas nas proximidades do
 #ASKS_LORD_WIZARD_ATTACK2,Ire-e-e-e!!!,
 #ASKS_LORD_WIZARD_DEATH,A-a-a-ah…,
 #ASKS_LORD_WIZARD_SELECTING1,A?,
-#ASKS_LORD_WIZARD_SELECTING2,[anger inhalation] - Mhm [short exhalation],
+#ASKS_LORD_WIZARD_SELECTING2,[anger inhalation] - Mhm [short exhalation],[inalação de raiva] - Mhm [exalação curta]
 #ASKS_LORD_WIZARD_SELECTING3,Pa-pa pa-ra pa-pap!,
-#ASKS_LORD_WIZARD_SELECTING4,La-la-la (mumbling),
-#ASKS_LORD_RABBIT_ATTACK1,placeholder text,
+#ASKS_LORD_WIZARD_SELECTING4,La-la-la (mumbling),La-la-la (murmurando)
+#ASKS_LORD_RABBIT_ATTACK1,placeholder text,texto provisório
 #ASKS_LORD_RABBIT_ATTACK2,,
 #ASKS_LORD_RABBIT_DEATH,,
 #ASKS_LORD_RABBIT_SELECTING1,,
@@ -5052,13 +5065,13 @@ Causa dano elemental e desacelera todas as unidades inimigas nas proximidades do
 #ASKS_LORD_SKELETON_SELECTING2,,
 #ASKS_LORD_SKELETON_SELECTING3,,
 #ASKS_LORD_SKELETON_SELECTING4,,
-#ASKS_LORD_MAGE_BLACK_ATTACK1,"[intense humming, then] KASS!",
+#ASKS_LORD_MAGE_BLACK_ATTACK1,"[intense humming, then] KASS!","[zumbido intenso, então] KASS!"
 #ASKS_LORD_MAGE_BLACK_ATTACK2,Andrevus!,
 #ASKS_LORD_MAGE_BLACK_DEATH,A-a-a-a!,
-#ASKS_LORD_MAGE_BLACK_SELECTING1,[unintelligible muttering] A?,
+#ASKS_LORD_MAGE_BLACK_SELECTING1,[unintelligible muttering] A?,[murmúrio ininteligível] A?
 #ASKS_LORD_MAGE_BLACK_SELECTING2,Hah?,
 #ASKS_LORD_MAGE_BLACK_SELECTING3,Ardania…,
-#ASKS_LORD_MAGE_BLACK_SELECTING4,Hi-hi-hi-hi [crazy laughs],
+#ASKS_LORD_MAGE_BLACK_SELECTING4,Hi-hi-hi-hi [crazy laughs],Hi-hi-hi-hi [risos malucos]
 #ASKS_LORD_LICH_ATTACK1,,
 #ASKS_LORD_LICH_ATTACK2,,
 #ASKS_LORD_LICH_DEATH,,
@@ -5072,7 +5085,7 @@ Causa dano elemental e desacelera todas as unidades inimigas nas proximidades do
 #ASKS_LORD_OGRE_SELECTING1,Aha!,
 #ASKS_LORD_OGRE_SELECTING2,Ehm?,
 #ASKS_LORD_OGRE_SELECTING3,,
-#ASKS_LORD_OGRE_SELECTING4,[loud yawn],
+#ASKS_LORD_OGRE_SELECTING4,[loud yawn],[bocejo alto]
 #ASKS_LORD_RATMAN_ATTACK1,,
 #ASKS_LORD_RATMAN_ATTACK2,,
 #ASKS_LORD_RATMAN_DEATH,,
@@ -5083,7 +5096,7 @@ Causa dano elemental e desacelera todas as unidades inimigas nas proximidades do
 #ASKS_LORD_WARRIOR_ATTACK1,,
 #ASKS_LORD_WARRIOR_ATTACK2,,
 #ASKS_LORD_WARRIOR_DEATH,,
-#ASKS_LORD_WARRIOR_SELECTING1,[whistling],
+#ASKS_LORD_WARRIOR_SELECTING1,[whistling],[assoviando]
 #ASKS_LORD_WARRIOR_SELECTING2,,
 #ASKS_LORD_WARRIOR_SELECTING3,,
 #ASKS_LORD_WARRIOR_SELECTING4,,
@@ -5104,15 +5117,15 @@ Causa dano elemental e desacelera todas as unidades inimigas nas proximidades do
 #ASKS_LORD_DWARF_ATTACK1,,
 #ASKS_LORD_DWARF_ATTACK2,,
 #ASKS_LORD_DWARF_DEATH,,
-#ASKS_LORD_DWARF_SELECTING1,[Grunting] Eh?,
+#ASKS_LORD_DWARF_SELECTING1,[Grunting] Eh?,[Grunhindo] Eh?
 #ASKS_LORD_DWARF_SELECTING2,,
 #ASKS_LORD_DWARF_SELECTING3,,
 #ASKS_LORD_DWARF_SELECTING4,,
 #ASKS_LORD_DONKEY_KNIGHT_ATTACK1,,
 #ASKS_LORD_DONKEY_KNIGHT_ATTACK2,,
 #ASKS_LORD_DONKEY_KNIGHT_DEATH,,
-#ASKS_LORD_DONKEY_KNIGHT_SELECTING1,[Bray],
-#ASKS_LORD_DONKEY_KNIGHT_SELECTING2,Stand right here!,
+#ASKS_LORD_DONKEY_KNIGHT_SELECTING1,[Bray],[Zurrando]
+#ASKS_LORD_DONKEY_KNIGHT_SELECTING2,Stand right here!,Ficaremos bem aqui!
 #ASKS_LORD_DONKEY_KNIGHT_SELECTING3,,
 #ASKS_LORD_DONKEY_KNIGHT_SELECTING4,,
 #ASKS_LORD_SHAMAN_ATTACK1,,
@@ -5392,38 +5405,38 @@ Naturalmente, o Rei Esqueleto foi incapaz de recusar uma oferta tão generosa.""
 #UNIT_LORD_MAGE_FROST_HINT,,
 #UNIT_LORD_MAGE_FROST_DESC,,
 #UNIT_LORD_MAGE_FROST_TEXT,,
-#ABR_SHARP_BLADE,Sharp Blade,
+#ABR_SHARP_BLADE,Sharp Blade,Lâmina Afiada
 #ABR_FAR_SHOT,,
-#ABR_POWER_STONE,Power Stone,
-#ABR_DEFENCE,Basic Protection,
-#ABR_RESISTANCE,Resistance to Elements,
-#ABR_FIRE_DMG,Strike of Fire,
-#ABR_DEATH_DMG,Strike of Death,
+#ABR_POWER_STONE,Power Stone,Pedra do Poder
+#ABR_DEFENCE,Basic Protection,Proteção Básica
+#ABR_RESISTANCE,Resistance to Elements,Resistência aos Elementos
+#ABR_FIRE_DMG,Strike of Fire,Golpe de Fogo
+#ABR_DEATH_DMG,Strike of Death,Golpe da Morte
 #ABR_FIREBALL,,
 #ABR_HEAL,,
-#ABR_MELEE_GREATER_RES,Melee Protection,
+#ABR_MELEE_GREATER_RES,Melee Protection,Proteção Corpo a Corpo
 #ABR_REGENERATION,,
-#ABR_FAST_FOOT,Fast step,
-#ABR_EYE_STONE,Far sight,
-#ABR_FREEZING,Freezing cold,
+#ABR_FAST_FOOT,Fast step,Passo Rápido
+#ABR_EYE_STONE,Far sight,Visão Longa
+#ABR_FREEZING,Freezing cold,Frio Congelante
 #ABR_FIRESTORM,,
 #ABR_FLIGHT,,
-#ABR_AGRELAS_BLESS,Sign of Agrela,
-#ABR_DAU_BLESS,Sign of Dauros,
-#ABR_HEL_BLESS,Sign of Helia,
-#ABR_KROLM_BLESS,Sign of Krolm,
-#ABR_KRY_BLESS,Sign of Krypta,
-#ABR_FER_BLESS,Sign of Fervus,
-#ABR_LUN_BLESS,Sign of Lunord,
-#ABR_GRU_BLESS,Sign of Grum-Gog,
-#ABR_AGRELAS_BLESS_HIGH,Great sign of Agrela,
-#ABR_DAU_BLESS_HIGH,Great sign of Dauros,
-#ABR_HEL_BLESS_HIGH,Great sign of Helia,
-#ABR_KROLM_BLESS_HIGH,Great sign of Krolm,
-#ABR_KRY_BLESS_HIGH,Great sign of Krypta,
-#ABR_FER_BLESS_HIGH,Great sign of Fervus,
-#ABR_LUN_BLESS_HIGH,Great sign of Lunord,
-#ABR_GRU_BLESS_HIGH,Great sign of Grum-Gog,
+#ABR_AGRELAS_BLESS,Sign of Agrela,Sinal de Agrela
+#ABR_DAU_BLESS,Sign of Dauros,Sinal de Dauros
+#ABR_HEL_BLESS,Sign of Helia,Sinal de Helia
+#ABR_KROLM_BLESS,Sign of Krolm,Sinal de Krolm
+#ABR_KRY_BLESS,Sign of Krypta,Sinal de Krypta
+#ABR_FER_BLESS,Sign of Fervus,Sinal de Fervus
+#ABR_LUN_BLESS,Sign of Lunord,Sinal de Lunord
+#ABR_GRU_BLESS,Sign of Grum-Gog,Sinal de Grum-Gog
+#ABR_AGRELAS_BLESS_HIGH,Great sign of Agrela,Grande sinal de Agrela
+#ABR_DAU_BLESS_HIGH,Great sign of Dauros,Grande sinal de Dauros
+#ABR_HEL_BLESS_HIGH,Great sign of Helia,Grande sinal de Helia
+#ABR_KROLM_BLESS_HIGH,Great sign of Krolm,Grande sinal de Krolm
+#ABR_KRY_BLESS_HIGH,Great sign of Krypta,Grande sinal de Krypta
+#ABR_FER_BLESS_HIGH,Great sign of Fervus,Grande sinal de Fervus
+#ABR_LUN_BLESS_HIGH,Great sign of Lunord,Grande sinal de Lunord
+#ABR_GRU_BLESS_HIGH,Great sign of Grum-Gog,Grande sinal de Grum-Gog
 #ART_SWORD_OF_TRUTH,Sword of Truth,Espada da Verdade
 #ART_MARSHAL_FROST_BATON,Baton of Marshal Frost,Bastão do Marechal Frost
 #ART_FLAMING_SWORD,Flaming Sword,Espada Flamejante
@@ -5564,8 +5577,8 @@ Naturalmente, o Rei Esqueleto foi incapaz de recusar uma oferta tão generosa.""
 #UIMULTIPLAYERBETA,,
 #UIGAMEINFO,Game info,Informações do jogo
 #UIMULTPASSWORDBAD,Incorrect password,Senha incorreta
-#STARTEDMULTGAMES,Started games,
-#PLAYERSINGAME,Number of players,
+#STARTEDMULTGAMES,Started games,Jogos iniciados
+#PLAYERSINGAME,Number of players,Número de jogadores
 #UIMULTERRORIOFAILURE,IO Failure. Please try again.,Falha de E/S. Tente novamente.
 #UIMULTERRORNOCONNECTION,"Cannot establish the connection to Steam server. Please, wait a bit and try again.",Não foi possível estabelecer conexão com o servidor Steam. Aguarde um pouco e tente novamente.
 #UIMULTERRORACCESSDENIED,Access denied,Acesso negado
@@ -5704,15 +5717,15 @@ Inimigos não respondem a este ataque."
 #MAGE_F_DARK_ELF_DESC,"""The Grand Master of the Order of Areth can be described as a highly intelligent, skillful, cold, ruthless and cunning mage, who has devoted his life to bringing the High Truth to all inhabitants of Ardania.
 Although he has never been officially accepted as a member of the Council of Great Mages, no-one dares to remind Amberon of this fact.""","""O Grão-Mestre da Ordem de Areth pode ser descrito como um mago altamente inteligente, hábil, frio, implacável e astuto, que dedicou sua vida a trazer a Alta Verdade a todos os habitantes de Ardania.
 Embora ele nunca tenha sido oficialmente aceito como membro do Conselho dos Grandes Magos, ninguém ousa lembrar Amberon desse fato."""
-#ASKS_F_DARK_ELF_START,I will remember you forever!,
-#ASKS_F_DARK_ELF_HAPPY,You are smart!,
-#ASKS_F_DARK_ELF_NORMAL,That is all!,
-#ASKS_F_DARK_ELF_FURY,It is hard to anger me… I admire you!,
-#ASKS_F_DARK_ELF_WAR,War is the only way for us now!,
-#ASKS_F_DARK_ELF_PEACE,I'm glad we both strive for peace and order.,
-#ASKS_F_DARK_ELF_FORCED_PEACE,I yield… For now...,
-#ASKS_F_DARK_ELF_TALKS,I will speak!,
-#ASKS_F_DARK_ELF_TALKS_ASKED,I'm hearing…,
+#ASKS_F_DARK_ELF_START,I will remember you forever!,Lembrarei de você para sempre!
+#ASKS_F_DARK_ELF_HAPPY,You are smart!,Você é inteligente!
+#ASKS_F_DARK_ELF_NORMAL,That is all!,É só isso!
+#ASKS_F_DARK_ELF_FURY,It is hard to anger me… I admire you!,É difícil me irritar… Eu o admiro!
+#ASKS_F_DARK_ELF_WAR,War is the only way for us now!,A guerra é agora o único caminho para nós!
+#ASKS_F_DARK_ELF_PEACE,I'm glad we both strive for peace and order.,Fico feliz que ambos busquemos paz e ordem.
+#ASKS_F_DARK_ELF_FORCED_PEACE,I yield… For now...,Eu cedo… Por enquanto...
+#ASKS_F_DARK_ELF_TALKS,I will speak!,Falarei!
+#ASKS_F_DARK_ELF_TALKS_ASKED,I'm hearing…,Estou ouvindo…
 #FRACTIONPERK_GLORIOUS_TAC,Glorious Tactician,Tático Glorioso
 #FRACTIONPERK_GLORIOUS_TAC_DESC,plug,
 #FRACTIONPERK_ACADEMICIAN,,
@@ -5765,7 +5778,7 @@ Embora ele nunca tenha sido oficialmente aceito como membro do Conselho dos Gran
 #PERK_LVL_PHOENIX_METEOR_DESC,perk_lvl_phoenix_meteor,
 #PERK_BLD_LIGHT_ARMOR,Lightweight Armor,Armadura Leve
 #PERK_BLD_LIGHT_ARMOR_DESC,perk_bld_light_armor,
-#ASKS_E_ELF_ARCHER_ATTACK1,[whistling exhalation (about 2 sec.)],
+#ASKS_E_ELF_ARCHER_ATTACK1,[whistling exhalation (about 2 sec.)],[exalação assobiada (cerca de 2 seg.)]
 #ASKS_E_ELF_ARCHER_ADV_ATTACK1,,
 #ASKS_E_ELF_ARCHER_ATTACK2,Aar il haph!,
 #ASKS_E_ELF_ARCHER_ADV_ATTACK2,,
@@ -5855,7 +5868,7 @@ Embora ele nunca tenha sido oficialmente aceito como membro do Conselho dos Gran
 #ASKS_E_DRAGON_RIDER_SELECTING1,Lortar o Nith!,
 #ASKS_E_DRAGON_RIDER_SELECTING2,Nith saa ath!,
 #ASKS_E_DRAGON_RIDER_SELECTING3,Shaloth i Nith!,
-#ASKS_E_DRAGON_RIDER_SELECTING4,[Long dragon roar],
+#ASKS_E_DRAGON_RIDER_SELECTING4,[Long dragon roar],[Rugido longo de dragão]
 #ASKS_E_SPIRIT_OF_DEATH_ATTACK1,,
 #ASKS_E_SPIRIT_OF_DEATH_ATTACK2,,
 #ASKS_E_SPIRIT_OF_DEATH_DEATH,,
@@ -5863,7 +5876,7 @@ Embora ele nunca tenha sido oficialmente aceito como membro do Conselho dos Gran
 #ASKS_E_SPIRIT_OF_DEATH_SELECTING2,,
 #ASKS_E_SPIRIT_OF_DEATH_SELECTING3,,
 #ASKS_E_SPIRIT_OF_DEATH_SELECTING4,,
-#ASKS_E_ELF_SETTLER_ATTACK1,[whistling exhalation],
+#ASKS_E_ELF_SETTLER_ATTACK1,[whistling exhalation],[exalação assobiada]
 #ASKS_E_ELF_SETTLER_ATTACK2,,
 #ASKS_E_ELF_SETTLER_DEATH,Areth... Ai ka-a-a…,
 #ASKS_E_ELF_SETTLER_SELECTING1,Dothin loi!,
@@ -6294,27 +6307,27 @@ No momento procuro voluntários dispostos a testar minha teoria ou ao menos enco
 #UISPAWNEVIL,The evil race of Dremers has entered Ardania!,A raça maligna dos Dremers entrou em Ardania!
 #UINEWSEPICENTEREXPLOSION_HINT,A Dremer gate has exploded!,Um portão Dremer explodiu!
 #MAGE_DREMER,The Dremers,Os Dremers
-#TERRAFORM_HEIGHT_UP,Raises the landscape,
-#TERRAFORM_HEIGHT_DOWN,Lowers the landscape,
-#TERRAFORM_TEMPERATURE_UP,Warms up any lands,
-#TERRAFORM_TEMPERATURE_DOWN,Cools any lands,
-#TERRAFORM_FOREST,Plants forests,
-#TERRAFORM_CLEARING,Restores any landscape to its original state,
-#TERRAFORM_VULCANO,Summons a volcano,
-#TERRAFORM_DROUGHT,Turns any lands to desert,
-#TERRAFORM_PLAINS,Turns any land fertile,
-#TERRAFORM_DEAD_LANDS,Turns any land to lands of the dead,
-#TERRAFORM_LIFE_LANDS,Turns any land to the living lands,
-#TERRAFORM_SWAMP,Turns any lands to swamp,
-#TERRAFORM_WATER,Turns any lands to water,
-#TERRAFORM_EVIL_GATES_SPAWN,Contaminates any land,
-#TERRAFORM_FLOOD,Turns any land to water,
+#TERRAFORM_HEIGHT_UP,Raises the landscape,Ergue a paisagem
+#TERRAFORM_HEIGHT_DOWN,Lowers the landscape,Rebaixa a paisagem
+#TERRAFORM_TEMPERATURE_UP,Warms up any lands,Aquece qualquer terra
+#TERRAFORM_TEMPERATURE_DOWN,Cools any lands,Esfria qualquer terra
+#TERRAFORM_FOREST,Plants forests,Planta florestas
+#TERRAFORM_CLEARING,Restores any landscape to its original state,Restaura qualquer paisagem ao seu estado original
+#TERRAFORM_VULCANO,Summons a volcano,Invoca um vulcão
+#TERRAFORM_DROUGHT,Turns any lands to desert,Transforma qualquer terra em deserto
+#TERRAFORM_PLAINS,Turns any land fertile,Torna qualquer terra fértil
+#TERRAFORM_DEAD_LANDS,Turns any land to lands of the dead,Transforma qualquer terra em terras dos mortos
+#TERRAFORM_LIFE_LANDS,Turns any land to the living lands,Transforma qualquer terra em terras da vida
+#TERRAFORM_SWAMP,Turns any lands to swamp,Transforma qualquer terra em pântano
+#TERRAFORM_WATER,Turns any lands to water,Transforma qualquer terra em água
+#TERRAFORM_EVIL_GATES_SPAWN,Contaminates any land,Contamina qualquer terra
+#TERRAFORM_FLOOD,Turns any land to water,Transforma qualquer terra em água
 #TERRAFORM_WOOD,,
-#TERRAFORM_FROZEN,Turns any lands to frozen lands,
-#TERRAFORM_BARRENS,Turns any lands to barren lands,
-#TERRAFORM_BURN,Burns any landscape,
+#TERRAFORM_FROZEN,Turns any lands to frozen lands,Transforma qualquer terra em terras congeladas
+#TERRAFORM_BARRENS,Turns any lands to barren lands,Transforma qualquer terra em terras estéreis
+#TERRAFORM_BURN,Burns any landscape,Queima qualquer paisagem
 #TERRAFORM_EVIL_LANDS,,
-#REL_C_COMMONENEMY,Common enemy -- the Dremers,
+#REL_C_COMMONENEMY,Common enemy -- the Dremers,Inimigo comum -- os Dremers
 #UIRESOURCEDESTROYED,Resource is destroyed!,O recurso foi destruído!
 #UICLICKMENEWQUESTEVILLOCKS,Important quest!,Missão importante!
 #UICLICKMENEWQUESTEVILVILLAIN,,
@@ -6328,8 +6341,8 @@ No momento procuro voluntários dispostos a testar minha teoria ou ao menos enco
 #UINEWSVOLCANO_HINT,Numerous volcanoes have erupted!,Numerosos vulcões entraram em erupção!
 #UINEWSMETEOR_HINT,Meteors have fallen from the sky!,Meteoros caíram do céu!
 #UINEWSEARTHQUAKE_HINT,Eathquakes are happening all over Ardania!,Terremotos estão acontecendo por toda Ardania!
-#STATUS_ALIEN,Dremer,
-#DISPEL_ALL_GOOD,removes all blessings,
+#STATUS_ALIEN,Dremer,Dremer
+#DISPEL_ALL_GOOD,removes all blessings,remove todas as bênçãos
 #UITOUNIT_HINT,Center camera on the unit,Centralizar a câmera na unidade
 #UICITYNEXTTOBUILD_HINT,Next city to build,Próxima cidade para construir
 #UICITYPREVTOBUILD_HINT,Previous city to build,Cidade anterior para construir
@@ -6367,7 +6380,7 @@ No momento procuro voluntários dispostos a testar minha teoria ou ao menos enco
 #LAND_HILLS_MAGICATION_TREES,Magic forest hills,Colinas de floresta mágica
 #LAND_LIFE_HILLS_TREES,Forest hills of Life,Colinas florestais da Vida
 #LAND_BARRENS_MOUNTAINS,Barren mountains,Montanhas estéreis
-#PRESET_EVIL_NAME1,Dremer World,
+#PRESET_EVIL_NAME1,Dremer World,Mundo Dremer
 #PRESET_EVIL_NAME2,,
 #PRESET_EVIL_NAME3,,
 #PRESET_EVIL_NAME4,,
@@ -6446,24 +6459,24 @@ Unwilling to endure such discrimination, the Dragon Queen -- the most powerful m
 The male Great Mages harbored some doubts at first, but they were swayed by the active support of Anna the Benign, the Empress, and Malinalxochi, along with the fact that the candidate appeared to be not only a skillful mage but also an excellent archer (able to pluck a single stray hair from a beard with a carefully placed arrow, and immediately half it in two by a second arrow). Demonstrations such as this inspired the males on the Council to reconsider and approve the application."" (From ""The Overall Description of Everything"" by Master Alfus Bumblegate)","""A aparição dos elfos Arethi em Ardania não passou despercebida pelas elfas, que ficaram muito decepcionadas pelo fato de o chefe da Ordem de Areth ter se tornado membro do Grande Conselho quase imediatamente, enquanto as elfas viveram em Ardania por quase seiscentos anos e ainda aguardavam um convite.
 Não disposta a suportar tal discriminação, a Rainha dos Dragões -- a maga mais poderosa entre os Elfos -- simplesmente exigiu um lugar no Conselho.
 Os Grandes Magos homens tiveram algumas dúvidas a princípio, mas foram convencidos pelo apoio ativo de Anna, a Benigna, da Imperatriz e de Malinalxochi, junto com o fato de que a candidata parecia ser não apenas uma maga habilidosa, mas também uma excelente arqueira (capaz de arrancar um único fio de cabelo solto de uma barba com uma flecha cuidadosamente colocada, e imediatamente cortá-lo ao meio com uma segunda flecha). Demonstrações como esta inspiraram os homens do Conselho a reconsiderar e aprovar a candidatura."" (De ""A Descrição Geral de Tudo"", do Mestre Alfus Bumblegate)"
-#ASKS_F_KROLM_CHOSEN_START,"Greetings, child. What can I do for you?",
-#ASKS_F_KROLM_CHOSEN_HAPPY,Now you speak true!,
-#ASKS_F_KROLM_CHOSEN_NORMAL,It is a deal then!,
-#ASKS_F_KROLM_CHOSEN_FURY,"You won't live long at this rate, child!",
-#ASKS_F_KROLM_CHOSEN_WAR,One never asks me twice to a fight!,
-#ASKS_F_KROLM_CHOSEN_PEACE,Peace is in our hearts!,
-#ASKS_F_KROLM_CHOSEN_FORCED_PEACE,So let us test this 'peace'…,
-#ASKS_F_KROLM_CHOSEN_TALKS,"Listen, child, to the words of a wise man!",
-#ASKS_F_KROLM_CHOSEN_TALKS_ASKED,"Speak, if you must, young one!",
-#ASKS_F_DRAGON_MASTER_START,I am Dragon Queen! You will remember this name!,
-#ASKS_F_DRAGON_MASTER_HAPPY,It was a good talk.,
-#ASKS_F_DRAGON_MASTER_NORMAL,I am honored.,
-#ASKS_F_DRAGON_MASTER_FURY,"So, you like to play with fire…",
-#ASKS_F_DRAGON_MASTER_WAR,You put your life in forfeit!,
-#ASKS_F_DRAGON_MASTER_PEACE,Perfect peace is a rare thing.,
-#ASKS_F_DRAGON_MASTER_FORCED_PEACE,A forced peace cannot last long!,
-#ASKS_F_DRAGON_MASTER_TALKS,Let us speak.,
-#ASKS_F_DRAGON_MASTER_TALKS_ASKED,What is it you desire?,
+#ASKS_F_KROLM_CHOSEN_START,"Greetings, child. What can I do for you?","Saudações, criança. O que posso fazer por você?"
+#ASKS_F_KROLM_CHOSEN_HAPPY,Now you speak true!,Agora você fala a verdade!
+#ASKS_F_KROLM_CHOSEN_NORMAL,It is a deal then!,É um acordo então!
+#ASKS_F_KROLM_CHOSEN_FURY,"You won't live long at this rate, child!","Você não viverá muito neste ritmo, criança!"
+#ASKS_F_KROLM_CHOSEN_WAR,One never asks me twice to a fight!,Nunca me chamam duas vezes para uma luta!
+#ASKS_F_KROLM_CHOSEN_PEACE,Peace is in our hearts!,A paz está em nossos corações!
+#ASKS_F_KROLM_CHOSEN_FORCED_PEACE,So let us test this 'peace'…,Então vamos testar essa 'paz'…
+#ASKS_F_KROLM_CHOSEN_TALKS,"Listen, child, to the words of a wise man!","Escute, criança, as palavras de um homem sábio!"
+#ASKS_F_KROLM_CHOSEN_TALKS_ASKED,"Speak, if you must, young one!","Fale, se deve, jovem!"
+#ASKS_F_DRAGON_MASTER_START,I am Dragon Queen! You will remember this name!,Sou a Rainha dos Dragões! Você lembrará esse nome!
+#ASKS_F_DRAGON_MASTER_HAPPY,It was a good talk.,Foi uma boa conversa.
+#ASKS_F_DRAGON_MASTER_NORMAL,I am honored.,Sinto-me honrada.
+#ASKS_F_DRAGON_MASTER_FURY,"So, you like to play with fire…","Então, você gosta de brincar com fogo…"
+#ASKS_F_DRAGON_MASTER_WAR,You put your life in forfeit!,Você colocou sua vida em risco!
+#ASKS_F_DRAGON_MASTER_PEACE,Perfect peace is a rare thing.,Paz perfeita é uma coisa rara.
+#ASKS_F_DRAGON_MASTER_FORCED_PEACE,A forced peace cannot last long!,Uma paz forçada não pode durar muito!
+#ASKS_F_DRAGON_MASTER_TALKS,Let us speak.,Vamos conversar.
+#ASKS_F_DRAGON_MASTER_TALKS_ASKED,What is it you desire?,O que é que você deseja?
 #FRACTIONPERK_DRAGON_LORD,Master of Dragons,Mestre dos Dragões
 #FRACTIONPERK_DRAGON_LORD_DESC,,
 #ADV_SP_TR_MODIFIED2INITIAL,,
@@ -6519,8 +6532,8 @@ Os Grandes Magos homens tiveram algumas dúvidas a princípio, mas foram convenc
 #PERK_FR_MAGIC_BOOST_LES_DESC,perk_fr_magic_boost_les,
 #PERK_FR_MAGIC_BOOST_GR,Mind of the Ancients,Mente dos Anciões
 #PERK_FR_MAGIC_BOOST_GR_DESC,perk_fr_magic_boost_gr,
-#STATUS_ADAPTATION,Can adapt to different types of damage,
-#STATUS_BLOCK_ADAPTATION,Adapted to certain type of damage. -- Has reached the limits of adaptation.,
+#STATUS_ADAPTATION,Can adapt to different types of damage,Pode se adaptar a diferentes tipos de dano
+#STATUS_BLOCK_ADAPTATION,Adapted to certain type of damage. -- Has reached the limits of adaptation.,Adaptado a certo tipo de dano. -- Atingiu os limites de adaptação.
 #Q_ARMA_KILL_LOCK_1_INFO,Find and destroy the Dremer anchors,Encontre e destrua as âncoras Dremer
 #Q_ARMA_KILL_LOCK_1_SUCCESS,You have destroyed enough Dremer anchors!,Você destruiu âncoras Dremer suficientes!
 #Q_ARMA_KILL_LOCK_1_FAIL,Failure is not an option,O fracasso não é uma opção
@@ -6528,18 +6541,24 @@ Os Grandes Magos homens tiveram algumas dúvidas a princípio, mas foram convenc
 #Q_ARMA_KILL_BOSS_SUCCESS,You have killed Dremargor!,Você matou Dremargor!
 #Q_ARMA_KILL_BOSS_FAIL,,
 #ASKS_ADVISER_CATACLYSM_NEWS1,"My Lord, cataclysms have been happening all over Ardania! I don't remember cataclysms of such strength… I mean, I don't remember the chronicles ever mentioning such events.
-I fear, my Lord, that these cataclysms will continue, and become more violent and more frequent. I fear they are just the beginning of something even more dreadful...",
+I fear, my Lord, that these cataclysms will continue, and become more violent and more frequent. I fear they are just the beginning of something even more dreadful...","Meu Lorde, cataclismos têm acontecido por toda Ardania! Não me lembro de cataclismos de tal força… Quero dizer, não me lembro de as crônicas jamais mencionarem tais eventos.
+Temo, meu Lorde, que estes cataclismos continuem, e se tornem mais violentos e mais frequentes. Temo que eles sejam apenas o começo de algo ainda mais terrível..."
 #ASKS_ADVISER_KEYS_APPEARED1,"Your Lordship! I have just received word about where those accursed Dremers come from! It seems that their world is a living creature that can ""attach"" itself to other worlds by means of special ""ties,"" each ending with an ""anchor"".
-These anchors must be found and destroyed -- and by doing so one can calculate the precise position of the Dremer world. It would be well to pay them a visit in their homeland, and rid ourselves of them once and for all...",
-#ASKS_ADVISER_TELEPORT_SPELL_COMPLETED1,Your Lordship! Everything is ready to cast the spell that will open the portal into the world of the Dremers. Let us show those vile creatures what a mistake it was to enter Ardania!,
+These anchors must be found and destroyed -- and by doing so one can calculate the precise position of the Dremer world. It would be well to pay them a visit in their homeland, and rid ourselves of them once and for all...","Vossa Senhoria! Acabei de receber notícias sobre de onde vêm aqueles malditos Dremers! Parece que seu mundo é uma criatura viva que pode ""se prender"" a outros mundos por meio de ""fios"" especiais, cada um terminando com uma ""âncora"".
+Estas âncoras devem ser encontradas e destruídas -- e ao fazê-lo pode-se calcular a posição precisa do mundo Dremer. Seria bom fazer-lhes uma visita em sua terra natal, e nos livrarmos deles de uma vez por todas..."
+#ASKS_ADVISER_TELEPORT_SPELL_COMPLETED1,Your Lordship! Everything is ready to cast the spell that will open the portal into the world of the Dremers. Let us show those vile creatures what a mistake it was to enter Ardania!,Vossa Senhoria! Tudo está pronto para conjurar a magia que abrirá o portal para o mundo dos Dremers. Vamos mostrar àquelas criaturas vis que erro foi entrar em Ardania!
 #ASKS_ADVISER_DREMER_APPEARED,"My Lord, my fears were not in vain. But now, something even more terrible than cataclysms has happened. Dremers Gates have appeared in Ardania. Dremers are an alien race whose appearance has long been foretold in the ancient prophecies of the Koatls.
-The Dremers bring total darkness, and will consume all life... I can only hope that your strength will be enough to stop them...",
+The Dremers bring total darkness, and will consume all life... I can only hope that your strength will be enough to stop them...","Meu Lorde, meus temores não foram em vão. Mas agora, algo ainda mais terrível que cataclismos aconteceu. Portões Dremer apareceram em Ardania. Os Dremers são uma raça alienígena cuja aparição foi há muito profetizada nas antigas profecias dos Koatls.
+Os Dremers trazem escuridão total, e consumirão toda a vida... Só posso esperar que sua força seja suficiente para detê-los..."
 #ASKS_ADVISER_GATES_EXLODED,"I bring grave news, my Lord! One of the Dremer Gates has exploded, and the lands around it were totally destroyed, such that even the dead wastes of Krypta are full of life by comparison.
-You must to stop this madness, my Lord! Our scouts report that the gate was pulsing before the explosion. I suggest you to destroy any pulsing gates before they have a chance to explode!",
-#ASKS_ADVISER_MAGE_SHADOW,"My Lord! The Dremers have captured a Great Mage's capital, and have turned its owner into a mindless slave. But though its will is gone, the slave has all the power of its former self. I hope you will not allow this to happen again to another of your colleagues… Or to you...",
+You must to stop this madness, my Lord! Our scouts report that the gate was pulsing before the explosion. I suggest you to destroy any pulsing gates before they have a chance to explode!","Trago más notícias, meu Lorde! Um dos Portões Dremer explodiu, e as terras ao seu redor foram totalmente destruídas, de modo que até os desertos mortos de Krypta estão cheios de vida em comparação.
+Você deve deter esta loucura, meu Lorde! Nossos batedores relatam que o portão estava pulsando antes da explosão. Sugiro que você destrua quaisquer portões pulsantes antes que tenham a chance de explodir!"
+#ASKS_ADVISER_MAGE_SHADOW,"My Lord! The Dremers have captured a Great Mage's capital, and have turned its owner into a mindless slave. But though its will is gone, the slave has all the power of its former self. I hope you will not allow this to happen again to another of your colleagues… Or to you...","Meu Lorde! Os Dremers capturaram a capital de um Grande Mago, e transformaram seu dono em um escravo sem mente. Mas embora sua vontade se tenha ido, o escravo tem todo o poder de seu eu anterior. Espero que você não permita que isso aconteça novamente com outro de seus colegas… Ou com você..."
 #ASKS_ADVISER_VICTORY_DREMER,"The Great Mage has achieved a great victory!
 After marching through the deathly lands of Dremers, and slaying their leader in brutal combat, the Great Mage returns to Ardania victorious!
-Without the guidance of their leader, the Dremers are now but common beasts, and it is well known how such beasts may be dealt with...",
+Without the guidance of their leader, the Dremers are now but common beasts, and it is well known how such beasts may be dealt with...","O Grande Mago alcançou uma grande vitória!
+Após marchar pelas terras mortais dos Dremers, e matar seu líder em combate brutal, o Grande Mago retorna a Ardania vitorioso!
+Sem a orientação de seu líder, os Dremers agora são apenas feras comuns, e é bem conhecido como tais feras podem ser tratadas..."
 #ASKS_ADVISER_VICTORY_ALIEN,,
 #SP_TR_SEA2PLAINS,Raise the Land,Erguer a Terra
 #SP_TR_SEA2PLAINS_DESC,Raises the landscape on the target hex.,Ergue a paisagem no hexágono alvo.
@@ -6682,4 +6701,11 @@ zlib software, copyright © 1995-2012 Jean-loup Gailly and Mark Adler
 Lua language, copyright © 1994–2012 Lua.org, PUC-Rio
 LuaBind, Copyright © 2003, Daniel Wallin and Arvid Norberg
 libogg, libtheora, libvorbis Copyright © 2002-2005 Xiph.org Foundation
-Boost C++ libraries (boost.org)</font><br>",
+Boost C++ libraries (boost.org)</font><br>","<font face=""$NormalFont"" color=""#E7E59B"" size=""25"">WARLOCK - MASTER OF THE ARCANE</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">-</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">Ino-Co Plus</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">CEO / Produtor Interno</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Alexey Kozyrev</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">Produtor Executivo</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Max Bodrikov</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">Gerente de Projeto / Designer do Jogo</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Dmitry Gulin</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">Designer do Jogo</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Tatyana Savchenkova</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">Roteirista</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Pavel Kondrashov</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">Diretor do Departamento de Programação / Programador Líder</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Alexey Bersenev</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">Programador Líder</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Alexander Ivolgin</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">Programadores</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Alexander Yasko</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Alexander Volodin</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Dmitriy Tretyak</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Ivan Cheremisov</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">Programadores de Interface</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Marina Gulina</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Marina Kornilova</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">Diretor do Departamento de Arte / Artista Líder</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Alexey Shumeikin</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">Artista Conceitual</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Sergey Kondratovich</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">Artistas</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Ivan Andreev</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Darya Bagrova</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Inga Paukshtite</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Maria Ivolgina</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Angelina Fursova</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">3D Artistas</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Alexander Ptashnikov</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Anton Trofimov</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Andrew Piskunov</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">Artista de Efeitos Especiais</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Aleksey Yastrebov</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">Artista de Níveis</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Andrew Shershnev</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">Engenheiro de Implantação</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Eugeny Borisov</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">Designer de Som</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Roman Kaverga</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">Música de</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">TriHorn Productions</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">Finanças e Contabilidade</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Janna Stalmakova</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">Agradecimentos Especiais</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Nossos pais, esposas, maridos e filhos pela paciência.</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">-</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">Paradox Interactive</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">CEO</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Fredrik Wester</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">Vice-Presidente Executivo de Vendas</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Reena M. Miranda</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">Vice-Presidente Executivo de Publicação</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Susana Meza</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">Produtor Executivo</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Mattias Lilja</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">Produtor</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Erika S. Kling</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">Produtor de Linha</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Jörgen Björklund</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">Produtor Associado</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Staffan Berglén</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">Gerente de Relações Públicas</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Boel Bermann</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">Gerente de Redes Sociais</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Daniela Sjunnesson</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">Gerente de Produto e Eventos</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Jeanette Bauer</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">Associado de Vendas</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Andrew Ciesla</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Jason Ross</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">Finanças e Contabilidade</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Emilia Hanssen</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">Ativos de Marketing</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">2Coats Creations</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">Embalagem e layout do manual</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Retrographics</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">Fotos da Embalagem</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Martin Doersam</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">Garantia de Qualidade</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">QLOC</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">Editado e Gravado em</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Breslin Studios</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">Atores de Voz</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Todd Benzin</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Chris Brandjes</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Margo Davis</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Phil Knoerzer</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">George Ledoux</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Gerry Maher</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Jim Maloy</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Lisa Vitrano</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">-</font><br><font face=""$NormalFont"" color=""#E7E59B"" size=""25"">Agradecemos a todos os nossos parceiros em todo o mundo, em particular aos nossos parceiros de longa data, e por último, mas não menos importante, um agradecimento especial a todos os membros do nosso fórum e fãs, que são a chave do nosso sucesso.</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">-</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">O jogo foi criado com base na tecnologia TheEngine Copyright © Skyfallen Entertainment, 2002-2012
+</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">-</font><br><br><font face=""$ThinFont"" color=""#FFFFFF"" size=""21"">Autodesk ® Scaleform ®
+FMOD Sound System, copyright © Firelight Technologies Pty, Ltd., 1994-2012
+zlib software, copyright © 1995-2012 Jean-loup Gailly and Mark Adler
+Lua language, copyright © 1994–2012 Lua.org, PUC-Rio
+LuaBind, Copyright © 2003, Daniel Wallin and Arvid Norberg
+libogg, libtheora, libvorbis Copyright © 2002-2005 Xiph.org Foundation
+Boost C++ libraries (boost.org)</font><br>"
