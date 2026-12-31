@@ -1,8 +1,25 @@
 # Warlock: Master of the Arcane — Tradução PT-BR
 
 Tradução para português (PT-BR) do jogo Steam 203630, feita por edição do
-arquivo de localização `l100.pack` → `locdata.md`. Repositório do projeto:
-github.com/Derictor (push pendente de credenciais `gh` nesta máquina).
+arquivo de localização `l100.pack` → `locdata.md`.
+
+## Como instalar (para quem baixou este repo)
+
+Pré-requisitos: o jogo **Warlock - Master of the Arcane** instalado pelo Steam
+e **Python 3.10+** (`python --version` no terminal).
+
+1. Baixe/clone este repositório e abra um terminal **na pasta do repo**.
+2. Rode: `python instalar.py`
+   - Se o Steam estiver em outro disco/biblioteca: `python instalar.py --game-dir "CAMINHO_DA_PASTA_DO_JOGO"`
+3. O instalador: guarda backup dos arquivos originais em `backups/`, aplica as
+   3.743 strings traduzidas, embute o ícone novo no `Game.exe` e cria um atalho
+   na Área de Trabalho. Pode rodar de novo sem problema (é idempotente).
+4. Abra o jogo pelo Steam ou pelo atalho.
+
+**Para desfazer:** `python scripts/build_pack.py restore` e
+`python scripts/fix_icon.py restore` (restaura os originais do backup).
+Atenção: “Verificar integridade dos arquivos” no Steam também restaura os
+originais — basta rodar `python instalar.py` de novo depois.
 
 ## Como funciona (descoberto por engenharia reversa)
 
@@ -44,9 +61,10 @@ por isso o ícone sumia no Windows 11. Corrigido via `UpdateResource`
 ## Scripts
 
 - `scripts/extract_strings.py` — gera `traducao.csv` (`key,en,pt`)
-- `scripts/build_pack.py` — monta `l100.pack` (modos `testA`/`testB`/`restore`;
-  o modo de tradução final usa troca no lugar a partir do CSV)
-- `scripts/fix_icon.py` — embute `Warlock.ico` no `Game.exe`
+- `scripts/build_pack.py` — monta `l100.pack` a partir do CSV
+  (`applycsv` / `restore`, aceita `--game-dir`)
+- `scripts/fix_icon.py` — embute `Warlock.ico` no `Game.exe` (`apply` / `restore`)
+- `instalar.py` — instalador completo para usuários finais (tradução + ícone + atalho)
 
 ## Status
 

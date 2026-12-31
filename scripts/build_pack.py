@@ -1,94 +1,86 @@
-import pathlib, struct, zlib, shutil, sys, json
+"""Monta o l100.pack traduzido a partir do backup original + traducao.csv.
 
-GAME = pathlib.Path(r"C:\Program Files (x86)\Steam\steamapps\common\Warlock - Master of the Arcane")
-TEMP = pathlib.Path(r"C:\Users\gusta\AppData\Local\Temp\opencode")
+Uso:
+    python scripts/build_pack.py applycsv [--game-dir CAMINHO]
+    python scripts/build_pack.py restore  [--game-dir CAMINHO]
+"""
+import pathlib, re, shutil, struct, sys, zlib
+
+REPO = pathlib.Path(__file__).resolve().parent.parent
 POOL_START = 1145717
-POOL_SIZE_FIELD = 1145708  # u32 at this offset = pool length (362607)
-INDEX_BASE = 213028  # section3 records start; string offsets are relative to this
+POOL_SIZE_FIELD = 1145708
+INDEX_BASE = 213028
 RECORD_SIZE = 56
-REL_FIELD_IDX = (4, 7, 10, 13)  # u32 indices in each 56-byte record holding pool-relative offsets; length at +4 bytes
-POOL_END = 1508329  # first string start 1145717 + 362607 = 1508324? computed below dynamically
-ORIG = TEMP / "locdata.md"  # original decompressed locdata
-SRC_PACK = TEMP / "l100.pack.orig.bak"
+REL_FIELD_IDX = (4, 7, 10, 13)
+GAME_NAME = "Warlock - Master of the Arcane"
+
+
+def find_game_dir(arg=None):
+    """Localiza a pasta do jogo (argumento, Steam padrão ou libraryfolders.vdf)."""
+    candidates = []
+    if arg:
+        candidates.append(pathlib.Path(arg))
+    candidates += [
+        pathlib.Path(r"C:\Program Files (x86)\Steam\steamapps\common") / GAME_NAME,
+        pathlib.Path(r"C:\Program Files\Steam\steamapps\common") / GAME_NAME,
+        pathlib.Path.home() / "SteamLibrary" / "steamapps" / "common" / GAME_NAME,
+    ]
+    # libraryfolders.vdf das instalações Steam conhecidas
+    for root in candidates[:3]:
+        vdf = root.parent.parent.parent / "config" / "libraryfolders.vdf"
+        if vdf.exists():
+            for m in re.finditer(r'"path"\s+"([^"]+)"', vdf.read_text(encoding="utf-8", errors="ignore")):
+                candidates.append(pathlib.Path(m.group(1).replace("\\\\", "\\")) / "steamapps" / "common" / GAME_NAME)
+    for c in candidates:
+        if (c / "Game.exe").exists() and (c / "l100.pack").exists():
+            return c
+    raise SystemExit(f"Jogo não encontrado. Use --game-dir CAMINHO. Tentativas: {candidates}")
+
 
 def split_pool(dec):
-    # strings from POOL_START until empty run at end: use size field
     size, = struct.unpack_from("<I", dec, POOL_SIZE_FIELD)
-    pool = dec[POOL_START:POOL_START+size]
-    parts = pool.split(b"\x00")
-    # last part after final null may be '' ; keep structure
-    return parts, size
+    return dec[POOL_START:POOL_START + size].split(b"\x00"), size
 
-def join_pool(parts):
-    return b"\x00".join(parts)
-
-def patch_inplace_zeropad(dec, replacements):
-    """replacements: dict old_bytes -> new_bytes (without null). New must be <= old length; pad with \x00."""
-    dec = bytearray(dec)
-    for old, new in replacements.items():
-        pat = b"\x00" + old + b"\x00"
-        idx = dec.find(pat)
-        assert idx > 0, old
-        total = len(old) + 1  # including trailing null slot we can reuse
-        repl = new + b"\x00" * (total - len(new))
-        assert len(repl) == total
-        dec[idx+1:idx+1+total] = repl
-        print(f"inplace {old!r} -> {new!r} at {idx+1}")
-    return bytes(dec)
 
 def patch_rebuild_pool(dec, replacements_by_key):
-    """replacements_by_key: dict key_str (e.g. '#UIOPTIONS') -> new value bytes.
-    Rebuilds pool sequentially with same key/value order."""
+    """Reconstrói a pool com os textos novos e remapeia o índice (seção 3)."""
     parts, size = split_pool(dec)
     texts = [p.decode("utf-8", "surrogateescape") for p in parts]
-    # pairs: even index = key (starts with #), odd = value. Verify.
     out_parts = list(parts)
     for key, newval in replacements_by_key.items():
         found = False
         for i, t in enumerate(texts):
             if t == key:
-                assert i + 1 < len(parts)
-                out_parts[i+1] = newval
+                out_parts[i + 1] = newval
                 found = True
                 break
         assert found, key
-    newpool = join_pool(out_parts)
-    # newpool may end with extra '' parts from trailing nulls in original split; ensure exactly one trailing \x00 for last string
-    # Original pool ends with last string + \x00 . split gives trailing '' . join restores that.
+    newpool = b"\x00".join(out_parts)
     newdec = bytearray(dec[:POOL_START])
-    # size field
     struct.pack_into("<I", newdec, POOL_SIZE_FIELD, len(newpool))
     newdec += newpool
-    # preserve tail from original pool end onward (zeros + 'en' block), as long as it fits
-    tail_start = POOL_START + size
-    tail = dec[tail_start:]
+    tail = dec[POOL_START + size:]
     if len(newpool) > size:
-        # consume zeros from tail
-        avail = len(tail)
-        # keep last bytes of file intact (en block at very end)
-        keep_tail_len = 64  # preserve final 64 bytes verbatim
-        body_tail = tail[:len(tail)-keep_tail_len]
+        keep = 64
+        body_tail = tail[:len(tail) - keep]
         need = len(newpool) - size
-        assert need < len(body_tail), "pool overflow"
+        assert need < len(body_tail), "pool traduzida não cabe no espaço livre do arquivo"
         newdec += body_tail[need:]
-        newdec += tail[len(tail)-keep_tail_len:]
+        newdec += tail[len(tail) - keep:]
     else:
         newdec += b"\x00" * (size - len(newpool))
         newdec += tail
-    assert len(newdec) == len(dec), (len(newdec), len(dec))
-    # --- remap index offsets (section3) old string positions -> new positions ---
+    assert len(newdec) == len(dec)
+
     def starts_of(part_list):
-        starts = []
-        acc = POOL_START
+        starts, acc = [], POOL_START
         for p in part_list:
             starts.append(acc)
             acc += len(p) + 1
         return starts
-    old_starts = starts_of(parts)
-    new_starts = starts_of(out_parts)
-    rel_map = {}
-    for old_abs, new_abs, new_part in zip(old_starts, new_starts, out_parts):
-        rel_map[old_abs - INDEX_BASE] = (new_abs - INDEX_BASE, len(new_part))
+
+    rel_map = {o - INDEX_BASE: (n - INDEX_BASE, len(p))
+               for o, n, p in zip(starts_of(parts), starts_of(out_parts), out_parts)}
     nrec = (POOL_SIZE_FIELD - INDEX_BASE) // RECORD_SIZE
     remapped = 0
     for r in range(nrec):
@@ -104,84 +96,87 @@ def patch_rebuild_pool(dec, replacements_by_key):
     print(f"remapped index offsets: {remapped}")
     return bytes(newdec)
 
-def build_pack(new_dec, out_pack_path):
-    data = SRC_PACK.read_bytes()
-    count, = struct.unpack_from("<Q", data, 0)
+
+def read_locdata(pack_bytes):
+    count, = struct.unpack_from("<Q", pack_bytes, 0)
+    for i in range(count):
+        off = 8 + i * 156
+        name = pack_bytes[off:off + 128].split(b"\x00")[0].decode()
+        unc, comp, offset, zero = struct.unpack_from("<IIII", pack_bytes, off + 128)
+        if name == "locdata.md":
+            return zlib.decompress(pack_bytes[offset:offset + comp])
+    raise SystemExit("locdata.md não encontrado no pack")
+
+
+def build_pack_bytes(src_pack, new_dec):
+    count, = struct.unpack_from("<Q", src_pack, 0)
     entries = []
     for i in range(count):
         off = 8 + i * 156
-        name = data[off:off+128].split(b"\x00")[0].decode()
-        unc, comp, offset, zero = struct.unpack_from("<IIII", data, off+128)
-        extra = data[off+144:off+156]
-        typ, = struct.unpack_from("<I", data, off+152)
-        raw = data[offset:offset+comp]
-        entries.append(dict(name=name, unc=unc, comp=comp, offset=offset, zero=zero, extra=extra, typ=typ, raw=raw))
+        name = src_pack[off:off + 128].split(b"\x00")[0].decode()
+        unc, comp, offset, zero = struct.unpack_from("<IIII", src_pack, off + 128)
+        entries.append(dict(name=name, unc=unc, comp=comp, zero=zero,
+                            extra=src_pack[off + 144:off + 156],
+                            raw=src_pack[offset:offset + comp]))
     loc = [e for e in entries if e["name"] == "locdata.md"][0]
     loc["raw"] = zlib.compress(new_dec, 9)
     loc["comp"] = len(loc["raw"])
     loc["unc"] = len(new_dec)
-    out = bytearray()
-    out += struct.pack("<Q", count)
+    out = bytearray(struct.pack("<Q", count))
     cur = 8 + count * 156
-    headers = bytearray(); body = bytearray()
+    headers, body = bytearray(), bytearray()
     for e in entries:
         name_b = e["name"].encode()
-        hdr = name_b + b"\x00" * (128 - len(name_b))
-        hdr += struct.pack("<IIII", e["unc"], e["comp"], cur, e["zero"])
-        hdr += e["extra"]
-        headers += hdr
+        headers += name_b + b"\x00" * (128 - len(name_b))
+        headers += struct.pack("<IIII", e["unc"], e["comp"], cur, e["zero"]) + e["extra"]
         body += e["raw"]
         cur += e["comp"]
-    out += headers + body
-    pathlib.Path(out_pack_path).write_bytes(bytes(out))
-    print("wrote", out_pack_path, len(out))
-    # verify
-    d2 = out
-    for i in range(count):
-        off = 8 + i * 156
-        name = d2[off:off+128].split(b"\x00")[0].decode()
-        unc, comp, offset, zero = struct.unpack_from("<IIII", d2, off+128)
-        typ, = struct.unpack_from("<I", d2, off+152)
-        if typ == 1:
-            dec2 = zlib.decompress(d2[offset:offset+comp])
-            assert len(dec2) == unc
-    print("verify OK")
+    return bytes(out + headers + body)
 
-def install(pack_path):
-    shutil.copy2(pack_path, GAME / "l100.pack")
-    print("installed to game l100.pack")
+
+def ensure_backup_pack(game_dir):
+    backup = REPO / "backups" / "l100.pack.orig.bak"
+    if not backup.exists():
+        backup.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(game_dir / "l100.pack", backup)
+        print(f"backup criado: {backup}")
+    return backup
+
+
+def apply_translation(game_dir):
+    import csv as _csv
+    backup = ensure_backup_pack(game_dir)
+    src_pack = backup.read_bytes()
+    orig_dec = read_locdata(src_pack)
+    rows = list(_csv.DictReader(open(REPO / "traducao.csv", encoding="utf-8")))
+    repl = {r["key"]: r["pt"].encode("utf-8", "surrogateescape") for r in rows if r["pt"]}
+    print(f"aplicando {len(repl)} strings traduzidas...")
+    new_dec = patch_rebuild_pool(orig_dec, repl)
+    new_pack = build_pack_bytes(src_pack, new_dec)
+    # verifica decodificando de volta
+    assert read_locdata(new_pack) == new_dec
+    (game_dir / "l100.pack").write_bytes(new_pack)
+    print(f"pack instalado: {game_dir / 'l100.pack'} ({len(new_pack)} bytes)")
+
+
+def restore_pack(game_dir):
+    backup = REPO / "backups" / "l100.pack.orig.bak"
+    if not backup.exists():
+        raise SystemExit("Backup original não encontrado em backups/.")
+    shutil.copy2(backup, game_dir / "l100.pack")
+    print("l100.pack original restaurado.")
+
 
 if __name__ == "__main__":
-    mode = sys.argv[1]
-    orig_dec = ORIG.read_bytes()
-    if mode == "testA":
-        # Options (7) -> "Menu" zeropad; also test accent encoding later separately
-        new_dec = patch_inplace_zeropad(orig_dec, {b"Options": b"Menu"})
-        out = TEMP / "l100_testA.pack"
-        build_pack(new_dec, out); install(out)
-    elif mode == "testB":
-        # rebuild pool: Options -> UTF-8 'Opções' (8 bytes incl multibyte) actually longer: 'Opções do Jogo'
-        new_dec = patch_rebuild_pool(orig_dec, {"#UIOPTIONS": "Opções do Jogo".encode("utf-8")})
-        out = TEMP / "l100_testB.pack"
-        build_pack(new_dec, out); install(out)
-    elif mode == "testC":
-        new_dec = patch_rebuild_pool(orig_dec, {"#UIOPTIONS": "Opções do Jogo".encode("utf-8")})
-        out = TEMP / "l100_testC.pack"
-        build_pack(new_dec, out); install(out)
-    elif mode == "applycsv":
-        import csv as _csv
-        csv_path = GAME / "Warlock-PTBR" / "traducao.csv"
-        rows = list(_csv.DictReader(open(csv_path, encoding="utf-8")))
-        repl = {}
-        for r in rows:
-            if r["pt"]:
-                repl[r["key"]] = r["pt"].encode("utf-8", "surrogateescape")
-        print(f"applycsv: {len(repl)} strings")
-        new_dec = patch_rebuild_pool(orig_dec, repl)
-        out = TEMP / "l100_ptbr.pack"
-        build_pack(new_dec, out); install(out)
+    mode = sys.argv[1] if len(sys.argv) > 1 else "applycsv"
+    game_arg = None
+    if "--game-dir" in sys.argv:
+        game_arg = sys.argv[sys.argv.index("--game-dir") + 1]
+    game = find_game_dir(game_arg)
+    print(f"jogo: {game}")
+    if mode == "applycsv":
+        apply_translation(game)
     elif mode == "restore":
-        shutil.copy2(SRC_PACK, GAME / "l100.pack")
-        print("restored original l100.pack", (GAME/'l100.pack').stat().st_size)
+        restore_pack(game)
     else:
-        raise SystemExit(f"unknown mode {mode}")
+        raise SystemExit(f"modo desconhecido: {mode}")
