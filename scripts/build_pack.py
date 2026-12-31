@@ -4,6 +4,9 @@ GAME = pathlib.Path(r"C:\Program Files (x86)\Steam\steamapps\common\Warlock - Ma
 TEMP = pathlib.Path(r"C:\Users\gusta\AppData\Local\Temp\opencode")
 POOL_START = 1145717
 POOL_SIZE_FIELD = 1145708  # u32 at this offset = pool length (362607)
+INDEX_BASE = 213028  # section3 records start; string offsets are relative to this
+RECORD_SIZE = 56
+REL_FIELD_IDX = (4, 7, 10, 13)  # u32 indices in each 56-byte record holding pool-relative offsets; length at +4 bytes
 POOL_END = 1508329  # first string start 1145717 + 362607 = 1508324? computed below dynamically
 ORIG = TEMP / "locdata.md"  # original decompressed locdata
 SRC_PACK = TEMP / "l100.pack.orig.bak"
@@ -74,6 +77,32 @@ def patch_rebuild_pool(dec, replacements_by_key):
         newdec += b"\x00" * (size - len(newpool))
         newdec += tail
     assert len(newdec) == len(dec), (len(newdec), len(dec))
+    # --- remap index offsets (section3) old string positions -> new positions ---
+    def starts_of(part_list):
+        starts = []
+        acc = POOL_START
+        for p in part_list:
+            starts.append(acc)
+            acc += len(p) + 1
+        return starts
+    old_starts = starts_of(parts)
+    new_starts = starts_of(out_parts)
+    rel_map = {}
+    for old_abs, new_abs, new_part in zip(old_starts, new_starts, out_parts):
+        rel_map[old_abs - INDEX_BASE] = (new_abs - INDEX_BASE, len(new_part))
+    nrec = (POOL_SIZE_FIELD - INDEX_BASE) // RECORD_SIZE
+    remapped = 0
+    for r in range(nrec):
+        for idx in REL_FIELD_IDX:
+            pos = INDEX_BASE + r * RECORD_SIZE + idx * 4
+            v, = struct.unpack_from("<I", newdec, pos)
+            if v in rel_map:
+                new_rel, new_len = rel_map[v]
+                struct.pack_into("<I", newdec, pos, new_rel)
+                if pos + 4 < POOL_SIZE_FIELD:
+                    struct.pack_into("<I", newdec, pos + 4, new_len)
+                remapped += 1
+    print(f"remapped index offsets: {remapped}")
     return bytes(newdec)
 
 def build_pack(new_dec, out_pack_path):
@@ -135,6 +164,10 @@ if __name__ == "__main__":
         # rebuild pool: Options -> UTF-8 'Opções' (8 bytes incl multibyte) actually longer: 'Opções do Jogo'
         new_dec = patch_rebuild_pool(orig_dec, {"#UIOPTIONS": "Opções do Jogo".encode("utf-8")})
         out = TEMP / "l100_testB.pack"
+        build_pack(new_dec, out); install(out)
+    elif mode == "testC":
+        new_dec = patch_rebuild_pool(orig_dec, {"#UIOPTIONS": "Opções do Jogo".encode("utf-8")})
+        out = TEMP / "l100_testC.pack"
         build_pack(new_dec, out); install(out)
     elif mode == "restore":
         shutil.copy2(SRC_PACK, GAME / "l100.pack")

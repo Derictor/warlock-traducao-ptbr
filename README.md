@@ -21,12 +21,18 @@ github.com/Derictor (push pendente de credenciais `gh` nesta máquina).
 |---|---|
 | Troca mesmo tamanho (`Options`→`OpcoesX`) | ✅ menu e diálogo |
 | Troca menor com padding `\0` (`Options`→`Menu`) | ✅ textos seguintes intactos |
-| Reconstruir pool com texto maior | ❌ chaves após o ponto mostram `#uiCredits` (índice pré-construído aponta para offsets antigos) |
+| Reconstruir pool com texto maior (sem remapear) | ❌ chaves após o ponto mostram `#uiCredits` |
+| Reconstruir pool + remapear índice (seção 3) | ✅ `Opções do Jogo` + Credits/Quit/Multiplayer OK |
 | Acentos UTF-8 | ✅ |
 
-**Estratégia da tradução:** substituir valores *no lugar* — o texto PT-BR em
-UTF-8 deve ter **≤** bytes do EN, completando com `\0`. Chaves, tags
-`<font...>` e valores-identificador (`bld_c_smithy` etc., ~771) ficam iguais.
+**Índice:** seção em `213028`, registros de 56 bytes (`16655` registros).
+Offsets de string são relativos a `213028`, nos campos u32 `4,7,10,13` de cada
+registro; o comprimento da string fica no u32 seguinte (`+4` bytes).
+Ao reconstruir a pool, `build_pack.py` remapeia os **11299** offsets+comprimentos.
+
+**Estratégia da tradução:** reconstruir a pool com os textos PT-BR (qualquer
+comprimento, dentro do padding de ~423 KB) e remapear o índice.
+Chaves, tags `<font...>` e valores-identificador (`bld_c_smithy` etc., ~771) ficam iguais.
 
 ## Ícone da barra de tarefas (corrigido)
 
